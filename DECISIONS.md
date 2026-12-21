@@ -20,3 +20,10 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
 ## Next session
 - Step 3: implement corrections and the p_l, p_b fit in `src/` with tests; run 3a on DR2 against `prereg/phase0_reproduction_target.md`.
 - Check the DR4 documentation for `tentative_parallax_bias` and the `astrometric_params` codes (95, 31, 2079).
+
+## 2026-12-20 (Step 3)
+- Implemented the paper's method exactly (`src/expansion.py`, 8 tests in `tests/`): v = 4.74·μ·r with a single r = 1.83 kpc, unweighted least-squares p_l and p_b, e₁ = −V_r·a/r. The sample cuts n_vis > 8 and RUWE < 1.4 come from the paper's Section 2, which I hadn't read when writing the pre-registration. They are the paper's own cuts, not a change of method.
+- Step 3a result (`results/per_ob1_reproduction_dr2.md`), as pre-registered: **FLAG**. p_l = 49.8 ± 8.6 (0.13σ), p_b = 81.7 ± 11.6 (1.67σ), N = 150 (paper 149).
+- Diagnosis: the paper's Appendix lists HD 12323 (Per OB1) among the 17 stars it excluded as |V'| > 50 km/s. Our code measures it at about 43 km/s from the group velocity, so the pre-registered rule keeps it. Removing it as the paper documents gives p_l = 51.0 ± 8.6, p_b = 65.3 ± 9.7, ũ = 1.8 and 2.7 km/s, N = 149, an exact match on every primary target. **Not adopted**: under rule 4, the decision waits for the lead.
+- Not reproduced: the secondary shell velocity, V_dc at 40 pc (ours about 1.4 ± 0.6, paper 5.0 ± 1.7). Open question: how the paper defined V_dc.
+- The ESA archive's DR2 table timed out on cone searches today and VizieR returned 404, so the archive check of the paper's table (`src/verify_dr2_table.py`) runs one 1″ search per star.
