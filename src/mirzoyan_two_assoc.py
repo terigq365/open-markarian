@@ -76,7 +76,8 @@ def fetch_field():
     from astropy.table import unique, vstack
     from astroquery.gaia import Gaia
     r0, r1, d0, d1 = field_box_icrs()
-    sql = (ROOT / "queries/mirzoyan1991_field.sql").read_text()
+    sql = "\n".join(ln for ln in (ROOT / "queries/mirzoyan1991_field.sql").read_text().splitlines()
+                    if not ln.lstrip().startswith("--"))  # comments confuse the archive parser under load
     # The archive silently caps results (async 50,000 rows; sync 2,000). Fetch Dec strips with sync queries;
     # any strip that reaches the cap is split in half and refetched, so no row can be dropped silently.
     CAP = 2000

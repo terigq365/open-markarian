@@ -78,3 +78,17 @@ mine and paraphrased, except where quoted.
    two in Perseus in 1991. Gaia can test both decisions with the same method.
 3. **It fixes the timeline of "Trapezium-type systems" and "protostars"** in Byurakan's work to March 1949. That's
    useful for crediting the history accurately.
+
+## Modern identification (provisional, 2026-12-21; to be confirmed before any rule is written)
+
+The 1949 box (RA 20h00m–20h18m, Dec 35°–39°, B1900) covers the region now split into **Cyg OB3** (west, with
+NGC 6871) and **Cyg OB1** (east, with P Cyg, Berkeley 86 and 87, and IC 4996 nearby). So the 1949 paper's two
+groups (RA 20h00–10m and 20h10–18m) look like they line up with today's two associations. That's the
+same question again: one association or two? Sources found so far:
+- Straižys et al. 2019, A&A (arXiv:1901.11375): Gaia DR2 distances M29 1719 pc, Berkeley 86 1703 pc, Berkeley 87
+  1661 pc, IC 4996 1937 pc. Cyg OB1 (68 stars) at 1682 pc. IC 4996 is said to be too distant for Cyg OB1 and possibly
+  related to Cyg OB3.
+- arXiv:2604.07571 (2026, Gaia DR3 + photometry) and arXiv:1611.04398 (Cyg OB1 kinematics): IC 4996 is the core of a
+  separate expanding substructure. Not yet read in full.
+Still to do: confirm the Cyg OB1/OB3 membership of P Cyg and NGC 6871 from a primary source before relying on this
+mapping.
