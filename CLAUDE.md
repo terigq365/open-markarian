@@ -8,7 +8,7 @@ An open, AI-assisted research program led by Vemir Michael Ambartsoumean (GitHub
 
 - **Phase 0 (now, Jan–Mar 2027): the warm-up paper.** Grade the OB associations named at Byurakan in 1947–1951 (Ambartsumian 1947–49, Markarian 1951) with Gaia DR4 (released 2 Dec 2026). For each one: is it a real group, is it expanding, how fast, and was Ambartsumian's ~5 km/s estimate right?
 - **Phase 1 (Apr 2027–Mar 2028): the 50-year census.** Built in two layers.
-  - Layer A, all 1,515 Markarian galaxies (catalogue CDS VII/172): compare spectral types from 1970s–80s published spectra with SDSS and DESI DR1 spectra.
+  - Layer A, all 1,515 Markarian galaxies (Markarian et al. 1989, VizieR VII/172; revised classes in Petrosian et al. 2007, VizieR J/ApJS/170/33, 1,544 objects): compare spectral types from 1970s–80s published spectra with SDSS and DESI DR1 spectra.
   - Layer B, the bright subset only: light curves going back to about 1890. Harvard DASCH DR7 plates reach only about B 14 at about 0.1 mag precision, and Markarian galaxies go to about 17.5. Fill the gap years with Gaia DR4 photometry (2014–2020) and Catalina, ASAS-SN and ZTF (confirm access first).
   - Goal: find galaxies whose central black hole switched state ("changing-look" AGN), and test whether the switching is random flicker or a repeating cycle.
   - Prior work to beat: decade-baseline local surveys (arXiv:2102.07351), Gaia alerts (arXiv:2601.14932), and single-object histories (Mrk 590, Mrk 1018, Mrk 926, Mrk 6). The edge is the 50–100-year baseline across the whole catalogue.
@@ -53,7 +53,7 @@ The lead is not a professional astronomer. Explain astronomy steps in plain word
 - Expansion tests need the Sun's motion, Galactic rotation and perspective effects removed first. These can mimic or hide expansion.
 - Historical associations defined only by sky position often fail modern kinematic tests (Quintana, Wright and Jeffries 2023, arXiv:2304.08370). Always report results for more than one membership choice.
 - Kinematic age: tau [Myr] = 0.978 / slope [km/s/pc].
-- Reference census to compare against: Quintana et al. 2025, arXiv:2512.05854 (57 associations within 1 kpc, Gaia DR3).
+- Reference census to compare against: Quintana et al. 2025, arXiv:2512.05854 (published v3, MNRAS 2026: 56 associations within 1 kpc, 38 expanding, Gaia DR3; v1 said 57/41).
 - For Phase 1, host-galaxy starlight is constant and must be modelled out before judging changes in the nucleus. Plate defects are the main source of false alarms (VASCO: Solano et al. 2022, arXiv:2206.00907).
 
 ## How to work with the lead

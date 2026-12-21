@@ -32,3 +32,6 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
 - Not confirmed: whether HD 12323 is a known runaway star (a web search found nothing). Not needed for the decision.
 - Still open: the shell velocity V_dc (secondary, not reproduced), and why the paper put HD 12323 above 50 km/s.
 - DR2 archive check complete (`data/derived/per_ob1_dr2_archive_check.csv`): all 161 Per OB1 members with positions match the live Gaia DR2 archive within 0.5″. Parallaxes are identical, proper motions agree within 0.001 mas/yr (rounding), and visibility periods are identical. The paper's Table 1 is a faithful copy of DR2.
+
+## 2026-12-21
+- Literature corrections, from the novelty search: Quintana et al. (arXiv:2512.05854) published version has 56 associations, 38 expanding (v1 had 57/41). VizieR VII/172 is Markarian et al. 1989 (1,515 objects). The revised catalogue is Petrosian et al. 2007, VizieR J/ApJS/170/33 (1,544 objects), not "VII/250". CLAUDE.md is updated.
