@@ -112,7 +112,7 @@ def main():
            "- The paper's Appendix explicitly lists HD 12323 (Per OB1) among the 17 stars it excluded.",
            "- Alternative tested, not adopted: an error-weighted fit with HD 12323 kept gives p_b = 68.3 (within 1σ), "
            "but doesn't reproduce the errors or N, and contradicts the Appendix.",
-           "- The paper's Table 1 values agree with the live Gaia DR2 archive (`src/verify_dr2_table.py`) for the first 73 of 161 stars checked, HD 12323 included (parallax identical, proper motions within 0.001 mas/yr). The full check is still running.",
+           "- The paper's Table 1 values agree with the live Gaia DR2 archive (`src/verify_dr2_table.py`) for all 161 members with positions, HD 12323 included: parallaxes identical, proper motions within 0.001 mas/yr, visibility periods identical.",
            "- Open: which reference velocity puts HD 12323 above 50 km/s in the paper (ours: about 43 km/s).",
            f"- Not reproduced (secondary): shell V_dc at 40 pc; ours {shell[3.0][0]:.1f} ± {shell[3.0][1]:.1f} "
            f"(pre-registered run: {shell_pre[0]:.1f}), paper 5.0 ± 1.7. Open: how the paper defined V_dc.", "",

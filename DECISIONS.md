@@ -31,3 +31,4 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
 - Considered and not adopted: an error-weighted fit (p_b = 68.3 with HD 12323 kept). It doesn't reproduce the errors or N, and it contradicts the Appendix.
 - Not confirmed: whether HD 12323 is a known runaway star (a web search found nothing). Not needed for the decision.
 - Still open: the shell velocity V_dc (secondary, not reproduced), and why the paper put HD 12323 above 50 km/s.
+- DR2 archive check complete (`data/derived/per_ob1_dr2_archive_check.csv`): all 161 Per OB1 members with positions match the live Gaia DR2 archive within 0.5″. Parallaxes are identical, proper motions agree within 0.001 mas/yr (rounding), and visibility periods are identical. The paper's Table 1 is a faithful copy of DR2.
