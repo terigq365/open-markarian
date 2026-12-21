@@ -63,3 +63,23 @@ Ambartsumian's value having no stated uncertainty, not from Per OB1's result.
   the original Byurakan list with Gaia DR4, not the discovery of expansion.
 - Describe the family link exactly: Ambartsumian was the lead's great-grandfather's first cousin.
 - Every number carries its status label: `reproduced`, `new-unconfirmed` or `confirmed`.
+
+## 6. Amendment, 2026-12-21 (before any comparison was run)
+
+**What changed:** the source check in section 1 found Ambartsumian's own statement for Per OB1 in his 1955 English
+lectures (`docs/ambartsumian_claims.md`): an expansion velocity of **at least 6 km/s**, derived from a 180 pc diameter
+and an age ceiling of ~15 Myr. It is a lower limit, not a measured value with a range. The 1949 "about 5 km/s"
+figure is still unverified.
+
+**Rule for claims stated as limits:** a limit is tested as a limit, with no factor-of-2 band. Verdicts: *consistent*
+(the 95% interval of the measured quantity reaches the limit), *below the limit* (the whole interval is below it),
+*not testable* (the quantity can't be measured).
+
+**Which measured quantity, for a limit derived from size and age:** Ambartsumian's number is the velocity of the
+association's edge (radius / age). The closest measured equivalent is the expansion velocity **at his radius**,
+v(R) = p × R (p = the linear expansion rate, R = his radius at the distance he used, rescaled to the Gaia distance).
+That is reported **alongside** the primary ũ from section 2, not instead of it.
+
+**Honesty note:** Per OB1's p and ũ were computed before this amendment (Steps 3a, 3b, distance), so Per OB1 stays
+marked *seen before rules*. Every candidate quantity (ũ, v(R), traceback velocity when available) is reported for it,
+with no single one picked. The rules in this section bind every other association in full.

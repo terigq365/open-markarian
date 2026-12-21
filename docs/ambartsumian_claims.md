@@ -1,7 +1,34 @@
 # Ambartsumian's claims about associations: source record
 
 Required by `prereg/phase0_ambartsumian_comparison.md` before any comparison is run.
-**Status: original papers NOT yet read. No comparison may be run until the "Original text" sections are filled.**
+**Status (2026-12-21):** Ambartsumian 1955 (English) read in full; Markarian 1951 read in full (`docs/markarian1951.md`).
+Ambartsumian 1949 (AZh 26, 3) still NOT read. No comparison may be run until the amendment in
+`prereg/phase0_ambartsumian_comparison.md` (section 6) is pushed.
+
+## Ambartsumian 1955: primary source, read in full (English)
+
+V. A. Ambartsumian, "Stellar systems of positive total energy", *The Observatory* 75, 72–78 (1955),
+bibcode `1955Obs....75...72A`; text of two University of London lectures, 10–11 Nov 1954. Scan read on ADS/SciX
+(scan viewer, 7 pages) on 2026-12-21. Claims relevant to Phase 0, with page numbers:
+
+- **Per OB1 (p. 74), the key claim.** Galactic tides deform an association on a timescale of about 15 Myr,
+  independent of its initial expansion velocity, so a nearly spherical association is younger than ~15 Myr. From
+  its diameter one then gets a **lower limit** on the expansion velocity. Quote: "For the Perseus association
+  surrounding the Double Cluster we estimate a diameter of 180 parsecs, corresponding to an expansion velocity of at
+  least 6 km/sec." Check: 90 pc / 15 Myr = 6.0 pc/Myr = 5.9 km/s. So the claim is v ≥ ~6 km/s, a lower limit
+  derived from size and an age ceiling, **not a measured velocity**.
+- **Measured expansion velocities he tabulates (p. 74):** Perseus II 11 km/s (Blaauw 1951; the ζ Per group, Per OB2);
+  Cepheus II 8 km/s (Markarian 1952); Lacerta 8 km/s (Blaauw & Morgan 1952); Scorpius 16 km/s (Kopylov, year printed
+  as 1933, probably 1953). These are other people's measurements, quoted by him.
+- **Orion (p. 74):** no general expansion velocity could be derived, which means the expansion velocities "do not
+  exceed 5 km/sec" (an upper limit). Runaways AE Aur and μ Col traced back ~4 Myr to the Orion region (p. 75).
+- **O-clusters (p. 73):** most have positive total energy and dissolve within a few Myr; internal motions of IC 2602
+  measured, stars moving outwards at up to 7 km/s.
+- **Big picture (pp. 72, 77–78):** associations, many O-clusters and Trapezium-type systems are expanding systems of
+  positive total energy; stars form in groups from dense "proto-star" bodies (his own, now-superseded, mechanism).
+
+**Consequence:** the "about 5 km/s" figure quoted in modern reviews is still unverified. For Per OB1 specifically,
+Ambartsumian's own published statement is **v ≥ 6 km/s (lower limit, 1955)**.
 
 ## Ambartsumian 1949: the expansion-velocity claim (A2)
 
