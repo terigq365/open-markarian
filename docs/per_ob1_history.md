@@ -9,7 +9,7 @@ notes). No row is a verdict. The question each era could answer depended on its 
 | 1949 | Ambartsumian, AZh 26, 3 (as reported by Gurzadyan 1949, p. 17) | — | "of order 10 km/s" for associations in general | "indirect considerations". **Original not yet read.** |
 | 1949 | Gurzadyan, CoBAO 4 (May 1949), p. 17 | — | **15.9 km/s** (Perseus; 60 stars, 16 with radial velocities; mean RV −41.7 km/s) | V₀ = 1.73 × radial-velocity dispersion (uniform expanding sphere); measurement errors not removed, so an overestimate (his own caveat) |
 | 1951 | Markarian, CoBAO 9, Table 1 | **1800 pc** (h and χ Per) | — | photometric distances of early-type stars |
-| 1952 | Markarian, DAN Arm. SSR 15, 11 | **1510 pc** (true modulus 10.9 ± 0.49), size 150 pc, 75 members | — | 2,400 early stars, absorption-corrected |
+| 1952 | Markarian, DAN Arm. SSR 15, 11 | **1510 pc** (true modulus 10.9 ± 0.49), size 150 pc, 75 members | — | true distance modulus of member stars (as printed in his table) |
 | 1955 | Ambartsumian, Observatory 75, 72, p. 74 | (diameter 180 pc) | **at least 6 km/s** | lower limit: radius / age ceiling of ~15 Myr from galactic tides |
 | 1991 | Mirzoyan, Ambaryan & Garibdzhanyan, Astrofizika 34, 357 | two groups: **1160 pc** and **2340 pc** | ~25 and ~14 km/s | radial velocity vs distance from centre; 20 and 37 stars with RVs |
 | 2020 | Melnik & Dambis, MNRAS 493, 2339 (arXiv:2002.05044) | 1.83 kpc (adopted, short scale) | ũ = 1.8 and 2.7 km/s; V_dc = 5.0 ± 1.7 km/s at 40 pc | Gaia DR2 proper motions, linear expansion fit |

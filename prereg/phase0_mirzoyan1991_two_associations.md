@@ -12,7 +12,7 @@ direction of h and χ Persei"), building on Garibdzhanyan 1984 and Balazs & Gari
 - **Per OB1\*\***: 130 O–B2 stars at 2340 ± 730 pc (distance modulus 10.85–13.5), mean radial velocity −43 ± 9 km/s,
   expanding at ~14 km/s; nuclei h and χ Per, IC 1805, IC 1848.
 - Field: RA 1h25m–3h00m, Dec 45°–70° (1900), with 50 stars in the Cassiopeia corner excluded (their Fig. 1).
-- Star lists: their Tables 2–4, identified by Blanco et al. (1968) catalogue numbers (to be transcribed and
+- Star lists: their Tables 2–4, identified by Blanco et al. (US Naval Obs. Publ. 2nd ser. v. 21) catalogue numbers (to be transcribed and
   cross-matched by name/position before the test runs).
 
 ## Data and sample (fixed now)
