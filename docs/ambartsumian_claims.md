@@ -27,7 +27,20 @@ bibcode `1955Obs....75...72A`; text of two University of London lectures, 10–1
 - **Big picture (pp. 72, 77–78):** associations, many O-clusters and Trapezium-type systems are expanding systems of
   positive total energy; stars form in groups from dense "proto-star" bodies (his own, now-superseded, mechanism).
 
-**Consequence:** the "about 5 km/s" figure quoted in modern reviews is still unverified. For Per OB1 specifically,
+## Gurzadyan 1949: the closest witness to the 1949 paper
+
+G. A. Gurzadyan, «О кинематике звездных ассоциаций» ("On the kinematics of stellar associations"), Communications of
+the Byurakan Observatory 4 (dated May 1949, Byurakan; acknowledges Ambartsumian's advice). Scan: Pan-Armenian Digital
+Library. p. 17, translated: Ambartsumian, from indirect considerations, estimated the expansion velocity of
+associations as of order 10 km/s, citing [2] = Ambartsumian, AZh 26, 3, 1949. Gurzadyan's own estimates from
+radial-velocity dispersions: Perseus 15.9, Orion 12.3, Monoceros 18.7, Carina 10.8, Cygnus 15.4 km/s (overestimates,
+since measurement errors weren't subtracted, as he says himself).
+
+**Consequence:** a contemporary Byurakan source attributes **~10 km/s** (not ~5 km/s) to the 1949 paper. Until the
+original is read, the 1949 figure is recorded as *disputed between secondary sources* (Wright review: ~5;
+Gurzadyan 1949: ~10).
+
+**Earlier consequence:** the "about 5 km/s" figure quoted in modern reviews is still unverified. For Per OB1 specifically,
 Ambartsumian's own published statement is **v ≥ 6 km/s (lower limit, 1955)**.
 
 ## Ambartsumian 1949: the expansion-velocity claim (A2)

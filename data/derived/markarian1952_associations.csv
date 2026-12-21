@@ -1,0 +1,26 @@
+part,no,name_ru,name,ra_h,ra_m,dec_deg,l_old_min,l_old_max,b_old_min,b_old_max,n_members,dm0,dm0_sigma,size_pc,nebula,clusters,approx_flag,transcription_note
+certain,1,Кассиопея I,Cas I,1,2,61.0,91,93.5,-2,0,28,12.2,0.60,120,,NGC 366,,b_max printed as -(0)
+certain,2,Персей I,Per I,2,14,56.7,99.6,105.6,-6,0,75,10.9,0.49,150,,NGC 869; NGC 884,,
+certain,3,Кассиопея VI,Cas VI,2,45,60.0,102,110.5,-1.5,6,27,9.5,0.48,120x80,T,IC 1805; IC 1848; B4,,
+certain,4,Персей II,Per II,3,45,33.3,124,132,-17,-12,12,7.3,0.33,50x30,(T),(IC 348),,footnote: B3 stars included as members because they separate from the background by proper motion (Blaauw)
+certain,5,Возничий,Aur,5,21,34.7,137,143,-1,4,15,9.7,0.56,90x80,T,(NGC 1893; NGC 1960),,
+certain,6,Орион,Ori,5,30,-3.0,161,182,-25,-10,31,7.9,0.60,140x50,T,Trapezium; Orion Belt; lambda Ori; NGC 1981,,
+certain,7,Близнецов,Gem,6,7,22.0,155,160,1,5,16,10.1,0.60,90x70,T,NGC 2175; (NGC 2129),,
+certain,8,Единорог II,Mon II,6,28,5.0,170,176,-1.8,2.3,18,10.4,0.50,120x80,T,NGC 2244,,
+certain,9,Большой Пес,CMa,7,1,-10.5,190,194,-2,2,11,9.9,0.46,70,T,NGC 2353,,
+certain,10,Корма,Pup,7,52,-28.0,210,214,0,3,40,12.0,,170x130,T,NGC 2467,,footnote: discovered and studied by Muench
+certain,11,Киль,Car,10,41,-59.2,251,260,-2,2,84,10.2,0.54,170x80,T,NGC 3293; Tr 14; Tr 15; Tr 16; NGC 3772; (NGC 3601),,
+certain,12,Центавр,Cen,13,0,-61.2,269,275.5,-2.5,3.5,57,10.3,0.69,120,T,NGC 4155; Tr 21; (NGC 4463; NGC 4609; NGC 4815),,footnote: possibly two associations at slightly different distances projected on each other
+certain,13,Скорпион,Sco,16,47,-41.6,310,313,-1,2,29,10.5,0.68,60,(T),NGC 6231; Tr 24,size_approx,b_min printed in parentheses
+certain,14,Стрелец I,Sgr I,18,2,-21.3,332,342,-4,0,52,9.9,0.34,160x70,T,NGC 6514; NGC 6530; NGC 6531; B5,,
+certain,15,Стрелец II,Sgr II,18,15,-15.0,342,347,-3,0,17,10.9,0.33,130x80,T,NGC 6611; (NGC 6618),,
+certain,16,Лебедь,Cyg,20,14,37.7,40,47,-1.5,2.5,85,10.4,0.50,150x(80),T,NGC 6871; B1; B2; NGC 6883; IC 4996; NGC 6910; NGC 6913,,b_min printed in parentheses
+certain,17,Цефей II,Cep II,21,40,59.5,66,72.5,1.4,8.4,29,9.0,0.44,80x70,T,Tr 37; NGC 7160,,
+certain,18,Кассиопея II,Cas II,23,12,60.0,78,80,-1.5,1.5,30,12.0,,130,T,NGC 7510; B3,n_dm_size_approx,
+certain,19,Кассиопея V,Cas V,23,50,61.0,82,84.5,-2.5,0.5,35,11.0,,100,,NGC 7788; NGC 7790; H 21,n_dm_size_approx,
+probable,1,Единорог I,Mon I,6,30,10,164,178,-1,4,14,8.7,0.37,130x100,T,NGC 2264,,
+probable,2,Парус,Vel,8,45,-45,230,236,-2,2,40,10.8,,140x100,,NGC 2659,,
+probable,3,Жерт.-Норма,Ara-Nor,16,34,-47,303,309,-4,2,20,8.5,,60,T,NGC 6169; NGC 6193,,
+probable,4,Стрелец III,Sgr III,18,12,-12,342,348,-3,2,20,8.5,0.56,50,,NGC 6604,,
+probable,5,Цефей-Ящер.,Cep-Lac,22,13,54,67,71,-4,0,65,11.2,,120,T,NGC 7226; NGC 7235; NGC 7245?,,third cluster printed unclearly (read as 1245 or 7245; NGC 7245 lies in this field)
+probable,6,Цефей I?,Cep I?,22,47,57,73,77,-3,0,48,11.6,,150,T,NGC 7380,,roman numeral unclear in scan; Markarian 1951 assigns NGC 7380 to Cep I
