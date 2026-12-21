@@ -80,24 +80,33 @@ def fetch_field():
     # The archive silently caps results (async 50,000 rows; sync 2,000). Fetch Dec strips with sync queries;
     # any strip that reaches the cap is split in half and refetched, so no row can be dropped silently.
     CAP = 2000
-    parts, todo = [], list(zip(np.linspace(d0, d1, 41)[:-1], np.linspace(d0, d1, 41)[1:]))
+    parts, todo = [], list(zip(np.linspace(d0, d1, 121)[:-1], np.linspace(d0, d1, 121)[1:]))
+    cache = ROOT / "data/raw/mirzoyan1991_strips"  # one file per finished strip, so a failed run resumes
+    cache.mkdir(parents=True, exist_ok=True)
+    from astropy.table import Table
     while todo:
         a, b = todo.pop(0)
+        f = cache / f"strip_{a:.4f}_{b:.4f}.ecsv"
+        if f.exists():
+            parts.append(Table.read(f))
+            continue
         q = sql.format(ra0=r0, ra1=r1, de0=a, de1=b, glim=GLIM)
-        for attempt in range(5):
+        for attempt in range(10):
             try:
                 t = Gaia.launch_job(q).get_results()
                 break
-            except Exception as exc:  # archive under load: wait and retry gently
-                print(f"strip {a:.3f}-{b:.3f}: attempt {attempt + 1} failed ({exc}); waiting")
-                time.sleep(30 * (attempt + 1))
+            except Exception as exc:  # archive under load: wait and retry gently (up to ~1 h per strip)
+                print(f"strip {a:.3f}-{b:.3f}: attempt {attempt + 1} failed ({str(exc).strip()[:80]}); waiting", flush=True)
+                time.sleep(min(60 * (attempt + 1), 600))
         else:
             raise RuntimeError("Gaia archive unavailable")
         if len(t) >= CAP:
             m = (a + b) / 2
             todo[:0] = [(a, m), (m, b)]
             continue
+        t.write(f, format="ascii.ecsv", overwrite=True)
         parts.append(t)
+        print(f"strip {a:.3f}-{b:.3f}: {len(t)} rows ({len(todo)} strips left)", flush=True)
         time.sleep(1)
     t = unique(vstack(parts), keys="source_id")  # strips share their edges (BETWEEN is inclusive)
     t.write(RAW, format="ascii.ecsv", overwrite=True)

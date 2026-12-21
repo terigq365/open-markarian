@@ -76,3 +76,11 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   2. Catalogue entries with a **blank** spectral type were labelled "wrong object". The logged rule says wrong object only when a type is present and isn't O/B (or |ΔV| > 0.5). Fix: blank types no longer count.
   Run 1 already showed the paper's near-group stars at DR4 parallaxes like the far group's (weighted 0.470 vs 0.458 mas). The rerun on the complete download is the result of record.
 - Rerun blocked by the Gaia archive: async jobs return HTTP 500, and sync jobs time out (408), with the archive's own "performing poorly" notice. The download code (`fetch_field`) now uses sync Dec strips with a cap check (split and refetch any strip that reaches 2,000 rows). The rerun should print a row total equal to the archive COUNT of 69,721. No result of record yet.
+- Read **Ambartsumian & Markarian 1949** (CoBAO 2, 3–17; dated 30 March 1949), the P Cygni association. Notes in `docs/ambartsumian_markarian1949.md`. Key points:
+  - It confirms AZh 26, 3 (1949) as the paper that introduced T- and O-associations.
+  - Byurakan already had a list of "more than twenty" O-associations, 7 of them published by March 1949.
+  - It joins two Cygnus groups (moduli 10.3 and 10.1) into one association at 1100 pc. This is the mirror image of the Mirzoyan 1991 Per OB1 split, and a candidate Phase 0 test.
+  - It defines Trapezium-type systems and proposes "protostars".
+  - **No expansion velocity** appears, so the ~5 vs ~10 km/s question stays open.
+  - Its modern Cyg OB identification is to be checked against the literature before any rule is written.
+- The `fetch_field` download is now resumable: finished strips are cached in git-ignored `data/raw/mirzoyan1991_strips/`, with retries spaced up to 10 min.
