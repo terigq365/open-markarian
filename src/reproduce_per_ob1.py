@@ -38,12 +38,12 @@ def sample(drop_duplicates=False, paper_exclusions=False):
     return s
 
 
-def shell_velocity(s, res, d_pc=40.0, half_width_pc=3.0):
+def shell_velocity(s, res, d_pc=40.0, half_width_pc=3.0, r=R):
     """Section 3.5: mean radial component of the corrected relative velocity in an annulus at d."""
-    v_l, v_b = velocities(s["mul"].values, s["mub"].values, R)
-    x_l, x_b = sky_offsets(s.l.values, s.b.values, L0, B0, R)  # kpc
-    vlc = (v_l - res.fit_l.intercept) + VR * x_l / R
-    vbc = (v_b - res.fit_b.intercept) + VR * x_b / R
+    v_l, v_b = velocities(s["mul"].values, s["mub"].values, r)
+    x_l, x_b = sky_offsets(s.l.values, s.b.values, L0, B0, r)  # kpc
+    vlc = (v_l - res.fit_l.intercept) + VR * x_l / r
+    vbc = (v_b - res.fit_b.intercept) + VR * x_b / r
     d = np.hypot(x_l, x_b) * 1000.0
     v_d = (vlc * x_l + vbc * x_b) / np.hypot(x_l, x_b)
     k = res.keep & (np.abs(d - d_pc) <= half_width_pc)

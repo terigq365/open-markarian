@@ -40,8 +40,9 @@ def fetch_extra(missing):
     return out
 
 
-def main():
-    s2, res2 = run(paper_exclusions=True)  # Step 3a sample and DR2 result
+def dr4_sample():
+    """The Step 3a stars with DR4 astrometry and Galactic proper motions."""
+    s2, _ = run(paper_exclusions=True)
     match = pd.read_csv(ROOT / "data/derived/per_ob1_members_dr4_match.csv")
     s = s2.merge(match[["name", "dr4_source_id", "matched"]], on="name", how="left")
     field = load_field()
@@ -57,8 +58,15 @@ def main():
                  pm_ra_cosdec=d4.pmra.values * u.mas / u.yr, pm_dec=d4.pmdec.values * u.mas / u.yr).galactic
     d4["mul"], d4["mub"] = c.pm_l_cosb.to_value(u.mas / u.yr), c.pm_b.to_value(u.mas / u.yr)
     d4["l"], d4["b"] = c.l.deg, c.b.deg
+    return d4.reset_index(drop=True)
+
+
+def main():
+    s2, res2 = run(paper_exclusions=True)  # Step 3a sample and DR2 result
+    d4 = dr4_sample()
+    lost = len(s2) - len(d4)
     res4 = fit_association(d4.l.values, d4.b.values, d4["mul"].values, d4["mub"].values, L0, B0, R, A, VR, k=4.74)
-    v4 = shell_velocity(d4.reset_index(drop=True), res4)[:3]
+    v4 = shell_velocity(d4, res4)[:3]
     v2 = shell_velocity(s2, res2)[:3]
     e2 = np.hypot(s2.e_mul, s2.e_mub).median()
     e4 = np.hypot(d4.pmra_error, d4.pmdec_error).median()
@@ -72,7 +80,6 @@ def main():
             ("median proper-motion error (mas/yr)", f"{e2:.3f}", f"{e4:.3f}")]
     dpl = (res4.fit_l.slope - res2.fit_l.slope) / np.hypot(res4.fit_l.slope_err, res2.fit_l.slope_err)
     dpb = (res4.fit_b.slope - res2.fit_b.slope) / np.hypot(res4.fit_b.slope_err, res2.fit_b.slope_err)
-    lost = len(s2) - len(d4)
     md = ["# Step 3b: Per OB1 on Gaia DR4, same stars, method and constants as Step 3a", "",
           "| quantity | DR2 (Step 3a, reproduced) | DR4 (this step) |", "|---|---|---|"]
     md += [f"| {a} | {b} | {c_} |" for a, b, c_ in rows]
