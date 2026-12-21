@@ -59,3 +59,15 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - **"Spread like the field":** field = Sample B stars in the same parallax window (near mean ± 2σ_near) that are not in Sample A. If the near group's dispersion is ≥ 0.8× the field's on both axes, the near group is "like the field" → not confirmed.
   - **Sample B:** hot DR4 stars in the field box (RA 1h25m–3h00m, Dec 45°–70°, B1900, converted to ICRS), RUWE < 1.4, parallax_over_error > 5. "Hot" = DR4 GSP-Phot-type teff ≥ 15000 K (column to be confirmed in the DR4 data model), OR an O–B2 type in II/4 or Skiff's B/mk.
   - **Sample B co-moving group:** stars with 0.70 ≤ corrected parallax ≤ 1.10 mas whose proper motion is within 1.82 mas/yr (10 km/s at 1.16 kpc) of the near component's mean proper motion from Sample A. "Confirmed" needs ≥ 10 such stars AND a density in that circle ≥ 2× the density in the surrounding ring (1.82–3.64 mas/yr).
+- Blanco catalogue downloaded with the lead's approval (II/4 `catalog.dat.gz`, 1.0 MB, Harvard VizieR mirror; git-ignored; reader `src/blanco1968.py`). The catalogue is ordered by B1900 RA. Checking the 168 numbers against it, **before any Gaia look**:
+  - 158 agree in spectral class, with median |ΔV| = 0.00.
+  - 5 numbers aren't in this edition: 2259, 2368, 2404, 2440, 2777.
+  - 2 point to a clearly different object: 2745 (paper O7, V 7.06; catalogue F2 star at Dec −23°) and 1743 (paper B1V, V 10.50; catalogue G5V at Dec −46°). Seq 1746 is a B1V, V 10.50, +55° star, so 1743 is probably a misprint for 1746. It's **not substituted** in the primary test; that's a sensitivity check only.
+  - 52 have only B1900 positions (~1′ precision).
+- Matching rules (fixed now, before any Gaia look):
+  - "Wrong object" (catalogue type not O/B, or |ΔV| > 0.5) and absent numbers are excluded from Sample A and listed.
+  - Stars with B1950 positions (FK4 → ICRS): nearest DR4 source with G < 12.5 within 6″. Ambiguous if a second such source is within 6″.
+  - B1900-only stars: DR4 sources with G < 12.5 within 90″; pick the one with the smallest |G − V|. Accept if that is < 0.5 mag and the runner-up's is worse by > 0.3 mag; otherwise ambiguous.
+  - Ambiguous stars are excluded and listed.
+  - Paper's V vs catalogue V differing by 0.1–0.5 mag (e.g. 1862: 7.77 vs 9.77 is > 0.5, so excluded as "wrong object") is flagged.
+- Sample B magnitude limit (the prereg didn't fix one): G < 12.5, matching the faintest paper stars (V ≤ 11.4). One Gaia DR4 query covers the B1900 field box (+0.5° margin), G < 12.5, saved to `data/raw/`.
