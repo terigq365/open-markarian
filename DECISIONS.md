@@ -71,3 +71,8 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - Ambiguous stars are excluded and listed.
   - Paper's V vs catalogue V differing by 0.1–0.5 mag (e.g. 1862: 7.77 vs 9.77 is > 0.5, so excluded as "wrong object") is flagged.
 - Sample B magnitude limit (the prereg didn't fix one): G < 12.5, matching the faintest paper stars (V ≤ 11.4). One Gaia DR4 query covers the B1900 field box (+0.5° margin), G < 12.5, saved to `data/raw/`.
+- **Run 1 of the two-associations test (superseded, kept in `results/superseded/`):** verdict "not confirmed". Two implementation bugs were then found. Neither is a rule change:
+  1. The Gaia archive silently capped the result at 50,000 of 69,721 rows, so ~30% of the field was missing. Bright members such as HD 16429 (Blanco 2612) then had "no DR4 source". Fix: query in Dec strips, check each is below the cap, de-duplicate at strip edges.
+  2. Catalogue entries with a **blank** spectral type were labelled "wrong object". The logged rule says wrong object only when a type is present and isn't O/B (or |ΔV| > 0.5). Fix: blank types no longer count.
+  Run 1 already showed the paper's near-group stars at DR4 parallaxes like the far group's (weighted 0.470 vs 0.458 mas). The rerun on the complete download is the result of record.
+- Rerun blocked by the Gaia archive: async jobs return HTTP 500, and sync jobs time out (408), with the archive's own "performing poorly" notice. The download code (`fetch_field`) now uses sync Dec strips with a cap check (split and refetch any strip that reaches 2,000 rows). The rerun should print a row total equal to the archive COUNT of 69,721. No result of record yet.
