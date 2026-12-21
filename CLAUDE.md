@@ -4,7 +4,7 @@ Claude Code reads this file at the start of every session. Keep it in the repo r
 
 ## What this project is
 
-An open, AI-assisted research program led by Vemir Ambartsoumean (GitHub: terigq365). Viktor Ambartsumian, the astrophysicist who founded the Byurakan Observatory, was his great-grandfather's first cousin. The program tests two of Ambartsumian's ideas with modern public data.
+An open, AI-assisted research program led by Vemir Michael Ambartsoumean (GitHub: terigq365). Viktor Ambartsumian, the astrophysicist who founded the Byurakan Observatory, was his great-grandfather's first cousin. The program tests two of Ambartsumian's ideas with modern public data.
 
 - **Phase 0 (now, Jan–Mar 2027): the warm-up paper.** Grade the OB associations named at Byurakan in 1947–1951 (Ambartsumian 1947–49, Markarian 1951) with Gaia DR4 (released 2 Dec 2026). For each one: is it a real group, is it expanding, how fast, and was Ambartsumian's ~5 km/s estimate right?
 - **Phase 1 (Apr 2027–Mar 2028): the 50-year census.** Built in two layers.
