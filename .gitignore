@@ -1,0 +1,21 @@
+# Raw downloads stay out of git; the queries that fetched them are in queries/
+data/raw/
+!data/raw/.gitkeep
+
+# Large files
+*.fits
+*.fits.gz
+*.vot
+*.parquet
+*.h5
+*.hdf5
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS
+.DS_Store
