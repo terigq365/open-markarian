@@ -35,3 +35,6 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
 
 ## 2026-12-21
 - Literature corrections, from the novelty search: Quintana et al. (arXiv:2512.05854) published version has 56 associations, 38 expanding (v1 had 57/41). VizieR VII/172 is Markarian et al. 1989 (1,515 objects). The revised catalogue is Petrosian et al. 2007, VizieR J/ApJS/170/33 (1,544 objects), not "VII/250". CLAUDE.md is updated.
+- Step 3b (`src/per_ob1_dr4.py`, `results/per_ob1_dr4.md`): the same 149 stars, method and constants on Gaia DR4. 146 have DR4 proper motions. p_l = 50.2 ± 8.2, p_b = 68.0 ± 9.3 km/s/kpc; ũ = 1.7 and 2.8 km/s. All within 0.25σ of DR2. Status `new-unconfirmed`.
+- Observation: DR4 proper-motion errors are about 20× smaller (median 0.006 vs 0.123 mas/yr), but the fit errors barely shrink. The scatter in this fit is dominated by the stars' real internal motions, not by measurement error. DR4's precision should matter most for the star-by-star traceback (the paper's Method 2, kinematic age), not for the linear fit.
+- Open before any DR4 claim: the distance (paper's r = 1.83 kpc vs DR4 parallaxes), and DR4's `tentative_parallax_bias`.
