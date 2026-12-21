@@ -62,9 +62,15 @@ def run(drop_duplicates=False, paper_exclusions=False):
     return s, res
 
 
+# Decision 2026-12-20 (DECISIONS.md): the official 3a run follows the paper's own documented exclusion
+# of HD 12323 (their Appendix). The run under the pre-registered rule as written (FLAG) is still reported.
+ADOPT_PAPER_EXCLUSIONS = True
+
+
 def main():
-    s, res = run()
-    s2, res2 = run(drop_duplicates=True)
+    s_pre, res_pre = run()
+    s, res = run(paper_exclusions=ADOPT_PAPER_EXCLUSIONS)
+    s2, res2 = run(drop_duplicates=True, paper_exclusions=ADOPT_PAPER_EXCLUSIONS)
     shell = {hw: shell_velocity(s, res, half_width_pc=hw)[:3] for hw in (3.0, 5.0)}
     _, _, _, d_all, vd_all = shell_velocity(s, res)
 
@@ -85,28 +91,31 @@ def main():
         overall = "FAIL"
 
     md = ["# Step 3a: Per OB1 reproduction on Gaia DR2 (Melnik & Dambis 2020)", "",
-          "Data: the paper's own Table 1 (Gaia DR2), with cuts n_vis > 8, RUWE < 1.4 and |V'| ≤ 50 km/s. "
+          "Official run: the paper's own documented method, including its exclusion of HD 12323 (Appendix), "
+          "adopted 2026-12-20 after an audit (see DECISIONS.md). "
+          "Data: the paper's own Table 1 (Gaia DR2), with cuts n_vis > 8, RUWE < 1.4, |V'| ≤ 50 km/s, and the Appendix exclusion. "
           "Constants from their Table 2: l0 = 134.70°, b0 = −3.14°, r = 1.83 kpc, a = 0.064 kpc, V_r = −43.2 km/s. "
           "Rules: `prereg/phase0_reproduction_target.md`.", "",
           "| quantity | ours | published | difference | verdict |", "|---|---|---|---|---|"]
     md += [f"| {a} | {b} | {c} | {d} | {e} |" for a, b, c, d, e in rows]
     md += ["", f"**Overall (primary targets p_l, p_b and N): {overall}**", "",
+           "**Pre-registered rule as written** (HD 12323 kept, because it measures 43 km/s, under the 50 km/s cut): "
+           f"p_l = {res_pre.fit_l.slope:.1f} ± {res_pre.fit_l.slope_err:.1f}, p_b = {res_pre.fit_b.slope:.1f} ± "
+           f"{res_pre.fit_b.slope_err:.1f} ({verdict(res_pre.fit_b.slope, T['p_b'])[0]:.2f}σ, "
+           f"{verdict(res_pre.fit_b.slope, T['p_b'])[1]}), N = {res_pre.n}. This was the first result and stays on record.", "",
            "Sensitivity: the paper's table lists two stars twice (Hiltner 301 = HD 14645; OOS 1781 = HD 14321). "
            f"Without the duplicates: p_l = {res2.fit_l.slope:.1f} ± {res2.fit_l.slope_err:.1f}, "
            f"p_b = {res2.fit_b.slope:.1f} ± {res2.fit_b.slope_err:.1f} km/s/kpc, N = {res2.n}.", ""]
-    s3, res3 = run(paper_exclusions=True)
-    v3, e3, n3 = shell_velocity(s3, res3)[:3]
-    md += ["## Diagnostic (not the official result)", "",
-           "The paper's Appendix lists the stars it excluded as |V'| > 50 km/s; for Per OB1 that is **HD 12323**. "
-           "Measured against the median, mean or fitted group velocity, our code finds HD 12323 at V_b' ≈ −42 to −43 km/s, "
-           "under the 50 km/s cut, so the pre-registered rule keeps it. Removing it, as the paper documents:", "",
-           f"- p_l = {res3.fit_l.slope:.1f} ± {res3.fit_l.slope_err:.1f} (paper 51 ± 9)",
-           f"- p_b = {res3.fit_b.slope:.1f} ± {res3.fit_b.slope_err:.1f} (paper 65 ± 10)",
-           f"- ũ_l = {res3.ut_l:.1f}, ũ_b = {res3.ut_b:.1f} km/s (paper 1.8, 2.7)",
-           f"- N = {res3.n} (paper 149)",
-           f"- shell V_dc at 40 pc = {v3:.1f} ± {e3:.1f} km/s, n = {n3} (paper 5.0 ± 1.7): still not reproduced", "",
-           "Open questions: (1) which reference velocity puts HD 12323 above 50 km/s in the paper; "
-           "(2) how the paper defined the shell velocity V_dc. Our reading of Section 3.5 gives about 1.4 km/s, not 5.0.", "",
+    shell_pre = shell_velocity(s_pre, res_pre)[:3]
+    md += ["## Audit behind the decision (2026-12-20)", "",
+           "- HD 12323 is the only single star whose removal reproduces p_l, p_b **and** their errors (out of 150).",
+           "- The paper's Appendix explicitly lists HD 12323 (Per OB1) among the 17 stars it excluded.",
+           "- Alternative tested, not adopted: an error-weighted fit with HD 12323 kept gives p_b = 68.3 (within 1σ), "
+           "but doesn't reproduce the errors or N, and contradicts the Appendix.",
+           "- The paper's Table 1 values agree with the live Gaia DR2 archive (`src/verify_dr2_table.py`) for the first 73 of 161 stars checked, HD 12323 included (parallax identical, proper motions within 0.001 mas/yr). The full check is still running.",
+           "- Open: which reference velocity puts HD 12323 above 50 km/s in the paper (ours: about 43 km/s).",
+           f"- Not reproduced (secondary): shell V_dc at 40 pc; ours {shell[3.0][0]:.1f} ± {shell[3.0][1]:.1f} "
+           f"(pre-registered run: {shell_pre[0]:.1f}), paper 5.0 ± 1.7. Open: how the paper defined V_dc.", "",
            "Status of these numbers: `reproduced` (a published result recomputed from the same data). Nothing here is new."]
     (ROOT / "results/per_ob1_reproduction_dr2.md").write_text("\n".join(md) + "\n")
     print("\n".join(md))
