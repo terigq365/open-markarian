@@ -96,3 +96,9 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - BIC does prefer two components, but the second is 4 scattered stars (σ = 0.49 mas), not a group. The near-component criterion (≥ 15 stars) fails, and those stars move like the field.
   - The main component is at 0.437 mas (≈ 2.29 kpc), consistent with our Per OB1 distance (2.28 kpc).
   - Sample B finds 14 hot co-moving stars at 0.70–1.10 mas, but around a centre set by those 4 stragglers. Reported as is; it doesn't change the verdict, because Sample B is only the confirmation step.
+- Pushed `prereg/phase0_rules.md`: the rules for grading all 25 Markarian 1952 associations. They were written before any Gaia data was looked at for any of them except Per I (flagged *seen before rules*). There are four grades:
+  - **G1, real group:** HDBSCAN on hot DR4 stars, required to be richer than two control boxes.
+  - **G2, at Markarian's distance:** dm ± 2σ.
+  - **G3, expanding:** the Melnik & Dambis method, ≥ 3σ under both membership choices.
+  - **G4, speed:** the A2 band waits until the 1949 figure is settled.
+  Membership choices: M1 historical (published O–B2 stars), M2 Gaia-defined. "Confirmed" needs DR4 radial velocities or an independent spectroscopic study.
