@@ -89,3 +89,10 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   2. Bias: a constant −0.0587 mas, the median `tentative_parallax_bias` of the 26,480 ESA DR4 stars (G < 13) in the Per OB1 field. The 16–84% range is −0.0613 to −0.0559, and by G bin: 6–9: −0.0569, 9–11: −0.0570, 11–13: −0.0592. Raw parallax is also reported.
   3. Sample B "hot" uses the II/4 and Skiff legs only; the teff leg waits for ESA.
   Outputs are labelled **provisional**. The result of record is the exact pre-registered recipe on ESA data, once the archive accepts jobs.
+- **Provisional result (GAVO route): not confirmed**, the same with the constant bias and with raw parallax (`results/mirzoyan1991_two_associations_provisional_gavo*.md`).
+  - The GAVO download is validated: 69,721 rows, equal to the ESA COUNT, and values identical to ESA's to 1e-6 mas.
+  - 132 of 168 stars matched (median separation ~1″; G − V median −0.08 far / −0.14 near); 99 in Sample A after RUWE < 1.4.
+  - The paper's near group (Table 2): 22 matched; DR4 weighted parallax 0.470 mas (~2.1 kpc), the same as its far group (0.455 mas). Only 1 of 22 is closer than ~1.4 kpc (Blanco 2863).
+  - BIC does prefer two components, but the second is 4 scattered stars (σ = 0.49 mas), not a group. The near-component criterion (≥ 15 stars) fails, and those stars move like the field.
+  - The main component is at 0.437 mas (≈ 2.29 kpc), consistent with our Per OB1 distance (2.28 kpc).
+  - Sample B finds 14 hot co-moving stars at 0.70–1.10 mas, but around a centre set by those 4 stragglers. Reported as is; it doesn't change the verdict, because Sample B is only the confirmation step.

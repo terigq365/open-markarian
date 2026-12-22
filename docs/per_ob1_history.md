@@ -13,6 +13,7 @@ notes). No row is a verdict. The question each era could answer depended on its 
 | 1955 | Ambartsumian, Observatory 75, 72, p. 74 | (diameter 180 pc) | **at least 6 km/s** | lower limit: radius / age ceiling of ~15 Myr from galactic tides |
 | 1991 | Mirzoyan, Ambaryan & Garibdzhanyan, Astrofizika 34, 357 | two groups: **1160 pc** and **2340 pc** | ~25 and ~14 km/s | radial velocity vs distance from centre; 20 and 37 stars with RVs |
 | 2020 | Melnik & Dambis, MNRAS 493, 2339 (arXiv:2002.05044) | 1.83 kpc (adopted, short scale) | ũ = 1.8 and 2.7 km/s; V_dc = 5.0 ± 1.7 km/s at 40 pc | Gaia DR2 proper motions, linear expansion fit |
+| 2026 | this project, blind test of the 1991 split (`results/mirzoyan1991_two_associations_provisional_gavo.md`) | the 1991 "near" stars are at ~2.1 kpc like the rest: **one group** (provisional) | — | Gaia DR4 parallaxes of the paper's own stars |
 | 2026 | this project, `results/per_ob1_dr4.md`, `results/per_ob1_distance.md` | **2.28 ± 0.03 kpc** (DR4, bias-corrected; 2.62 raw) | ũ = 2.5 ± 0.7 and 3.9 ± 0.7 km/s at 2.28 kpc | Gaia DR4 proper motions, same method as 2020; `new-unconfirmed` |
 
 ## What stands out (observations, not conclusions)
