@@ -102,3 +102,16 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - **G3, expanding:** the Melnik & Dambis method, ≥ 3σ under both membership choices.
   - **G4, speed:** the A2 band waits until the 1949 figure is settled.
   Membership choices: M1 historical (published O–B2 stars), M2 Gaia-defined. "Confirmed" needs DR4 radial velocities or an independent spectroscopic study.
+
+## 2026-12-21 (Phase 0 grading: implementation details fixed before any Gaia look at the 24 blind associations)
+- The ESA archive is accepting sync jobs again, so the grading uses ESA DR4 (results of record, not provisional).
+- **Hot-star download per box:**
+  - (a) ESA: `teff ≥ 10000 AND G < 13` inside the box polygon. Boxes that hit the 2,000-row sync cap are split in l and refetched.
+  - (b) Catalogue hot stars: Skiff B/mk (Harvard VizieR mirror) and II/4 (local), types O and B0–B9, magnitude < 13. Matched to DR4 by GAVO `gaia.dr4lite` positional upload (Skiff ≤ 3″, II/4 ≤ 6″, nearest G < 13 source). Their full ESA columns (bias, teff, RV) are then fetched by source_id.
+  - The hot set is the union of (a) and (b).
+- **Box geometry:** l_II = l_I + 32.31°, with l handled relative to the box centre to avoid wrap-around. The search box is padded by 2°. **Control boxes** are the same size as the padded search box, shifted in l by ±(padded width + 5°), and then moved further in 1° steps until they overlap no listed association region.
+- **Expansion significance** (G3, rules section 8): "≥ 3σ" means ũ / σ(u) ≥ 3 on at least one axis, where ũ = p·a − e₁ and σ(u) = σ(p)·a. This matches comparison-rules section 3 ("after the e₁ correction"). Proper motions are raw Galactic μ_l*, μ_b, exactly as in the reproduced Per OB1 fit; the paper's method handles bulk motion with the intercept.
+- **R for v(R):** half of Markarian's printed size (mean of the two numbers when given as A×B), scaled by d_Gaia/d_M.
+- **Shared group:** if the chosen candidates of two listed associations share > 50% of their members (by source_id), the group is reported as shared.
+- **Raw-parallax bounds:** the whole grading is rerun with bias = 0 and reported beside the main run.
+- **Sensitivity check:** HDBSCAN with min_cluster_size = 20, for G1 only, reported but not used for the verdict.
