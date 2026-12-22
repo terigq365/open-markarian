@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Open Markarian Program: testing Ambartsumian's and Markarian's Byurakan results with Gaia DR4 and modern surveys"
+authors:
+  - family-names: Ambartsoumean
+    given-names: Vemir Michael
+repository-code: "https://github.com/terigq365/open-markarian"
+license: MIT
+date-released: 2026-12-21

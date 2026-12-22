@@ -3,6 +3,7 @@ name = "open-markarian"
 version = "0.1.0"
 description = "Open, AI-assisted tests of Ambartsumian's ideas with Gaia DR4 and Markarian galaxies"
 readme = "README.md"
+authors = [{ name = "Vemir Michael Ambartsoumean" }]
 license = { text = "MIT" }
 requires-python = ">=3.11"
 dependencies = [

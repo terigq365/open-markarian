@@ -1,5 +1,7 @@
 # Open Markarian Program
 
+**Lead researcher:** Vemir Michael Ambartsoumean ([@terigq365](https://github.com/terigq365)). Analysis code written with AI assistance (Claude, Anthropic); every result is checked against pre-registered rules.
+
 An open, AI-assisted research program that tests two ideas of the Armenian astrophysicist
 Viktor Ambartsumian (1908–1996), founder of the Byurakan Astrophysical Observatory, with
 modern public data.
