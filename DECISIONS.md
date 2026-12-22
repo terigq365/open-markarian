@@ -115,3 +115,4 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
 - **Shared group:** if the chosen candidates of two listed associations share > 50% of their members (by source_id), the group is reported as shared.
 - **Raw-parallax bounds:** the whole grading is rerun with bias = 0 and reported beside the main run.
 - **Sensitivity check:** HDBSCAN with min_cluster_size = 20, for G1 only, reported but not used for the verdict.
+- 2026-12-21 ~22:05: the ESA sync queue rejected jobs again ("Server overloaded"), while async worked. `src/phase0_grade.py` now uses async queries. Async silently caps results at 50,000 rows, so any box reaching that cap is split, and source_id lists go in chunks of 2,000. This changes only how data is fetched, not what's measured or how it's graded.
