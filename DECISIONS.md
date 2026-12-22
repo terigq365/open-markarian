@@ -116,3 +116,11 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
 - **Raw-parallax bounds:** the whole grading is rerun with bias = 0 and reported beside the main run.
 - **Sensitivity check:** HDBSCAN with min_cluster_size = 20, for G1 only, reported but not used for the verdict.
 - 2026-12-21 ~22:05: the ESA sync queue rejected jobs again ("Server overloaded"), while async worked. `src/phase0_grade.py` now uses async queries. Async silently caps results at 50,000 rows, so any box reaching that cap is split, and source_id lists go in chunks of 2,000. This changes only how data is fetched, not what's measured or how it's graded.
+- **2026-12-21 ~23:00: the Phase 0 grading method fails its synthetic test. No real data has been graded.** `tests/test_phase0_grade.py` plants a 70-star expanding group (2.27 kpc, 40 km/s/kpc) in a random field of 400 hot stars in the Per I box. The rules in `prereg/phase0_rules.md` section 6, as written, then gave:
+  - **Recovery:** in 10 fields with different random seeds, the planted group was graded *real group* 4 times, *ambiguous* 2 times and *not recovered* 4 times (in those 4 fields HDBSCAN labelled every planted star as noise).
+  - **Phantom clusters:** in the control boxes, which hold random stars only, HDBSCAN found "clusters" of 28–135 stars.
+  - **Contamination:** when the group was found, 29–66 field stars were mixed in, with parallaxes 0.2–0.3 mas off (more than 10× the 0.015 mas errors). They diluted the expansion fit, so the planted expansion came out *not detected*.
+  - **Likely causes:** (a) each feature is scaled by the field's robust spread, so parallax (spread ~0.35 mas) is weighted far below its 0.015 mas precision; (b) HDBSCAN's defaults on uniform 5-D noise.
+  - **The fit itself is fine:** on the planted stars alone it gives p_l = 33 ± 7, p_b = 56 ± 12 (true 40).
+  - **Bug found by the same test:** `df.mul` returns the DataFrame's multiply method, not the column, so the script would have crashed on real data. It now uses `df["mul"]`.
+  - The rules will be amended **before** any real grading: a revised group-finding step that must pass a synthetic recovery test and a false-positive test, with the amendment pushed first. The planted-group test is marked `xfail(strict=True)` until then.
