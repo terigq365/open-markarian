@@ -177,3 +177,21 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
     - The fit errors (~9.6 km/s/kpc for N ≥ 100) equal the ideal value for perfectly known members, so the low power is mostly intrinsic to the synthetic groups (25 pc, 2.5 km/s, p·σ_x = 0.75 km/s). The **bias is caused by the method**: the velocity window (2 × σ_v at the best scale) trims the stars whose motion carries the expansion signal.
     - False expansion: 0/20 for p = 0, so the method doesn't invent expansion.
   - **Consequence:** the frozen group finder is fit for G1 (is there a group, where, at what distance), within the detection-limit map. It is **not** fit to supply members for G3/G4 as they stand. A separate expansion-membership step is needed (for example a spatial + distance window with a wider velocity cut and a modelled field background). It will be developed and validated on its own fresh seeds, and pre-registered before any real data is used. M1 (historical members) is unaffected.
+- **2026-12-21 (after midnight UTC; local evening): expansion step, development check and freeze** (no real data used).
+  - **Development check** (`src/phase0_dev_expansion.py`, seeds 200–229, 30 fields of N = 100 at 2.3 kpc, p = 30 or 0; `data/derived/phase0_dev_expansion.csv`).
+    - Per-field difference from a fit to the **true** planted members:
+      - finder velocity-window members: −4.5 ± 1.4 km/s/kpc;
+      - sky + distance window with no velocity cut: −9.2 ± 3.0;
+      - mixture model (`src/phase0_expansion_mix.py`; Hogg, Bovy & Lang 2010, arXiv:1008.4686 Sec. 3): **−0.8 ± 1.8**.
+    - With p = 0, the mixture gives ~0.
+    - **Correction:** the earlier statement that the window bias was "about half" overstated it. In this matched comparison it is about −4.5 of 30. Part of the low medians in the final validation was sampling noise in small synthetic groups.
+  - **FROZEN:** `src/phase0_expansion_mix.py`, SHA-256 `95d50ff11618b772241d6a9c0e937ca044538de5a4c5943591bb70ad18d5ce13`, with R_WIN_K = 3. Applied to the frozen finder's accepted groups (finder SHA `2d1332…6dfa`, simulator SHA `d19a33…8b38`), using the window scale σ_pos from the finder's best scale.
+  - **Validation** (`src/phase0_validate_expansion.py`), run once on **fresh seeds 600000–699999**:
+    - grid N ∈ {60, 100, 150} × d ∈ {1.6, 2.3, 3.5} kpc, p = 30, 20 fields per cell;
+    - p = 0 controls at N ∈ {60, 100, 150} and d = 2.3 kpc, 20 each.
+  - **Reported:** the bias of p (against 30, and against a fit to the true members in the same field), the coverage of the 1σ errors, the detection rate (≥ 3σ), and the false-expansion rate.
+  - **Pass marks, fixed now:**
+    - false expansion at p = 0 ≤ 5%;
+    - |median bias against true-member fits| < 1/3 of the median σ(p);
+    - 1σ coverage between 55% and 80% (nominal 68%).
+    - The detection rate is reported as power, with no pass mark, because it depends on group size and expansion, which nature sets.
