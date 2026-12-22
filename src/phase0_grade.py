@@ -1,8 +1,9 @@
 """Phase 0: grade Markarian's 1952 O-associations with Gaia DR4.
 
 Rules: prereg/phase0_rules.md (pushed before any Gaia look), implementation details in DECISIONS.md (2026-12-21),
-comparison rules prereg/phase0_ambartsumian_comparison.md. Method: Melnik & Dambis 2020 (arXiv:2002.05044) via
-src/expansion.py, reproduced on Per OB1. Parallax: corrected = parallax - tentative_parallax_bias (arXiv:2612.03167).
+comparison rules prereg/phase0_ambartsumian_comparison.md. Methods (rules section 13, Amendment 1): frozen group finder
+src/phase0_groups.py find_groups_v3 (G1) and frozen mixture expansion fit src/phase0_expansion_mix.py (M2); M1 uses
+Melnik & Dambis 2020 (arXiv:2002.05044) via src/expansion.py, reproduced on Per OB1. Parallax: corrected = parallax - tentative_parallax_bias (arXiv:2612.03167).
 
 Usage:
   .venv/bin/python src/phase0_grade.py fetch [NAME ...]   # download/cache hot stars for target + control boxes
@@ -29,6 +30,7 @@ PAD = 2.0
 GLIM = 13.0
 SYS_UAS = 5.0
 HOT_RE = r"^(O|B\d)"
+OB2_RE = r"^(O|B[01](?!\d)|B2(?![\d.]))"  # M1: O-B2 only (rules section 5); B0.5, B1.5 in; B2.5, B3 out
 COLS = ("source_id, ra, dec, l, b, parallax, parallax_error, parallax_over_error, tentative_parallax_bias, "
         "pmra, pmdec, pmra_error, pmdec_error, ruwe, phot_g_mean_mag, radial_velocity, radial_velocity_error, teff")
 
@@ -145,13 +147,13 @@ def catalogue_hot(bx):
     sk = sk[sk.sp.str.strip().str.match(HOT_RE) & (sk.ra.str.strip() != "")]
     if len(sk):
         s = SkyCoord(sk.ra.str.strip().values, sk.de.str.strip().values, unit=(u.hourangle, u.deg))
-        pts.append(pd.DataFrame(dict(ra=s.ra.deg, dec=s.dec.deg, rad=3.0)))
+        pts.append(pd.DataFrame(dict(ra=s.ra.deg, dec=s.dec.deg, rad=3.0, sp=sk.sp.str.strip().values)))
     from blanco1968 import per_star, read_blanco
     bl = per_star(read_blanco())
     bl = bl[bl.sptypes.str.match(HOT_RE) & bl.ra1950.notna() & (bl.V < GLIM)]
     c50 = SkyCoord(bl.ra1950.values * u.deg, bl.dec1950.values * u.deg,
                    frame=FK4(equinox=Time("B1950"), obstime=Time("B1950"))).icrs
-    pts.append(pd.DataFrame(dict(ra=c50.ra.deg, dec=c50.dec.deg, rad=6.0)))
+    pts.append(pd.DataFrame(dict(ra=c50.ra.deg, dec=c50.dec.deg, rad=6.0, sp=bl.sptypes.values)))
     p = pd.concat(pts, ignore_index=True)
     g = SkyCoord(p.ra.values * u.deg, p.dec.values * u.deg).galactic
     return p[in_box(g.l.deg, g.b.deg, bx)].reset_index(drop=True)
@@ -180,7 +182,10 @@ def fetch_cat_hot(bx, tag):
                 time.sleep(30 * (k + 1))
         else:
             raise RuntimeError("GAVO unavailable")
-        ids = m.sort_values("sep").drop_duplicates("cid").source_id.astype("int64").unique().tolist()
+        best = m.sort_values("sep").drop_duplicates("cid").merge(pts[["cid", "sp"]], on="cid")
+        best["ob2"] = best.sp.str.match(OB2_RE)
+        ob2 = best.groupby("source_id").ob2.any()
+        ids = ob2.index.astype("int64").tolist()
     parts = []
     for i in range(0, len(ids), 2000):
         chunk = ",".join(str(x) for x in ids[i:i + 2000])
@@ -188,6 +193,7 @@ def fetch_cat_hot(bx, tag):
         time.sleep(1)
     df = pd.concat(parts) if parts else pd.DataFrame(columns=[c.strip() for c in COLS.split(",")])
     df["cat_hot"] = True
+    df["cat_ob2"] = df.source_id.map(ob2).fillna(False).astype(bool) if len(ids) else False
     Table.from_pandas(df).write(f, format="ascii.ecsv", overwrite=True)
     return df
 
@@ -195,7 +201,8 @@ def fetch_cat_hot(bx, tag):
 def hot_stars(bx, tag):
     a = fetch_teff_hot(bx, tag)
     c = fetch_cat_hot(bx, tag)
-    a = a.assign(cat_hot=a.source_id.isin(c.source_id))
+    ob2 = set(c.source_id[c.cat_ob2]) if "cat_ob2" in c else set()
+    a = a.assign(cat_hot=a.source_id.isin(c.source_id), cat_ob2=a.source_id.isin(ob2))
     df = pd.concat([a, c[~c.source_id.isin(a.source_id)]], ignore_index=True)
     return df[in_box(df.l, df.b, bx)].reset_index(drop=True)
 
@@ -207,16 +214,75 @@ def add_pm_gal(df):
     return df.assign(mul=c.pm_l_cosb.to_value(u.mas / u.yr), mub=c.pm_b.to_value(u.mas / u.yr))
 
 
-def clusters(df, lc, mcs=10):
-    from sklearn.cluster import HDBSCAN
-    s = df[(df.parallax_over_error > 5) & (df.ruwe < 1.4)].copy()
-    if len(s) < mcs:
-        return s.assign(lab=-1)
-    X = np.c_[dl(s.l, lc), s.b, s.plx_c, s["mul"], s["mub"]]
-    sc = 1.4826 * np.median(np.abs(X - np.median(X, 0)), 0)
-    sc[sc == 0] = 1
-    s["lab"] = HDBSCAN(min_cluster_size=mcs, min_samples=5).fit_predict(X / sc)
-    return s
+# ----------------------------------------------------------------- analysis: prereg/phase0_rules.md section 13
+# Amendment 1 (pushed 2026-12-22, before any real grading). The HDBSCAN set-up of section 6 is retired (it failed the
+# synthetic tests, DECISIONS.md 2026-12-21) and removed from this file. Only the frozen, validated functions are used.
+FROZEN = {"src/phase0_groups.py": "2d13321891210d7bcb08d8c22fe2f464b9f6a8b713864e542fbde2396e326dfa",
+          "src/phase0_expansion_mix.py": "3dac2617e0a784ec88da1d30aab37e556cde5a822f5136148f76afd73118d612",
+          "src/phase0_simulate.py": "d19a336076ed1dffaab22c229f2b990d1ce854b3c03cad03aa6e00a89c068b38"}
+S_MIN = 6.0           # section 13.1
+BOOT_SEED = 20261222  # section 13.1
+POE_MIN = 10.0        # section 13.2 (the validation's cut)
+DENS_MAX = 200.0      # section 13.3: highest tested field density, stars per deg2
+
+
+def check_frozen():
+    import hashlib
+    for f, h in FROZEN.items():
+        got = hashlib.sha256((ROOT / f).read_bytes()).hexdigest()
+        if got != h:
+            raise RuntimeError(f"{f} changed since the freeze (SHA {got[:12]}..., expected {h[:12]}...): not grading")
+
+
+def n_lim(d_pc):
+    """Section 13.4 detection limit: hot input stars a compact group needs; None outside the tested range."""
+    if 1000 <= d_pc < 1600:
+        return 100
+    if 1600 <= d_pc <= 3500:
+        return 60
+    return None
+
+
+def area_deg2(bx):
+    return 2 * bx["half_w"] * (np.sin(np.radians(bx["b1"])) - np.sin(np.radians(bx["b0"]))) * 180 / np.pi
+
+
+def input_stars(df):
+    """Section 13.2: hot stars with parallax_over_error > 10 and RUWE < 1.4 (and finite astrometry)."""
+    ok = ((df.parallax_over_error > POE_MIN) & (df.ruwe < 1.4) & np.isfinite(df.plx_c) & (df.plx_c > 0)
+          & np.isfinite(df["mul"]) & np.isfinite(df["mub"]))
+    return df[ok].reset_index(drop=True)
+
+
+def accepted_groups(s):
+    """Frozen finder (phase0_groups.find_groups_v3, S_min = 6), accepted groups only."""
+    from phase0_groups import find_groups_v3
+    if len(s) == 0:
+        return []
+    kept = find_groups_v3(s.l.values, s.b.values, s.plx_c.values, s.parallax_error.values, s["mul"].values,
+                          s["mub"].values, s_min=S_MIN)
+    return [c for c in kept if c["accepted"]]
+
+
+def m2_fit(s, c, seed=BOOT_SEED):
+    """Frozen mixture expansion fit with bootstrap errors (phase0_expansion_mix.fit_mixture_boot), on ALL input stars,
+    centred on the finder's centre with its best-scale sigma_pos (section 13.5)."""
+    from phase0_expansion_mix import fit_mixture_boot
+    return fit_mixture_boot(s.l.values, s.b.values, s.plx_c.values, s.parallax_error.values, s["mul"].values,
+                            s["mub"].values, c["centre"], c["scale"][0], seed=seed)
+
+
+def plain_member_slopes(s, c):
+    """Stability check (section 13.5): plain least-squares slopes (src/expansion.py ols) of the members' LSR
+    tangential velocities against offset, in the same frame and centre as the mixture fit (as in the validation)."""
+    from expansion import ols
+    from phase0_groups import features
+    m = c["members"]
+    _, vl, vb, _ = features(s.l.values, s.b.values, s.plx_c.values, s["mul"].values, s["mub"].values)
+    l0, b0, d0 = c["centre"][:3]
+    xl = d0 * np.radians((s.l.values - l0 + 180) % 360 - 180) / 1000
+    xb = d0 * np.radians(s.b.values - b0) / 1000
+    return ols(xl[m], vl[m]).slope, ols(xb[m], vb[m]).slope
 
 
 def group_parallax(plx, err, clip=3.0):
@@ -235,6 +301,7 @@ def group_parallax(plx, err, clip=3.0):
 
 
 def expansion(m, r_kpc, l0, b0):
+    """M1 fit: Melnik & Dambis 2020 linear method, src/expansion.py (reproduced on Per OB1)."""
     a = np.sqrt(np.mean(np.radians(dl(m.l, l0)) ** 2 + np.radians(m.b - b0) ** 2)) * r_kpc
     rv = m.radial_velocity.dropna()
     vr = float(np.median(rv)) if len(rv) >= 5 else 0.0
@@ -243,70 +310,84 @@ def expansion(m, r_kpc, l0, b0):
     return res, a, vr, len(rv), sig
 
 
-def grade_one(row, regions, raw):
+def rv_peak(m):
+    rv = m.radial_velocity.dropna()
+    return int((np.abs(rv - rv.median()) <= 10).sum()) if len(rv) else 0
+
+
+def grade_one(row, regions, raw, seed=BOOT_SEED):
     tag = row.key
     sb = box(row.lc, row.half_w, row.b_old_min, row.b_old_max, PAD)
     ab = box(row.lc, row.half_w, row.b_old_min, row.b_old_max, 0.0)
     prep = lambda d: add_pm_gal(d.assign(plx_c=d.parallax - (0 if raw else d.tentative_parallax_bias.fillna(0))))
     hot = prep(hot_stars(sb, tag))
-    s = clusters(hot, row.lc)
-    s20 = clusters(hot, row.lc, mcs=20)
-    ctrl_best = []
+    s = input_stars(hot)
+    dens = len(s) / area_deg2(sb)
+    ctrl_n = []
     for i, cb in enumerate(control_boxes(row, regions)):
-        cs = clusters(prep(hot_stars(cb, f"{tag}_ctrl{i}")), cb["lc"])
-        sizes = cs[cs.lab >= 0].lab.value_counts()
-        ctrl_best.append(int(sizes.max()) if len(sizes) else 0)
-    cands = []
-    for lab, g in s[s.lab >= 0].groupby("lab"):
-        if len(g) >= 15 and in_box([np.median(g.l)], [np.median(g.b)], ab)[0]:
-            p, e, _ = group_parallax(g.plx_c.values, g.parallax_error.values)
-            cands.append(dict(lab=lab, n=len(g), plx=p, plx_e=e))
-    out = dict(name=row["name"], part=row.part, no=row.no, n_hot=len(hot), n_search=len(s),
-               ctrl_best=max(ctrl_best), n_cands=len(cands),
-               n_cl20=int((s20[s20.lab >= 0].lab.value_counts() >= 15).sum()), dm_M=row.dm0, d_M=row.d_M)
+        ctrl_n.append(len(accepted_groups(input_stars(prep(hot_stars(cb, f"{tag}_ctrl{i}"))))))
+    groups = accepted_groups(s)
+    cands = [c for c in groups if in_box([c["centre"][0]], [c["centre"][1]], ab)[0]]
+    nl = n_lim(row.d_M)
+    out = dict(name=row["name"], part=row.part, no=row.no, n_hot=len(hot), n_input=len(s), dens_deg2=dens,
+               ctrl_groups=";".join(map(str, ctrl_n)), n_groups_box=len(groups), n_cands=len(cands),
+               dm_M=row.dm0, d_M=row.d_M, N_lim_at_dM=nl if nl else np.nan)
     if not cands:
-        out.update(G1="not recovered")
+        tested = dens <= DENS_MAX and nl is not None
+        out.update(G1="no group above detection limit" if tested else "below detection limit / outside tested")
         return out, None
-    richest = max(c["n"] for c in cands)
-    out["G1"] = "real group" if richest > max(ctrl_best) else "ambiguous"
+    out["G1"] = "ambiguous" if len(ctrl_n) == 2 and min(ctrl_n) > 0 else "real group"
+    for c in cands:
+        mm = s[c["members"]]
+        c["plx"], c["plx_e"], _ = group_parallax(mm.plx_c.values, mm.parallax_error.values)
     best = min(cands, key=lambda c: abs(1 / c["plx"] - row.d_M / 1000) if c["plx"] > 0 else 1e9)
-    M2 = s[s.lab == best["lab"]].copy()
+    extras = [c for c in cands if c is not best]
+    out["extra_groups"] = ";".join(f"{1000 / c['plx']:.0f}pc(n={int(c['members'].sum())},S={c['S']:.1f},"
+                                   f"rv_peak={rv_peak(s[c['members']])})" for c in extras)
+    M2 = s[best["members"]].copy()
     p, pe = best["plx"], best["plx_e"]
     dG = 1 / p
     dmG = 5 * np.log10(dG * 1000) - 5
-    out.update(n_M2=len(M2), plx=p, plx_e=pe, d_G=dG * 1000, dm_G=dmG, d_ratio=dG * 1000 / row.d_M,
-               G2=("consistent" if abs(dmG - row.dm0) <= 2 * row.dm_sig else ("nearer" if dmG < row.dm0 else "farther")),
-               all_cand_d=";".join(f"{1000 / c['plx']:.0f}pc(n={c['n']})" for c in cands))
-    # M1: published O-B2 in the association region within 3 sigma (+0.05 mas) of the group parallax
-    pub = hot[hot.cat_hot & in_box(hot.l, hot.b, ab) & (hot.ruwe < 1.4)]
+    out.update(S=best["S"], n_M2=len(M2), plx=p, plx_e=pe, d_G=dG * 1000, dm_G=dmG, d_ratio=dG * 1000 / row.d_M,
+               sig_pos_pc=best["sig_pos"], sig_v_kms=best["sig_v"], scale=str(best["scale"]),
+               G2=("consistent" if abs(dmG - row.dm0) <= 2 * row.dm_sig else ("nearer" if dmG < row.dm0 else "farther")))
+    # M1 (section 5, unchanged): published O-B2 stars in the association region within 3 sigma (+0.05 mas)
+    pub = hot[hot.cat_ob2 & in_box(hot.l, hot.b, ab) & (hot.ruwe < 1.4)]
     M1 = pub[np.abs(pub.plx_c - p) <= 3 * pub.parallax_error + 0.05]
-    l0, b0 = float(np.median(M2.l)), float(np.median(M2.b))
-    res = {}
-    for nm, m in (("M1", M1), ("M2", M2)):
-        if len(m) < 3:
-            out[f"{nm}_n"] = len(m)
-            continue
-        r, a, vr, nrv, sig = expansion(m, dG, l0, b0)
-        res[nm] = r
-        out.update({f"{nm}_n": r.n, f"{nm}_pl": r.fit_l.slope, f"{nm}_pl_e": r.fit_l.slope_err,
-                    f"{nm}_pb": r.fit_b.slope, f"{nm}_pb_e": r.fit_b.slope_err, f"{nm}_utl": r.ut_l,
-                    f"{nm}_utb": r.ut_b, f"{nm}_ue": np.hypot(r.u_l_err, r.u_b_err) / 2, f"{nm}_sig": sig,
-                    f"{nm}_a_pc": a * 1000, f"{nm}_vr": vr, f"{nm}_nrv": nrv})
-    ok = lambda nm: out.get(f"{nm}_n", 0) >= 10 and out.get(f"{nm}_sig", 0) >= 3
+    l0, b0 = float(np.median(M2.l)), float(np.median(M2.b))  # section 8: M2 median centre for M1
+    out["M1_n"] = len(M1)
+    if len(M1) >= 3:
+        r, a, vr, nrv, sig = expansion(M1, dG, l0, b0)
+        out.update(M1_pl=r.fit_l.slope, M1_pl_e=r.fit_l.slope_err, M1_pb=r.fit_b.slope, M1_pb_e=r.fit_b.slope_err,
+                   M1_utl=r.ut_l, M1_utb=r.ut_b, M1_ue=np.hypot(r.u_l_err, r.u_b_err) / 2, M1_sig=sig,
+                   M1_a_pc=a * 1000, M1_vr=vr, M1_nrv=nrv)
+    # M2 (section 13.5): mixture fit, bootstrap errors; e1 from DR4 RVs if >= 5; v_r = 0 always reported
+    from phase0_expansion_mix import expansion_verdict
+    fit = m2_fit(s, best, seed=seed)
+    rv = M2.radial_velocity.dropna()
+    vr = float(np.median(rv)) if len(rv) >= 5 else 0.0
+    sig0, utl0, utb0 = expansion_verdict(fit)
+    sig, utl, utb = expansion_verdict(fit, v_r=vr, r_kpc=dG) if vr else (sig0, utl0, utb0)
+    ppl, ppb = plain_member_slopes(s, best)
+    unstable = abs(ppl - fit["p_l"]) > 3 * fit["p_l_e"] or abs(ppb - fit["p_b"]) > 3 * fit["p_b_e"]
+    out.update(M2_pl=fit["p_l"], M2_pl_e=fit["p_l_e"], M2_pb=fit["p_b"], M2_pb_e=fit["p_b_e"], M2_n_eff=fit["n_eff"],
+               M2_a_pc=fit["a"] * 1000, M2_s_kms=fit["s"], M2_utl=utl, M2_utb=utb,
+               M2_ue=np.hypot(fit["p_l_e"], fit["p_b_e"]) * fit["a"] / 2, M2_sig=sig, M2_sig_vr0=sig0,
+               M2_vr=vr, M2_nrv=len(rv), M2_plain_pl=ppl, M2_plain_pb=ppb, M2_unstable=unstable)
+    m1_ok = out["M1_n"] >= 10 and out.get("M1_sig", 0) >= 3
+    m2_ok = fit["n_eff"] >= 10 and sig >= 3 and not unstable
     if out["G1"] != "real group":
         out["G3"] = "not graded"
     else:
-        out["G3"] = "expanding" if ok("M1") and ok("M2") else ("mixed" if ok("M1") or ok("M2") else "not detected")
-    if "M2" in res:
-        r = res["M2"]
-        R = row.R_M / 1000 * (dG * 1000 / row.d_M)  # kpc, Markarian's radius rescaled to Gaia distance
-        out.update(vR_l=r.fit_l.slope * R, vR_b=r.fit_b.slope * R, R_pc=R * 1000)
-        p_mean = (r.fit_l.slope + r.fit_b.slope) / 2
-        out["tau_Myr"] = kinematic_age_myr(p_mean) if out["G3"] == "expanding" and p_mean > 0 else np.nan
-    # confirmation (rules section 10): RV peak; RV gradient along line of sight
-    rv = M2.dropna(subset=["radial_velocity"])
-    out["rv_peak"] = int((np.abs(rv.radial_velocity - rv.radial_velocity.median()) <= 10).sum()) if len(rv) else 0
-    g = rv[rv.parallax_over_error > 10]
+        out["G3"] = "expanding" if m1_ok and m2_ok else ("mixed" if m1_ok or m2_ok else "not detected")
+    R = row.R_M / 1000 * (dG * 1000 / row.d_M)  # kpc, Markarian's radius rescaled to the Gaia distance
+    out.update(vR_l=fit["p_l"] * R, vR_b=fit["p_b"] * R, R_pc=R * 1000)
+    p_mean = (fit["p_l"] + fit["p_b"]) / 2
+    out["tau_Myr"] = kinematic_age_myr(p_mean) if out["G3"] == "expanding" and p_mean > 0 else np.nan
+    # confirmation (section 10): RV peak; RV gradient along the line of sight
+    out["rv_peak"] = rv_peak(M2)
+    g = M2.dropna(subset=["radial_velocity"])
+    g = g[g.parallax_over_error > 10]
     if len(g) >= 15:
         x = 1000 / g.plx_c - dG * 1000
         A = np.c_[np.ones(len(g)), x]
@@ -333,6 +414,7 @@ def main():
             for i, cb in enumerate(control_boxes(r, regions)):
                 hot_stars(cb, f"{r.key}_ctrl{i}")
         return
+    check_frozen()
     raw = "--raw" in sys.argv
     only = [a for a in sys.argv[2:] if not a.startswith("--")]
     rows, members = [], []
@@ -344,7 +426,7 @@ def main():
         rows.append(o)
         if m is not None:
             members.append(m)
-        print(f"{r['name']:8s} G1={o['G1']:14s} G2={o.get('G2', '-'):10s} G3={o.get('G3', '-')}", flush=True)
+        print(f"{r['name']:8s} G1={o['G1']:30s} G2={o.get('G2', '-'):10s} G3={o.get('G3', '-')}", flush=True)
     res = pd.DataFrame(rows)
     # shared groups (> 50% common members)
     if members:

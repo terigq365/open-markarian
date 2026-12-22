@@ -226,3 +226,18 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - Two conservative additions that can only downgrade a verdict, and that were not part of the validation: the control-box check (a region whose two control boxes both hold accepted groups becomes *ambiguous*), and the M2 stability flag.
   - **Correction to an earlier summary:** the finder validation failed the ≤ 5% false-group mark in **two** cells, N = 60 at 1.0 kpc (25%) and N = 100 at 3.0 kpc (10%), not one. Both are written into the rules, together with how extra groups are treated.
   - Before grading: rewire `src/phase0_grade.py`, pass an exact-reproduction regression test on validation fields, then run Per I first (expected in advance: a real group at about 2.2–2.3 kpc). If the Per I check fails, stop and report.
+- **2026-12-22 morning: grading pipeline rewired to Amendment 1; the regression gate passed** (`src/phase0_grade.py`, `tests/test_phase0_grade.py`; no real data used).
+  - The retired HDBSCAN step is deleted from the grading path. `grade_one` now uses only `find_groups_v3` (S_min 6) and `fit_mixture_boot` (bootstrap seed 20261222), and `main` refuses to grade if any of the three frozen files' SHA-256 differs.
+  - **Bug fixed (it predates the amendment, and no real data had passed through it):** M1 is meant to use published **O–B2** stars (rules section 5), but the code used every catalogue hot star (O–B9), because the spectral type was dropped during the catalogue match. The type is now kept, and M1 uses `cat_ob2`. The pattern counts B0.5 and B1.5 as in, B2.5 and B3 as out. A combined type such as "B2/3" counts as B2, i.e. in.
+  - **Implementation choices where the rules left a detail open (stated here before any use):**
+    - The detection-limit distance for a non-detection is Markarian's d_M, the only distance there is without a group. N_lim at d_M is reported.
+    - The field density uses the exact spherical area of the search box.
+    - The stability check uses `expansion.ols` slopes of the members' LSR tangential velocities, about the finder's centre. That is the same frame and centre as the mixture fit, and the same comparison the validation used for its "true-member" fits.
+    - M1 keeps the section 8 centre (the M2 median l, b).
+  - **Regression gate (rules section 13.7 step 2):**
+    - Finder, validation seeds 500340, 500202 and 500500 (a recovered group, a field with a false group, a null field): same recovered flag, false-group count, S and member count, to 1e-12.
+    - Expansion, seeds 700140, 700200 and 700040: same p_l, p_b, σ(p), n_eff, s and significance, to 1e-12.
+    - End to end through `grade_one` with a Gaia-like frame (the proper motions go to ICRS and back): the same M2 values to 1e-6, G1 *real group*, d_G within 2% of 2.3 kpc, G2 *consistent*.
+    - Null target fields: never *expanding*.
+    - Suite: 21 passed. The old `xfail` test is removed with the method it documented.
+  - **Next:** the Per I check on real ESA data (section 13.7 step 3), once ESA works.
