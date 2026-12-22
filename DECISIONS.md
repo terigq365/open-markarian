@@ -207,3 +207,7 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
     - Likely cause: the least-squares covariance treats the EM membership weights and s as known. It ignores their uncertainty and the field-model uncertainty. The underestimated errors also explain the false-expansion excess (a quoted 3σ is really ~1.9σ, on either of two axes).
   - **Not used:** this version will not be used for real grading.
   - **Planned fix (v2):** bootstrap errors (resample stars in the window with replacement and refit the whole mixture; σ = robust spread of the bootstrap p). This is the standard remedy when analytic errors ignore fitted nuisance terms. It will be frozen and validated on **fresh seeds 700000–799999**, with the same pass marks unchanged.
+- **2026-12-21 late evening local: expansion step v2 (bootstrap errors) FROZEN.**
+  - `src/phase0_expansion_mix.py` `fit_mixture_boot`, SHA-256 `3dac2617e0a784ec88da1d30aab37e556cde5a822f5136148f76afd73118d612`, N_BOOT = 200. The v1 functions are unchanged inside the file, which is why the file hash changed.
+  - **Development sanity check** (seeds 230–232, p = 0, N = 100, 2.3 kpc): bootstrap σ(p) is 1.0–1.7× the least-squares σ. Seed 232 gave p_l = −42 ± 9.5, a likely EM mode failure; noted, not tuned away.
+  - **Validation:** `src/phase0_validate_expansion.py` with the v2 fit, run once on **fresh seeds 700000–799999**, same grid and **same pass marks** as v1.

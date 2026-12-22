@@ -14,14 +14,16 @@ from joblib import Parallel, delayed
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import phase0_simulate as S  # noqa: E402
 from expansion import ols  # noqa: E402
-from phase0_expansion_mix import expansion_verdict, fit_mixture  # noqa: E402
+from phase0_expansion_mix import expansion_verdict, fit_mixture_boot  # noqa: E402
 from phase0_groups import features, find_groups_v3  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-SHA = {"src/phase0_expansion_mix.py": "95d50ff11618b772241d6a9c0e937ca044538de5a4c5943591bb70ad18d5ce13",
+SHA = {"src/phase0_expansion_mix.py": "3dac2617e0a784ec88da1d30aab37e556cde5a822f5136148f76afd73118d612",
        "src/phase0_groups.py": "2d13321891210d7bcb08d8c22fe2f464b9f6a8b713864e542fbde2396e326dfa",
        "src/phase0_simulate.py": "d19a336076ed1dffaab22c229f2b990d1ce854b3c03cad03aa6e00a89c068b38"}
 NS, DS = (60, 100, 150), (1600, 2300, 3500)
+VERSION = "v2"  # v1 (least-squares errors, seeds 600000+) failed; v2 = bootstrap errors
+SEED0 = 700000
 
 
 def cells():
@@ -42,7 +44,7 @@ def trial(n, dist, p, seed, plx_sample):
         return o
     c = rec[0]
     cen = c["centre"]
-    fit = fit_mixture(l, b, plx, pe, mul, mub, cen, c["scale"][0])
+    fit = fit_mixture_boot(l, b, plx, pe, mul, mub, cen, c["scale"][0], seed=seed)
     sig, ut_l, ut_b = expansion_verdict(fit)
     _, vl, vb, _ = features(l, b, plx, mul, mub)
     xl = cen[2] * np.radians((l - cen[0] + 180) % 360 - 180) / 1000
@@ -57,18 +59,18 @@ def main():
     for f, h in SHA.items():
         assert hashlib.sha256((ROOT / f).read_bytes()).hexdigest() == h, f"{f} changed since freeze"
     ps = np.load(ROOT / "data/derived/phase0_sim_plx_sample.npy")
-    jobs, seed = [], 600000
+    jobs, seed = [], SEED0
     for n, d, p in cells():
         for _ in range(20):
             jobs.append((n, d, p, seed))
             seed += 1
     r = pd.DataFrame(Parallel(n_jobs=10)(delayed(trial)(*j, ps) for j in jobs))
-    r.to_csv(ROOT / "data/derived/phase0_validation_expansion_trials.csv", index=False)
+    r.to_csv(ROOT / f"data/derived/phase0_validation_expansion_{VERSION}_trials.csv", index=False)
     f = r[r.found].copy()
     pe = np.r_[f.p_l_e, f.p_b_e]
-    L = ["# Phase 0 expansion step (mixture model): validation on fresh synthetic skies", "",
+    L = [f"# Phase 0 expansion step (mixture model, {VERSION}: bootstrap errors): validation on fresh synthetic skies", "",
          "Frozen `src/phase0_expansion_mix.py` (SHA " + SHA["src/phase0_expansion_mix.py"][:16] + "…) on groups from the "
-         "frozen finder, fresh seeds from 600000, pre-registered in DECISIONS.md before this ran. Script: "
+         "frozen finder, fresh seeds from " + str(SEED0) + ", pre-registered in DECISIONS.md before this ran. Script: "
          "`src/phase0_validate_expansion.py`. Synthetic groups: 25 pc per axis, 2.5 km/s internal dispersion.", "",
          f"Groups found: {len(f)}/{len(r)}.", "",
          "| N | d (kpc) | p true | found | median p_l, p_b | median σ(p) | expanding (≥ 3σ) |", "|---|---|---|---|---|---|---|"]
@@ -98,7 +100,7 @@ def main():
           "In these synthetic groups the expansion signal across one group dispersion is p·σ_x = 0.75 km/s, against "
           "2.5 km/s internal motion, so single-group detections are hard by construction. Real associations are often "
           "larger (Markarian lists 50–170 pc), which raises the signal. Power is reported, not used as a pass mark."]
-    (ROOT / "results/phase0_expansion_validation.md").write_text("\n".join(L) + "\n")
+    (ROOT / f"results/phase0_expansion_validation_{VERSION}.md").write_text("\n".join(L) + "\n")
     print("\n".join(L))
 
 

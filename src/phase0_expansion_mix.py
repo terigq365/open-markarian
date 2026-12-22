@@ -86,3 +86,56 @@ def expansion_verdict(fit, v_r=0.0, r_kpc=None):
     ut_l, ut_b = fit["p_l"] * a - e1, fit["p_b"] * a - e1
     sig = max(ut_l / (fit["p_l_e"] * a), ut_b / (fit["p_b_e"] * a))
     return sig, ut_l, ut_b
+
+
+# ----------------------------------------------------------------------------------------------------------------
+# v2 (DECISIONS.md, 2026-12-21): bootstrap error bars. v1's least-squares sigma(p) treated the EM membership weights,
+# s and the field model as known; validation showed pulls with robust scatter 1.58 (coverage 50%). Here every star in
+# the window AND every field-shell star is resampled with replacement and the whole mixture (incl. the field model) is
+# refitted; sigma(p) = 1.4826 * MAD of the bootstrap p. The point estimate is still the fit to the original data.
+N_BOOT = 200
+
+
+def _em(X, Y, VL, VB, FV, n_iter=200, tol=1e-8):
+    mu_f = np.median(FV, 0)
+    cov_f = np.cov(FV.T)
+    icov = np.linalg.inv(cov_f)
+    norm_f = 1 / (2 * np.pi * np.sqrt(np.linalg.det(cov_f)))
+    dv = np.c_[VL, VB] - mu_f
+    like_f = norm_f * np.exp(-0.5 * np.einsum("ij,jk,ik->i", dv, icov, dv))
+    cl, cb, s2, f = np.array([np.median(VL), 0.0]), np.array([np.median(VB), 0.0]), 4.0, 0.5
+    ll_old = -np.inf
+    for _ in range(n_iter):
+        rl, rb = VL - (cl[0] + cl[1] * X), VB - (cb[0] + cb[1] * Y)
+        num = f * np.exp(-0.5 * (rl ** 2 + rb ** 2) / s2) / (2 * np.pi * s2)
+        den = num + (1 - f) * like_f
+        r = num / np.maximum(den, 1e-300)
+        ll = np.sum(np.log(np.maximum(den, 1e-300)))
+        cl, _, s2l = _wls(X, VL, r)
+        cb, _, s2b = _wls(Y, VB, r)
+        s2 = max((s2l + s2b) / 2, 0.25)
+        f = float(np.clip(r.mean(), 1e-3, 1 - 1e-3))
+        if abs(ll - ll_old) < tol * max(abs(ll), 1):
+            break
+        ll_old = ll
+    return cl[1], cb[1], r
+
+
+def fit_mixture_boot(l, b, plx, plx_e, mul, mub, centre, sig_pos, n_boot=N_BOOT, seed=0):
+    """As fit_mixture, but p_l_e and p_b_e come from the bootstrap (see block comment)."""
+    fit = fit_mixture(l, b, plx, plx_e, mul, mub, centre, sig_pos)
+    _, vl, vb, d = features(l, b, plx, mul, mub)
+    win, shell, xl, xb = window(l, b, d, plx, plx_e, centre, sig_pos)
+    X, Y, VL, VB = xl[win], xb[win], vl[win], vb[win]
+    FV = np.c_[vl[shell], vb[shell]]
+    rng = np.random.default_rng(seed)
+    bl, bb = [], []
+    for _ in range(n_boot):
+        i = rng.integers(0, len(X), len(X))
+        j = rng.integers(0, len(FV), len(FV))
+        pl, pb, _ = _em(X[i], Y[i], VL[i], VB[i], FV[j])
+        bl.append(pl)
+        bb.append(pb)
+    rs = lambda x: 1.4826 * np.median(np.abs(np.asarray(x) - np.median(x)))
+    fit.update(p_l_e_ls=fit["p_l_e"], p_b_e_ls=fit["p_b_e"], p_l_e=rs(bl), p_b_e=rs(bb), n_boot=n_boot)
+    return fit
