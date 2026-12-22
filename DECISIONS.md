@@ -195,3 +195,15 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
     - |median bias against true-member fits| < 1/3 of the median σ(p);
     - 1σ coverage between 55% and 80% (nominal 68%).
     - The detection rate is reported as power, with no pass mark, because it depends on group size and expansion, which nature sets.
+- **2026-12-21 ~23:30 local: expansion-step validation, run once** (`results/phase0_expansion_validation.md`, `data/derived/phase0_validation_expansion_trials.csv`).
+  - **Passes:**
+    - Bias against true-member fits: +0.10 km/s/kpc (mark < σ/3 = 3.0).
+    - Bias against the true p: −1.2 (p = 30), +1.5 (p = 0).
+    - Groups found: 237/240.
+    - Power at p = 30 (reported, no mark): 85–95% for N ≥ 100, 47–80% for N = 60. The window method gave 24–32%.
+  - **Fails:**
+    - **False expansion 8.3%** (5/60; mark ≤ 5%).
+    - **1σ coverage 50%** (mark 55–80%). The pull scatter is 1.58 (robust), not 1.0, so the quoted σ(p) are too small by ~1.6×.
+    - Likely cause: the least-squares covariance treats the EM membership weights and s as known. It ignores their uncertainty and the field-model uncertainty. The underestimated errors also explain the false-expansion excess (a quoted 3σ is really ~1.9σ, on either of two axes).
+  - **Not used:** this version will not be used for real grading.
+  - **Planned fix (v2):** bootstrap errors (resample stars in the window with replacement and refit the whole mixture; σ = robust spread of the bootstrap p). This is the standard remedy when analytic errors ignore fitted nuisance terms. It will be frozen and validated on **fresh seeds 700000–799999**, with the same pass marks unchanged.
