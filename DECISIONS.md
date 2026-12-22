@@ -211,3 +211,11 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - `src/phase0_expansion_mix.py` `fit_mixture_boot`, SHA-256 `3dac2617e0a784ec88da1d30aab37e556cde5a822f5136148f76afd73118d612`, N_BOOT = 200. The v1 functions are unchanged inside the file, which is why the file hash changed.
   - **Development sanity check** (seeds 230–232, p = 0, N = 100, 2.3 kpc): bootstrap σ(p) is 1.0–1.7× the least-squares σ. Seed 232 gave p_l = −42 ± 9.5, a likely EM mode failure; noted, not tuned away.
   - **Validation:** `src/phase0_validate_expansion.py` with the v2 fit, run once on **fresh seeds 700000–799999**, same grid and **same pass marks** as v1.
+- **Expansion v2 validation, run once** (fresh seeds 700000+; `results/phase0_expansion_validation_v2.md`, `data/derived/phase0_validation_expansion_v2_trials.csv`): **all three pass marks met.**
+  - False expansion at p = 0: 0/60 (mark ≤ 5%).
+  - Bias against true-member fits: −0.95 km/s/kpc (mark < σ/3 = 4.7).
+  - 1σ coverage: 70% (mark 55–80%).
+  - Bias against the true p: −2.2 (p = 30), +0.5 (p = 0).
+  - **Power is lower than v1**, because the errors are now honest (median σ(p) 14.1, against v1's 9.1). Expansion was detected (≥ 3σ) in 25–75% of N = 100–150 groups and 11–26% of N = 60 groups, for these deliberately small, slow synthetic groups (p·σ_x = 0.75 km/s).
+  - The seed-232-type outlier (a likely EM mode failure) did not produce a false expansion here (0/60). It stays on the list as a known risk to inspect in real fits.
+  - **Status:** the group finder v3 (G1, with the detection-limit map) and expansion v2 (G3/G4 on Gaia-defined members) are validated. **Next:** write the amendment to `prereg/phase0_rules.md` that uses them, and push it before any real grading.
