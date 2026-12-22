@@ -89,8 +89,8 @@ def fetch_field():
     r0, r1, d0, d1 = field_box_icrs()
     sql = "\n".join(ln for ln in (ROOT / "queries/mirzoyan1991_field.sql").read_text().splitlines()
                     if not ln.lstrip().startswith("--"))  # comments confuse the archive parser under load
-    # The archive silently caps results (async 50,000 rows; sync 2,000). Fetch Dec strips with sync queries;
-    # any strip that reaches the cap is split in half and refetched, so no row can be dropped silently.
+    # The archive silently caps results (async 50,000 rows; sync 2,000). Fetch Dec strips with async queries;
+    # any strip that reaches CAP (kept at the lower, sync value) is split in half and refetched, so no row can be dropped silently.
     CAP = 2000
     parts, todo = [], list(zip(np.linspace(d0, d1, 121)[:-1], np.linspace(d0, d1, 121)[1:]))
     cache = ROOT / "data/raw/mirzoyan1991_strips"  # one file per finished strip, so a failed run resumes
@@ -103,11 +103,11 @@ def fetch_field():
             parts.append(Table.read(f))
             continue
         q = sql.format(ra0=r0, ra1=r1, de0=a, de1=b, glim=GLIM)
-        for attempt in range(10):
+        for attempt in range(3):
             try:
-                t = Gaia.launch_job(q).get_results()
+                t = Gaia.launch_job_async(q).get_results()  # sync queue times out (DECISIONS.md 2026-12-22)
                 break
-            except Exception as exc:  # archive under load: wait and retry gently (up to ~1 h per strip)
+            except Exception as exc:  # archive under load: wait and retry gently (3 attempts), then stop
                 print(f"strip {a:.3f}-{b:.3f}: attempt {attempt + 1} failed ({str(exc).strip()[:80]}); waiting", flush=True)
                 time.sleep(min(60 * (attempt + 1), 600))
         else:
