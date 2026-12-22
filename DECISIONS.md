@@ -142,7 +142,7 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
     - (c) **Freeze the design, then run the final validation on fresh random seeds not used in development**, with the pass marks fixed beforehand: ≥ 90% recovery for N ≥ 40 at ≤ 2.5 kpc; ≤ 5% of null fields with any accepted group.
     - (d) Amend `prereg/phase0_rules.md` and push before any real grading.
   - The seeds used in development so far (0–1, 1000–1001, …, 8000–8001; 77–79) are excluded from the final validation.
-- **2026-12-22 ~00:30: group finder v3, development results** (development seeds 100–109 per scenario; `src/phase0_dev_scan.py`, `data/derived/phase0_method_dev_v3_candidates.csv`; no real data graded).
+- **2026-12-21 ~23:00 (misdated 2026-12-22 ~00:30 in the first push; corrected): group finder v3, development results** (development seeds 100–109 per scenario; `src/phase0_dev_scan.py`, `data/derived/phase0_method_dev_v3_candidates.csv`; no real data graded).
   - **Changes, in the order tried, kept or dropped:**
     1. Co-moving excess test (ours, in the spirit of the Hunt & Reffert CST): stars in the candidate's sky and distance window whose velocity lies within r_v of the centre, compared with the number expected if they moved like field stars at the same distance (±20%). **Kept.**
     2. Window sized from the candidate's own dispersions: **dropped.** Field stars inflate the dispersions, so contamination feeds itself (traced on seed 3100: the window grew from 329 to 938 stars).
@@ -156,7 +156,7 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
     - Median purity 0.71–0.97, completeness 0.68–0.80.
   - **Against the pass marks fixed beforehand** (≥ 90% recovery for N ≥ 40 at ≤ 2.5 kpc; ≤ 5% false fields): the false-group rate **passes** and N = 100 **passes**. N = 40 at 2.3 kpc (80%) and at 1.0 kpc (30%) **fail**. The pass marks are not being changed.
   - **Not yet done:** the expansion-fit check on recovered groups (p = 30 vs p = 0), the final validation on fresh seeds, and the rules amendment. **Open question for the lead:** either more development for 40-star groups, or freeze and state a detection limit (groups below ~100 hot G < 13 members can't be graded "not real", only "below detection limit").
-- **2026-12-22: group finder FROZEN** (lead's decision: freeze and state a detection limit rather than develop further).
+- **2026-12-21 23:11: group finder FROZEN** (first pushed as 2026-12-22; date corrected from the commit clock) (lead's decision: freeze and state a detection limit rather than develop further).
   - Frozen code: `src/phase0_groups.py` `find_groups_v3`, SHA-256 `2d13321891210d7bcb08d8c22fe2f464b9f6a8b713864e542fbde2396e326dfa`, with **S_min = 6.0**.
   - Final validation (`src/phase0_validate.py`) uses **fresh seeds 500000–599999**, never used in development, and runs once.
   - **Grid:** N ∈ {25, 40, 60, 100, 150} hot members × distance ∈ {1.0, 1.6, 2.3, 3.0, 3.5} kpc, expansion p = 30 km/s/kpc, field 100/deg², 20 fields per cell. Controls: 50 null fields at 100/deg², 50 at 200/deg², and 20 fields of N = 100 at 2.3 kpc with p = 0 (false-expansion check).
@@ -166,3 +166,14 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
     - purity, completeness and recovered distance;
     - the expansion verdict on recovered groups (fit of `src/expansion.py`; ≥ 3σ on at least one axis, per the rules), with the bias of p.
   - **Pass marks** (unchanged from before development): ≤ 5% fields with a false group; ≥ 90% recovery for N ≥ 40 at ≤ 2.5 kpc. Each cell is reported as pass or fail. The **detection limit** for the rules amendment is set from this map: cells with recovery ≥ 90% define where "not recovered" may be read as evidence against a group. Elsewhere the verdict is "below detection limit".
+- **2026-12-21 ~23:40: final validation of the frozen group finder, run once** (`results/phase0_method_validation.md` and `.png`, trials in `data/derived/phase0_validation_trials.csv`).
+  - **Freeze gap closed:** the synthetic-sky generator `src/phase0_simulate.py` was not fingerprinted at the freeze. Its SHA-256 at this run is `d19a336076ed1dffaab22c229f2b990d1ce854b3c03cad03aa6e00a89c068b38`; it has not been edited since the development runs.
+  - **Group finding, against the pass marks set before development:**
+    - False groups: 1.9% of all 620 fields; 0% of the 100 null fields. **Pass** overall. One cell, N = 60 at 1.0 kpc, had 25% (5 of 20 fields), above the 5% mark, so that cell **fails**.
+    - Recovery for N ≥ 40 at ≤ 2.5 kpc: **FAIL** at N = 40 at 1.0 kpc (25%), N = 40 at 2.3 kpc (70%) and N = 60 at 1.0 kpc (60%). It reaches ≥ 90% from N ≥ 60 at 1.6–3.5 kpc and N ≥ 100 everywhere.
+    - Recovered groups: purity 0.89–0.97, completeness 0.72–0.74, distance within 0.1–0.4%.
+  - **New problem: the expansion measurement on these members is biased low and has low power.**
+    - Planted p = 30 km/s/kpc came out at a median 13–20. Expansion was detected (≥ 3σ) in only 24–32% of recovered groups with N ≥ 100, and 0–10% for smaller groups.
+    - The fit errors (~9.6 km/s/kpc for N ≥ 100) equal the ideal value for perfectly known members, so the low power is mostly intrinsic to the synthetic groups (25 pc, 2.5 km/s, p·σ_x = 0.75 km/s). The **bias is caused by the method**: the velocity window (2 × σ_v at the best scale) trims the stars whose motion carries the expansion signal.
+    - False expansion: 0/20 for p = 0, so the method doesn't invent expansion.
+  - **Consequence:** the frozen group finder is fit for G1 (is there a group, where, at what distance), within the detection-limit map. It is **not** fit to supply members for G3/G4 as they stand. A separate expansion-membership step is needed (for example a spatial + distance window with a wider velocity cut and a modelled field background). It will be developed and validated on its own fresh seeds, and pre-registered before any real data is used. M1 (historical members) is unaffected.
