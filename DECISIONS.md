@@ -142,3 +142,17 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
     - (c) **Freeze the design, then run the final validation on fresh random seeds not used in development**, with the pass marks fixed beforehand: ≥ 90% recovery for N ≥ 40 at ≤ 2.5 kpc; ≤ 5% of null fields with any accepted group.
     - (d) Amend `prereg/phase0_rules.md` and push before any real grading.
   - The seeds used in development so far (0–1, 1000–1001, …, 8000–8001; 77–79) are excluded from the final validation.
+- **2026-12-22 ~00:30: group finder v3, development results** (development seeds 100–109 per scenario; `src/phase0_dev_scan.py`, `data/derived/phase0_method_dev_v3_candidates.csv`; no real data graded).
+  - **Changes, in the order tried, kept or dropped:**
+    1. Co-moving excess test (ours, in the spirit of the Hunt & Reffert CST): stars in the candidate's sky and distance window whose velocity lies within r_v of the centre, compared with the number expected if they moved like field stars at the same distance (±20%). **Kept.**
+    2. Window sized from the candidate's own dispersions: **dropped.** Field stars inflate the dispersions, so contamination feeds itself (traced on seed 3100: the window grew from 329 to 938 stars).
+    3. Seeding from HDBSCAN per-star probability ≥ 0.5: **dropped**; every star in the blobs scored ≥ 0.5.
+    4. Quintana's cluster_selection_epsilon = 30 vs 0: **no effect** on these fields. Kept at 30 as published. I briefly blamed epsilon before testing it; that was wrong and is corrected here.
+    5. Matched filter over fixed scales σ_pos ∈ {15, 25, 40, 60} pc × σ_v ∈ {1.5, 2.5, 4} km/s, re-centring twice: **kept.**
+    6. Significance first as (N − E)/√E: **wrong for small counts** (false S up to 16). Replaced by the exact Poisson tail converted to a one-sided Gaussian σ, with N ≥ 15 members. **Kept.**
+  - **Result at S_min = 6** (90 development fields):
+    - Fields with any false group: 3/90 (3%).
+    - Recovery per 10: N = 100 at 2.3 kpc: 10 (not expanding), 10 (expanding), 9 (200/deg²). N = 40: 8 at 2.3 kpc, 6 at 3.5 kpc, 3 at 1.0 kpc. N = 25 at 2.3 kpc: 1.
+    - Median purity 0.71–0.97, completeness 0.68–0.80.
+  - **Against the pass marks fixed beforehand** (≥ 90% recovery for N ≥ 40 at ≤ 2.5 kpc; ≤ 5% false fields): the false-group rate **passes** and N = 100 **passes**. N = 40 at 2.3 kpc (80%) and at 1.0 kpc (30%) **fail**. The pass marks are not being changed.
+  - **Not yet done:** the expansion-fit check on recovered groups (p = 30 vs p = 0), the final validation on fresh seeds, and the rules amendment. **Open question for the lead:** either more development for 40-star groups, or freeze and state a detection limit (groups below ~100 hot G < 13 members can't be graded "not real", only "below detection limit").
