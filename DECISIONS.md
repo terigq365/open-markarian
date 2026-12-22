@@ -156,3 +156,13 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
     - Median purity 0.71–0.97, completeness 0.68–0.80.
   - **Against the pass marks fixed beforehand** (≥ 90% recovery for N ≥ 40 at ≤ 2.5 kpc; ≤ 5% false fields): the false-group rate **passes** and N = 100 **passes**. N = 40 at 2.3 kpc (80%) and at 1.0 kpc (30%) **fail**. The pass marks are not being changed.
   - **Not yet done:** the expansion-fit check on recovered groups (p = 30 vs p = 0), the final validation on fresh seeds, and the rules amendment. **Open question for the lead:** either more development for 40-star groups, or freeze and state a detection limit (groups below ~100 hot G < 13 members can't be graded "not real", only "below detection limit").
+- **2026-12-22: group finder FROZEN** (lead's decision: freeze and state a detection limit rather than develop further).
+  - Frozen code: `src/phase0_groups.py` `find_groups_v3`, SHA-256 `2d13321891210d7bcb08d8c22fe2f464b9f6a8b713864e542fbde2396e326dfa`, with **S_min = 6.0**.
+  - Final validation (`src/phase0_validate.py`) uses **fresh seeds 500000–599999**, never used in development, and runs once.
+  - **Grid:** N ∈ {25, 40, 60, 100, 150} hot members × distance ∈ {1.0, 1.6, 2.3, 3.0, 3.5} kpc, expansion p = 30 km/s/kpc, field 100/deg², 20 fields per cell. Controls: 50 null fields at 100/deg², 50 at 200/deg², and 20 fields of N = 100 at 2.3 kpc with p = 0 (false-expansion check).
+  - **Reported:**
+    - recovery (purity ≥ 0.5 and completeness ≥ 0.5) per cell;
+    - fraction of fields with any accepted false group;
+    - purity, completeness and recovered distance;
+    - the expansion verdict on recovered groups (fit of `src/expansion.py`; ≥ 3σ on at least one axis, per the rules), with the bias of p.
+  - **Pass marks** (unchanged from before development): ≤ 5% fields with a false group; ≥ 90% recovery for N ≥ 40 at ≤ 2.5 kpc. Each cell is reported as pass or fail. The **detection limit** for the rules amendment is set from this map: cells with recovery ≥ 90% define where "not recovered" may be read as evidence against a group. Elsewhere the verdict is "below detection limit".
