@@ -84,3 +84,8 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - **No expansion velocity** appears, so the ~5 vs ~10 km/s question stays open.
   - Its modern Cyg OB identification is to be checked against the literature before any rule is written.
 - The `fetch_field` download is now resumable: finished strips are cached in git-ignored `data/raw/mirzoyan1991_strips/`, with retries spaced up to 10 min.
+- **ESA archive down; provisional route (logged before any result from it).** ESA's async jobs fail (500), its sync jobs time out (408) or are rejected (503, "150 queued jobs"), and Heidelberg ARI returns 503. GAVO (dc.g-vo.org) serves `gaia.dr4lite`, the DR4 gaia_source cut down to basic columns, without `tentative_parallax_bias` or `teff`. Provisional run:
+  1. Field from GAVO in 1° Dec strips (`src/fetch_gavo_field.py`), cut to the exact box of the ESA COUNT. The total must equal 69,721, and values must match the 2 ESA strips already downloaded.
+  2. Bias: a constant −0.0587 mas, the median `tentative_parallax_bias` of the 26,480 ESA DR4 stars (G < 13) in the Per OB1 field. The 16–84% range is −0.0613 to −0.0559, and by G bin: 6–9: −0.0569, 9–11: −0.0570, 11–13: −0.0592. Raw parallax is also reported.
+  3. Sample B "hot" uses the II/4 and Skiff legs only; the teff leg waits for ESA.
+  Outputs are labelled **provisional**. The result of record is the exact pre-registered recipe on ESA data, once the archive accepts jobs.

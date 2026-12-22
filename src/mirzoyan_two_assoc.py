@@ -67,8 +67,19 @@ def in_field_b1900(ra, dec):
 
 
 # ---------------------------------------------------------------- data
+PROVISIONAL = __import__("os").environ.get("SOURCE") == "gavo"
+BIAS_CONST = -0.0587
+SUFFIX = ("_provisional_gavo" + ("_rawplx" if __import__("os").environ.get("RAWPLX") == "1" else "")) if __import__("os").environ.get("SOURCE") == "gavo" else ""  # median ESA tentative_parallax_bias, Per OB1 field (DECISIONS.md 2026-12-21)
+
+
 def fetch_field():
     from astropy.table import Table
+    if PROVISIONAL:  # GAVO gaia.dr4lite fallback: no bias or teff columns
+        t = Table.read(ROOT / "data/raw/mirzoyan1991_field_gavo_dr4lite.ecsv").to_pandas()
+        t["tentative_parallax_bias"] = BIAS_CONST if __import__("os").environ.get("RAWPLX") != "1" else 0.0
+        t["teff"] = np.nan
+        t["parallax_over_error"] = t.parallax / t.parallax_error
+        return t
     if RAW.exists():
         return Table.read(RAW).to_pandas()
     import time
@@ -244,7 +255,7 @@ def main():
     xm = crossmatch(j, g)
     j = j.merge(xm, on="blanco_no")
     j = j.merge(g, on="source_id", how="left", suffixes=("", "_g"))
-    j.to_csv(ROOT / "data/derived/mirzoyan1991_dr4_crossmatch.csv", index=False,
+    j.to_csv(ROOT / f"data/derived/mirzoyan1991_dr4_crossmatch{SUFFIX}.csv", index=False,
              columns=["blanco_no", "table", "association", "sptype", "V", "V_b", "dV", "dV_flag", "id_status",
                       "pos_source", "match_status", "source_id", "sep_arcsec", "phot_g_mean_mag", "parallax",
                       "tentative_parallax_bias", "plx_c", "parallax_error", "pmra", "pmdec", "pmra_error",
@@ -338,7 +349,7 @@ def main():
           "## Identification and matching (168 stars)", "", "| status | n |", "|---|---|"]
     L += [f"| {k} | {v} |" for k, v in status_counts.items()]
     L += ["", "Per-star table: `data/derived/mirzoyan1991_dr4_crossmatch.csv`.", ""]
-    (ROOT / "results/mirzoyan1991_two_associations.md").write_text("\n".join(L) + "\n")
+    (ROOT / f"results/mirzoyan1991_two_associations{SUFFIX}.md").write_text("\n".join(L) + "\n")
 
     import matplotlib
     matplotlib.use("Agg")
@@ -354,7 +365,7 @@ def main():
     ax[1].scatter(A.pmra, A.pmdec, c=A.p_near, cmap="coolwarm", s=14)
     ax[1].set(xlabel="pmra (mas/yr)", ylabel="pmdec (mas/yr)", title="Sample A proper motions (colour: P(near))")
     fig.tight_layout()
-    fig.savefig(ROOT / "results/mirzoyan1991_two_associations.png", dpi=130)
+    fig.savefig(ROOT / f"results/mirzoyan1991_two_associations{SUFFIX}.png", dpi=130)
     print("\n".join(L))
 
 
