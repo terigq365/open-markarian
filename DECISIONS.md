@@ -219,3 +219,10 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - **Power is lower than v1**, because the errors are now honest (median σ(p) 14.1, against v1's 9.1). Expansion was detected (≥ 3σ) in 25–75% of N = 100–150 groups and 11–26% of N = 60 groups, for these deliberately small, slow synthetic groups (p·σ_x = 0.75 km/s).
   - The seed-232-type outlier (a likely EM mode failure) did not produce a false expansion here (0/60). It stays on the list as a known risk to inspect in real fits.
   - **Status:** the group finder v3 (G1, with the detection-limit map) and expansion v2 (G3/G4 on Gaia-defined members) are validated. **Next:** write the amendment to `prereg/phase0_rules.md` that uses them, and push it before any real grading.
+- **2026-12-22 morning: rules Amendment 1 written and pushed before any real grading** (`prereg/phase0_rules.md` section 13; lead approved going ahead).
+  - The grading rules now use the validated methods: group finder v3 for G1, and the expansion mixture v2 (bootstrap errors) for M2 in G3/G4. Both are pinned by SHA-256.
+  - The input cut is now parallax_over_error > 10, as in the validation (it was > 5).
+  - The detection limit comes from the validation map: N_lim = 100 hot stars at 1.0–1.6 kpc and 60 at 1.6–3.5 kpc, with no limit stated outside that range. A non-detection is worded "no compact group with ≥ N_lim members", never "not real".
+  - Two conservative additions that can only downgrade a verdict, and that were not part of the validation: the control-box check (a region whose two control boxes both hold accepted groups becomes *ambiguous*), and the M2 stability flag.
+  - **Correction to an earlier summary:** the finder validation failed the ≤ 5% false-group mark in **two** cells, N = 60 at 1.0 kpc (25%) and N = 100 at 3.0 kpc (10%), not one. Both are written into the rules, together with how extra groups are treated.
+  - Before grading: rewire `src/phase0_grade.py`, pass an exact-reproduction regression test on validation fields, then run Per I first (expected in advance: a real group at about 2.2–2.3 kpc). If the Per I check fails, stop and report.

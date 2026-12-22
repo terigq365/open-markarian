@@ -1,5 +1,7 @@
 # Phase 0 rules: grading Markarian's 1952 O-associations with Gaia DR4
 
+**Amended 2026-12-22 (section 13): the group finder and the Gaia-member expansion fit are replaced by validated methods.**
+
 Written and pushed **before** any Gaia data is looked at for any association on this list except Per I (Per OB1),
 which is marked *seen before rules* everywhere. Changes after the push go in `DECISIONS.md` with the date and the
 reason, and are pushed before the affected analysis runs.
@@ -124,3 +126,109 @@ Until then, G4 reports the numbers and no A2 verdict.
   the south.
 - HDBSCAN settings are fixed here. A second setting (min_cluster_size 20) is run **only** as a reported sensitivity
   check, never to replace the result.
+
+---
+
+## 13. Amendment 1 (2026-12-22): validated methods replace sections 6 and 8 (M2)
+
+Written and pushed **before** any real association is graded. No Gaia data for any association except Per I has been
+looked at. Reasons and the full test record are in `DECISIONS.md` (2026-12-21 entries). In short, synthetic tests showed that
+the HDBSCAN set-up in section 6 finds phantom groups and misses real ones. The replacement methods were then frozen
+and validated once each, on fresh random seeds, against pass marks fixed beforehand. The sections below **replace**
+the old text where they say so. Everything else above still applies unchanged.
+
+### 13.1 Frozen code (checked by SHA-256 before every grading run; a mismatch stops the run)
+
+| file | role | SHA-256 |
+|---|---|---|
+| `src/phase0_groups.py` (`find_groups_v3`, S_min = 6.0) | group finder, G1 | `2d13321891210d7bcb08d8c22fe2f464b9f6a8b713864e542fbde2396e326dfa` |
+| `src/phase0_expansion_mix.py` (`fit_mixture_boot`, `expansion_verdict`) | expansion on Gaia-defined members, G3/G4 | `3dac2617e0a784ec88da1d30aab37e556cde5a822f5136148f76afd73118d612` |
+| `src/phase0_simulate.py` | synthetic sky used to validate both | `d19a336076ed1dffaab22c229f2b990d1ce854b3c03cad03aa6e00a89c068b38` |
+
+Validation reports: `results/phase0_method_validation.md` (finder) and `results/phase0_expansion_validation_v2.md`
+(expansion). The bootstrap random seed for real fits is fixed at **20261222**.
+
+### 13.2 Input stars (replaces section 6.1, "Search")
+
+These are hot stars (section 4) in the search region with **parallax_over_error > 10** and RUWE < 1.4. That is the
+cut used in the validation (the old rule said > 5). The **field density** is the number of input stars per deg² of
+the search region, and it is reported for each region. The validation tested 100 and 200 per deg².
+
+### 13.3 Grade G1 (replaces sections 6.1–6.4; section 6.5 still applies)
+
+1. `find_groups_v3` runs on the input stars, with Galactic l, b, corrected parallax and its error, μ_l* and μ_b.
+2. **Candidate:** an *accepted* group (co-moving excess S ≥ 6, member position dispersion < 100 pc, velocity
+   dispersion < 4 km/s) whose centre (l₀, b₀) lies inside the association region.
+3. **Controls:** the finder also runs on the two control boxes of section 6.3. Their accepted groups are reported
+   as an empirical check on false groups in that part of the sky.
+4. **Verdict:**
+   - *Real group:* a candidate exists and **not both** control boxes contain an accepted group.
+   - *Ambiguous:* a candidate exists, but both control boxes also contain accepted groups. It is reported as
+     ambiguous and never rounded up.
+   - *No group above the detection limit:* there is no candidate, the field density is ≤ 200 per deg², and the
+     distance is inside the tested range (13.4). The finding is worded exactly as "no compact group with ≥ N_lim hot
+     members was found", never as "not real".
+   - *Below detection limit / outside tested conditions:* there is no candidate, and the density or the distance is
+     outside what was tested.
+5. **Extra groups.** The validation found extra accepted groups in fields that also hold a real group: 25% of
+   fields at N = 60, 1.0 kpc, and 10% at N = 100, 3.0 kpc. Both cells failed the ≤ 5% mark. So when an association
+   region holds more than one candidate, section 6.5 picks the one used, and each other candidate is reported as an
+   *extra group, unconfirmed*. Extra groups don't count as real groups in the whole-list summary unless DR4 radial
+   velocities confirm them (section 10).
+
+### 13.4 Detection limit (from the validation map; never changed after real results)
+
+N_lim is the number of hot input stars a compact group needs for ≥ 90% recovery at every larger tested size:
+
+| group distance | N_lim |
+|---|---|
+| 1.0–1.6 kpc | 100 |
+| 1.6–3.5 kpc | 60 |
+| < 1.0 or > 3.5 kpc | not tested, no limit stated |
+
+These limits hold for groups like the simulated ones (25 pc per axis, 2.5 km/s internal dispersion, moving with the
+field). Larger or looser associations, and fields much sparser than 100 per deg², were **not** tested. For them, a
+non-detection is reported with that caveat. The validation's recovery failures (N = 40 at 1.0 and 2.3 kpc, N = 60 at
+1.0 kpc) are quoted in the paper alongside this table.
+
+### 13.5 M2 and G3/G4 on Gaia-defined members (replaces the M2 part of sections 5 and 8)
+
+- **M2** = the members of the candidate used, as returned by `find_groups_v3`. The group distance (G2) is still
+  computed from them as in section 7.
+- **M2 expansion:** `fit_mixture_boot` with the finder's centre and its best-scale σ_pos, run on all input stars.
+  The validation showed that a plain fit to the finder's members is biased low, so it is not the M2 result.
+  `expansion_verdict` gives ũ and the significance: the larger of the two axes' ũ / σ(ũ), with σ from the bootstrap.
+  *Expanding under M2* means a significance ≥ 3, the same rule the validation used.
+- **Perspective term e₁:** if ≥ 5 members have a DR4 radial velocity, V_r is their median, used as in section 8.
+  The v_r = 0 result is always reported too, because the synthetic validation used v_r = 0.
+- **Too few stars:** M2 needs an effective member count (`n_eff`) ≥ 10 to count toward *expanding*. Section 8's
+  rule otherwise applies.
+- **Stability flag (only ever downgrades a verdict):** the validation logged one likely EM failure on a development
+  sky. So the plain `src/expansion.py` fit to the M2 members is also computed. If the two values of p differ on
+  either axis by more than 3 × the bootstrap σ, the M2 fit is flagged *unstable* and counts as *not detected*. Both
+  values are reported.
+- **M1 is unchanged:** published O–B2 stars, fitted with `src/expansion.py` (reproduced on Per OB1).
+- The G3 verdicts (*expanding* only if ≥ 3σ under **both** M1 and M2, then *mixed*, then *not detected*) and G4
+  are unchanged.
+
+### 13.6 Power, stated in advance
+
+On the small, slow synthetic groups, M2 found expansion in 25–75% of groups with N = 100–150 and in 11–26% with
+N = 60. *Not detected* therefore often means "too little signal", not "not expanding". This is stated in the paper.
+
+### 13.7 Order of work before any grading
+
+1. Rewire `src/phase0_grade.py` to these functions only. The retired HDBSCAN code from section 6 is removed from
+   the grading path.
+2. **Regression test:** on three fields from the finder validation set and three from the expansion validation
+   set, the rewired pipeline must reproduce the saved validation outputs exactly (the same accepted groups and the
+   same p and σ(p)). Otherwise nothing is graded.
+3. **Per I first (seen before rules).** Expected in advance: Per OB1 is a *real group* at about 2.2–2.3 kpc, the
+   distance found from DR4 earlier. If the pipeline doesn't find it, the run stops and the difference is reported,
+   with nothing tuned.
+4. Then all 25, in Markarian's order, with ESA data (not the mirror), corrected parallaxes and the raw-parallax
+   repeat.
+
+### 13.8 Sensitivity checks (reported only, never replacing the result; replaces the last bullet of section 12)
+
+S_min = 5 and S_min = 7 are reported. So are N_BOOT = 400 and a second bootstrap seed, 20261223.
