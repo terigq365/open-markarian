@@ -124,3 +124,21 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - **The fit itself is fine:** on the planted stars alone it gives p_l = 33 ± 7, p_b = 56 ± 12 (true 40).
   - **Bug found by the same test:** `df.mul` returns the DataFrame's multiply method, not the column, so the script would have crashed on real data. It now uses `df["mul"]`.
   - The rules will be amended **before** any real grading: a revised group-finding step that must pass a synthetic recovery test and a false-positive test, with the amendment pushed first. The planted-group test is marked `xfail(strict=True)` until then.
+- **2026-12-21 ~23:30: group-finder redesign, development notes (no real data graded).**
+  - **Literature read** (via the arXiv HTML; parts read only as fetch-tool summaries are marked):
+    - Quintana et al. 2025 (arXiv:2512.05854 v3), Sec. 2.1–2.2 and App. A–B: HDBSCAN on X, Y, Z [pc] plus 6·V_l, 6·V_b [pc per km/s], LSR-corrected; min_cluster_size 15, min_samples 10, leaf selection, epsilon 30; bootstrap group probability > 0.5; position dispersion < 100 pc and velocity dispersion < 4 km/s; reported false-positive rate ~0.5%; census within 1 kpc.
+    - Hunt & Reffert 2021 (arXiv:2012.04267) Sec. 2.3 (verbatim): features (λ, ϕ, μ, ϖ) RobustScaled, no reweighting. Sec. 3.3, 4.2, 5.2 (summary only): min_samples 10, leaf selection better; HDBSCAN gives many false positives in dense fields; a CST significance test ≥ 3σ is needed (precision 0.47 without it).
+    - Hunt & Reffert 2023 (arXiv:2303.13424) Sec. 3.1–3.3: CST > 3σ kept; members with probability < 50% dropped.
+  - **Implemented:** `src/phase0_groups.py`, the Quintana recipe. The LSR correction matches astropy to 0.001 km/s.
+  - **Simulator:** `src/phase0_simulate.py`, a synthetic field calibrated on the already-seen Per OB1 field. The earlier "nan" percentiles came from 626 stars without parallaxes; corrected-parallax percentiles 5/25/50/75/95 = 0.277/0.456/0.877/1.605/3.72 mas.
+  - **Smoke run** (2 seeds per scenario, 10 bootstraps; `data/derived/phase0_method_dev_smoke_trials.csv`): the recipe as published **does not meet the bar at 1–4 kpc in these fields.**
+    - Every null field had 1–4 accepted false groups.
+    - Planted groups were recovered in about half the trials, with purity 0.5–0.65.
+    - The planted expansion was detected in 1 of 6 recoveries.
+  - **Diagnostics** (3 seeds): false groups often reach bootstrap probability 1.0 (the astrometric errors are too small for the bootstrap to break them). Most have velocity dispersion 5–10 km/s, but some pass the 4 km/s cut. True groups pick up ~30% field contaminants.
+  - **Next, by design:**
+    - (a) A null calibrated on each field itself: shuffle velocities among stars at similar distance and rerun, with a threshold from the shuffles (in the spirit of the Hunt & Reffert CST).
+    - (b) Member cleaning by per-star bootstrap probability (Quintana App. B.1) and kinematic clipping.
+    - (c) **Freeze the design, then run the final validation on fresh random seeds not used in development**, with the pass marks fixed beforehand: ≥ 90% recovery for N ≥ 40 at ≤ 2.5 kpc; ≤ 5% of null fields with any accepted group.
+    - (d) Amend `prereg/phase0_rules.md` and push before any real grading.
+  - The seeds used in development so far (0–1, 1000–1001, …, 8000–8001; 77–79) are excluded from the final validation.
