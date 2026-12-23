@@ -232,3 +232,57 @@ N = 60. *Not detected* therefore often means "too little signal", not "not expan
 ### 13.8 Sensitivity checks (reported only, never replacing the result; replaces the last bullet of section 12)
 
 S_min = 5 and S_min = 7 are reported. So are N_BOOT = 400 and a second bootstrap seed, 20261223.
+
+## 14. Amendment 2 (2026-12-23): stars with no RUWE value
+
+Written and pushed **before** any association is graded and before the check in 14.4 is run. Only the Per I field
+(already seen) was used to write it.
+
+### 14.1 Why
+
+DR4 leaves `ruwe` empty on purpose for some stars. The DR4 data model (Gaia documentation, `gaia_source`, `ruwe`) lists
+them: stars with only a two-parameter solution, and stars whose astrometry comes from the source-environment or
+crowded-field pipelines or from a **non-single-star (binary) solution**. "RUWE < 1.4" silently drops them all. In the
+Per I field that is 657 of 3,987 stars with teff ≥ 10,000 K (16%). By their `astrometric_params` code, 511 of the 657
+have a binary-type solution (508 orbital, code 2079; 3 VIM, code 4127). The other 146 (code 31) have no
+`tentative_parallax_bias`. Hot stars are often binaries, so dropping binaries for being binaries would bias the sample.
+
+A second fault was found in the grading code: a missing `tentative_parallax_bias` was treated as zero. That would shift a
+star at 2.3 kpc by about 0.06 mas, to about 2.6 kpc.
+
+### 14.2 The rule (replaces "RUWE < 1.4" in sections 3, 5 and 13.2)
+
+A star has **usable astrometry** if parallax, proper motion and `tentative_parallax_bias` are all present, **and** RUWE is
+either < 1.4 or empty. All other cuts are unchanged. In particular:
+
+- RUWE ≥ 1.4 is still rejected.
+- A star with no `tentative_parallax_bias` is not used, in the raw-parallax repeat too, so both runs use the same stars.
+  No star is ever given a correction of zero by default.
+- A known DR4 fault leaves about 3.5 million binary sources with no parallax or proper motion in `gaia_source`
+  (Gaia DR4 known issues, "MissingPMParallax"; their values are in the `nss_*` tables). They are **not** recovered,
+  because most have acceleration (jerk) fits, whose proper motion includes orbital motion. The number of hot stars lost
+  this way is reported for each field.
+- The number of stars let in with an empty RUWE is reported for each field and each group.
+
+### 14.3 Always reported beside it
+
+Every association is also graded with the old cut (RUWE < 1.4 only). If G1 or G3 differs between the two, the
+association is marked *depends on the binary-star rule* and isn't counted as a firm result in the whole-list summary.
+
+### 14.4 Check on synthetic skies, with pass marks fixed now
+
+The validation in section 13 had no such stars. `src/phase0_validate_ruwe.py` repeats it with 20% of all stars, group
+members included, made worse: parallax error × 1.3, and an extra 3 km/s of random velocity on each sky axis. In the Per I
+field the parallax errors are 1.26 times larger (medians 0.0089 and 0.0071 mas), and hot stars with an empty RUWE near the
+Per OB1 distance show about 1.0–1.6 km/s of extra scatter, so 3 km/s is about twice what is seen. The frozen code isn't
+changed. Seeds start at 800000, and it runs once.
+
+| test | fields | pass mark |
+|---|---|---|
+| no planted group, 100 and 200 stars per deg² | 100 each | ≤ 5% of fields with a false group, at each density |
+| group at the stated limit: N = 100 at 1.0 kpc; N = 60 at 1.6, 2.3 and 3.5 kpc | 100 each | ≥ 90% recovered, in every cell |
+| planted group not expanding (N = 100, 2.3 kpc, p = 0) | 100 | ≤ 5% of recovered groups called expanding |
+
+The same skies without the extra errors are run beside them, for comparison only. **If any mark is failed, the old cut
+(RUWE < 1.4 only) stays the main result**, the new rule is reported as the sensitivity check, and the missing bias is
+still never set to zero.

@@ -257,3 +257,9 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - **Wording corrected:** `docs/per_ob1_history.md` said "one group". It now says most near stars are at the main distance and a few are foreground.
   - **Open, must be settled BEFORE any Phase 0 grading:** `prereg/phase0_rules.md` also uses RUWE < 1.4, so it would drop stars with no RUWE. How to treat them needs an amendment, pushed first. If they are let in, the validated input conditions change, and that has to be checked.
   - Sources read: Hovhannessian, Tovmassian & Epremian 1995 (Astrofizika 38, 528), which repeats the two-association picture; de Burgos et al. 2020 (arXiv:2008.13299), abstract to Sec. 2 only.
+- **2026-12-23: why RUWE is missing, and a rule for it** (`prereg/phase0_rules.md` section 14, Amendment 2).
+  - **Explained by the Gaia documentation** (DR4 data model, `gaia_source`, `ruwe`): the value is left empty for two-parameter solutions and for astrometry from the source-environment, crowded-field or binary-star pipelines. This replaces "the reason isn't known" in the entry above. In the Per I field, 2,871 of the 3,497 stars with no RUWE have binary-type `astrometric_params` codes. The other 626 have code 31 and no parallax bias. They may be source-environment solutions, but that isn't checked.
+  - **Rule:** an empty RUWE no longer rejects a star that has full astrometry and a parallax bias. The old cut is always reported beside it.
+  - **Code fault found:** `phase0_grade.py` turned a missing parallax bias into zero. No real association had been graded with it. Such stars are now left out.
+  - **Known DR4 issue** (ESA DR4 known-issues page, read 2026-12-23): about 3.5 million binary sources have no parallax or proper motion in `gaia_source`. They are counted, not recovered.
+  - The check on synthetic skies and its pass marks are in section 14.4, pushed before it runs.
