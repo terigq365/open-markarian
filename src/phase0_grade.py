@@ -1,7 +1,7 @@
 """Phase 0: grade Markarian's 1952 O-associations with Gaia DR4.
 
 Rules: prereg/phase0_rules.md (pushed before any Gaia look), implementation details in DECISIONS.md (2026-12-21),
-comparison rules prereg/phase0_ambartsumian_comparison.md. Methods (rules section 13, Amendment 1): frozen group finder
+comparison rules prereg/phase0_ambartsumian_comparison.md. Stars with no RUWE: rules section 14 (Amendment 2). Methods (rules section 13, Amendment 1): frozen group finder
 src/phase0_groups.py find_groups_v3 (G1) and frozen mixture expansion fit src/phase0_expansion_mix.py (M2); M1 uses
 Melnik & Dambis 2020 (arXiv:2002.05044) via src/expansion.py, reproduced on Per OB1. Parallax: corrected = parallax - tentative_parallax_bias (arXiv:2612.03167).
 
@@ -32,7 +32,8 @@ SYS_UAS = 5.0
 HOT_RE = r"^(O|B\d)"
 OB2_RE = r"^(O|B[01](?!\d)|B2(?![\d.]))"  # M1: O-B2 only (rules section 5); B0.5, B1.5 in; B2.5, B3 out
 COLS = ("source_id, ra, dec, l, b, parallax, parallax_error, parallax_over_error, tentative_parallax_bias, "
-        "pmra, pmdec, pmra_error, pmdec_error, ruwe, phot_g_mean_mag, radial_velocity, radial_velocity_error, teff")
+        "pmra, pmdec, pmra_error, pmdec_error, ruwe, astrometric_params, astrometry_origin, "
+        "phot_g_mean_mag, radial_velocity, radial_velocity_error, teff")
 
 
 # ----------------------------------------------------------------- table and boxes
@@ -247,9 +248,21 @@ def area_deg2(bx):
     return 2 * bx["half_w"] * (np.sin(np.radians(bx["b1"])) - np.sin(np.radians(bx["b0"]))) * 180 / np.pi
 
 
-def input_stars(df):
-    """Section 13.2: hot stars with parallax_over_error > 10 and RUWE < 1.4 (and finite astrometry)."""
-    ok = ((df.parallax_over_error > POE_MIN) & (df.ruwe < 1.4) & np.isfinite(df.plx_c) & (df.plx_c > 0)
+def corrected_parallax(d, raw=False):
+    """parallax - tentative_parallax_bias. A star with no bias gets NaN and is not used, in the raw repeat too (rules
+    section 14.2); it never gets a correction of zero by default."""
+    return (d.parallax - (0 if raw else d.tentative_parallax_bias)).where(d.tentative_parallax_bias.notna())
+
+
+def ruwe_ok(df, allow_empty=False):
+    """Main result: RUWE < 1.4 (section 14.5). allow_empty: also stars with no RUWE, mostly binary-star solutions (the
+    section 14.2 rule, which failed its check and is reported beside the main result only)."""
+    return (df.ruwe < 1.4) | (df.ruwe.isna() & allow_empty)
+
+
+def input_stars(df, allow_empty=False):
+    """Section 13.2 with 14.2 and 14.5: parallax_over_error > 10, usable astrometry."""
+    ok = ((df.parallax_over_error > POE_MIN) & ruwe_ok(df, allow_empty) & np.isfinite(df.plx_c) & (df.plx_c > 0)
           & np.isfinite(df["mul"]) & np.isfinite(df["mub"]))
     return df[ok].reset_index(drop=True)
 
@@ -315,21 +328,22 @@ def rv_peak(m):
     return int((np.abs(rv - rv.median()) <= 10).sum()) if len(rv) else 0
 
 
-def grade_one(row, regions, raw, seed=BOOT_SEED):
+def grade_one(row, regions, raw, seed=BOOT_SEED, allow_empty=False):
     tag = row.key
     sb = box(row.lc, row.half_w, row.b_old_min, row.b_old_max, PAD)
     ab = box(row.lc, row.half_w, row.b_old_min, row.b_old_max, 0.0)
-    prep = lambda d: add_pm_gal(d.assign(plx_c=d.parallax - (0 if raw else d.tentative_parallax_bias.fillna(0))))
+    prep = lambda d: add_pm_gal(d.assign(plx_c=corrected_parallax(d, raw)))
     hot = prep(hot_stars(sb, tag))
-    s = input_stars(hot)
+    s = input_stars(hot, allow_empty)
     dens = len(s) / area_deg2(sb)
     ctrl_n = []
     for i, cb in enumerate(control_boxes(row, regions)):
-        ctrl_n.append(len(accepted_groups(input_stars(prep(hot_stars(cb, f"{tag}_ctrl{i}"))))))
+        ctrl_n.append(len(accepted_groups(input_stars(prep(hot_stars(cb, f"{tag}_ctrl{i}")), allow_empty))))
     groups = accepted_groups(s)
     cands = [c for c in groups if in_box([c["centre"][0]], [c["centre"][1]], ab)[0]]
     nl = n_lim(row.d_M)
     out = dict(name=row["name"], part=row.part, no=row.no, n_hot=len(hot), n_input=len(s), dens_deg2=dens,
+               n_hot_no_ruwe=int(hot.ruwe.isna().sum()), n_hot_no_astrometry=int((hot.parallax.isna() | hot.pmra.isna()).sum()),
                ctrl_groups=";".join(map(str, ctrl_n)), n_groups_box=len(groups), n_cands=len(cands),
                dm_M=row.dm0, d_M=row.d_M, N_lim_at_dM=nl if nl else np.nan)
     if not cands:
@@ -352,7 +366,7 @@ def grade_one(row, regions, raw, seed=BOOT_SEED):
                sig_pos_pc=best["sig_pos"], sig_v_kms=best["sig_v"], scale=str(best["scale"]),
                G2=("consistent" if abs(dmG - row.dm0) <= 2 * row.dm_sig else ("nearer" if dmG < row.dm0 else "farther")))
     # M1 (section 5, unchanged): published O-B2 stars in the association region within 3 sigma (+0.05 mas)
-    pub = hot[hot.cat_ob2 & in_box(hot.l, hot.b, ab) & (hot.ruwe < 1.4)]
+    pub = hot[hot.cat_ob2 & in_box(hot.l, hot.b, ab) & ruwe_ok(hot, allow_empty) & np.isfinite(hot["mul"])]
     M1 = pub[np.abs(pub.plx_c - p) <= 3 * pub.parallax_error + 0.05]
     l0, b0 = float(np.median(M2.l)), float(np.median(M2.b))  # section 8: M2 median centre for M1
     out["M1_n"] = len(M1)
@@ -422,6 +436,10 @@ def main():
         if only and r.key not in only:
             continue
         o, m = grade_one(r, regions, raw)
+        alt, _ = grade_one(r, regions, raw, allow_empty=True)  # section 14.3: always reported beside the result
+        o.update(G1_empty_ok=alt["G1"], G3_empty_ok=alt.get("G3"), d_G_empty_ok=alt.get("d_G"), n_M2_empty_ok=alt.get("n_M2"),
+                 n_input_empty_ok=alt["n_input"],
+                 depends_on_binary_rule=alt["G1"] != o["G1"] or alt.get("G3") != o.get("G3"))
         o["seen_before_rules"] = r.key == "Per_I"
         rows.append(o)
         if m is not None:

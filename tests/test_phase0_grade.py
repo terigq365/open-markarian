@@ -142,6 +142,21 @@ def test_empty_field_never_expanding(monkeypatch, per_i, seed):
 
 
 # ----------------------------------------------------------------- small pieces
+def test_missing_ruwe_and_bias():
+    """Rules sections 14.2 and 14.5: an empty RUWE only with allow_empty; RUWE >= 1.4 and a missing bias never."""
+    d = pd.DataFrame(dict(parallax=[0.4] * 5, parallax_over_error=[40.0] * 5, ruwe=[1.0, np.nan, 1.5, np.nan, 1.0],
+                          tentative_parallax_bias=[-0.06, -0.06, -0.06, np.nan, np.nan], mul=[0.0] * 5, mub=[0.0] * 5,
+                          star=list("abcde")))
+    for raw, plx in ((False, 0.46), (True, 0.40)):
+        x = d.assign(plx_c=pg.corrected_parallax(d, raw))
+        assert list(pg.input_stars(x).star) == ["a"]
+        assert list(pg.input_stars(x, allow_empty=True).star) == ["a", "b"]
+        assert pg.input_stars(x, allow_empty=True).plx_c.values == pytest.approx([plx, plx])
+    x = d.assign(plx_c=pg.corrected_parallax(d), pmra=0.0)
+    x.loc[1, "mul"] = np.nan  # known DR4 issue: binary sources with no proper motion in gaia_source
+    assert list(pg.input_stars(x, allow_empty=True).star) == ["a"]
+
+
 def test_detection_limit_table():
     assert [pg.n_lim(d) for d in (900, 1000, 1599, 1600, 2300, 3500, 3600)] == [None, 100, 100, 60, 60, 60, None]
 

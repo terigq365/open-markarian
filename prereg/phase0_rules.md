@@ -286,3 +286,15 @@ changed. Seeds start at 800000, and it runs once.
 The same skies without the extra errors are run beside them, for comparison only. **If any mark is failed, the old cut
 (RUWE < 1.4 only) stays the main result**, the new rule is reported as the sensitivity check, and the missing bias is
 still never set to zero.
+
+### 14.5 Outcome of the check (2026-12-23, added after it ran)
+
+One mark was failed: N = 60 at 2.3 kpc was recovered in 87% of fields, below the 90% required
+(`results/phase0_validation_ruwe.md`). The other six passed. So, as fixed in 14.4:
+
+- **The main result uses RUWE < 1.4 only.** Stars with an empty RUWE are left out of it.
+- Every association is also graded with the 14.2 rule, as a sensitivity check. If G1 or G3 differs, it is marked *depends
+  on the binary-star rule* and isn't counted as a firm result (14.3, with the two roles swapped).
+- A star with no `tentative_parallax_bias` is never used, and no correction is ever set to zero.
+- N_lim (13.4) counts only stars that pass RUWE < 1.4. Because that cut removes about one hot star in six in the Per I
+  field, a real group needs more members than N_lim in total. Every non-detection is reported with this caveat.

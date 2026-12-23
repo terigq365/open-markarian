@@ -263,3 +263,10 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - **Code fault found:** `phase0_grade.py` turned a missing parallax bias into zero. No real association had been graded with it. Such stars are now left out.
   - **Known DR4 issue** (ESA DR4 known-issues page, read 2026-12-23): about 3.5 million binary sources have no parallax or proper motion in `gaia_source`. They are counted, not recovered.
   - The check on synthetic skies and its pass marks are in section 14.4, pushed before it runs.
+- **2026-12-23: result of the empty-RUWE check: one mark failed, so the old cut stays** (`results/phase0_validation_ruwe.md`; rules section 14.5).
+  - The new rule recovered 87% of N = 60 groups at 2.3 kpc; the mark was 90%. The same skies without the extra errors gave 94%. The other six marks passed (the 3.5 kpc cell exactly at 90%).
+  - With 100 fields per cell the uncertainty is about ±3 points, so 87% isn't clearly below 90%. The mark is applied as written, with no rerun and no change to it.
+  - **Limits of the check:** it made the errors about twice as bad as seen, on purpose. It also compared skies with equal numbers of stars, so it doesn't count what the old cut loses by dropping about one hot star in six. It therefore doesn't show that the old cut finds more real groups. That is why both versions are reported for every association.
+  - Extra false groups beside a real group rose from 1–6% to 3–12% of fields. This is another reason not to make the new rule the main one.
+  - **Reporting fault:** the script ran all 700 paired fields and saved them, then crashed writing the table (a column called `expanding` clashed with a pandas method). Only the reporting was fixed. The table comes from the saved trials (SHA-256 `b4ee801b…`) and nothing was rerun.
+  - The Mirzoyan 1991 test isn't affected: its pre-registered RUWE < 1.4 result stays the main one. Of its 18 matched stars with no RUWE, 15 have binary-type solutions, including all four near-group stars (Blanco 1904, 2033, 2233, 2520: orbital, code 2079).

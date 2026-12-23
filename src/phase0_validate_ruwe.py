@@ -4,7 +4,7 @@ Pre-registered in prereg/phase0_rules.md section 14.4 (Amendment 2, 2026-12-23):
 and an extra 3 km/s of random velocity per sky axis. Fresh seeds from 800000. Runs once. The same skies without the extra
 errors are run for comparison only. Synthetic sky model: src/phase0_simulate.py.
 
-Usage: .venv/bin/python src/phase0_validate_ruwe.py
+Usage: .venv/bin/python src/phase0_validate_ruwe.py [--report]   (--report: rebuild the table from the saved trials)
 """
 import sys
 from pathlib import Path
@@ -65,12 +65,19 @@ def trial(cell, seed, plx_sample):
             for k, x in (("worsened", worsen(df, seed)), ("comparison", df))]
 
 
+TRIALS = ROOT / "data/derived/phase0_validation_ruwe_trials.csv"
+
+
 def main():
     check_frozen()
     ps = np.load(ROOT / "data/derived/phase0_sim_plx_sample.npy")
     jobs = [(c, SEED0 + i * N_TRIALS + j) for i, c in enumerate(CELLS) for j in range(N_TRIALS)]
     r = pd.DataFrame(sum(Parallel(n_jobs=10)(delayed(trial)(c, s, ps) for c, s in jobs), []))
-    r.to_csv(ROOT / "data/derived/phase0_validation_ruwe_trials.csv", index=False)
+    r.to_csv(TRIALS, index=False)
+    report(r)
+
+
+def report(r):
     L = ["# Letting in stars with an empty RUWE: check on synthetic skies", "",
          "Rule and pass marks: `prereg/phase0_rules.md` section 14.4, pushed before this ran. Script: "
          "`src/phase0_validate_ruwe.py`. The frozen methods are unchanged. In the worsened skies, 20% of stars have a "
@@ -82,7 +89,7 @@ def main():
             x = r[(r.cell == name) & (r.sky == k)]
             if n == 0:
                 return (x.false_groups > 0).mean()
-            return x[x.recovered].expanding.mean() if p == 0 else x.recovered.mean()
+            return x.loc[x.recovered, "expanding"].mean() if p == 0 else x.recovered.mean()
         what, mark = (("fields with a false group", "≤ 5%") if n == 0 else
                       ("called expanding, of recovered groups", "≤ 5%") if p == 0 else ("group recovered", "≥ 90%"))
         v = val("worsened")
@@ -99,4 +106,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    report(pd.read_csv(TRIALS)) if "--report" in sys.argv else main()
