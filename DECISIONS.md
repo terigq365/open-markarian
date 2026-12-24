@@ -280,3 +280,10 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - 74 papers since 2016 mention Per OB1 in their full text. None of them also contains Mirzoyan, Garibdzhanyan or Garibjanian. Four contain "two associations" or a similar phrase (Wright 2020; Melnik & Dambis 2017, 2020; Ward & Kruijssen 2018). In the arXiv versions of the four, no passage found describes Per OB1 as two associations.
   - Newest related work, abstracts only: de Burgos et al. 2026 (IAU Symp. 402, 56) and Marco et al. 2026 (arXiv:2611.01160). Neither abstract mentions a second association.
   - **Conclusion:** no earlier Gaia test of the claim was found. ADS full text doesn't cover every journal, so this is "none found", not "none exists".
+- **2026-12-24: Cam OB1 side test** (rules and code pushed first, commit `585303e`; run once; provisional GAVO data).
+  - **Verdict under the rules: not consistent with Cam OB1 as a group.** Only 3 of the 14 stars lie within 5 deg of subgroup 1A's centre (7 needed).
+  - **The motion check has no discriminating power.** All 14 match Cam OB1's motion, but so do 14 of 16 control stars (88%), because the published Cam OB1 members have such a wide scatter. The verdict rests on position alone.
+  - It doesn't rule out Cam OB1 for the 3 stars that match both checks. None of the 14 is in the 1991 list. The 1991 verdict is unchanged.
+  - Rotation speed +-10 km/s: 13-14 targets and 88% of control still match, so the outcome is the same.
+  - The motion mark was changed from 11 to 8 of 14 before the run, as the rules file explains. It made no difference: 14 matched, and position decided the verdict.
+  - **Seen afterwards, not a result:** 5 of the 14 sit close together near l = 130-132, b = +1.4 to +2.6, at 1.05-1.07 mas. This was noticed by eye, so it needs its own rules and a check against known clusters before anything is claimed.
