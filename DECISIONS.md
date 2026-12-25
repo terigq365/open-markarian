@@ -287,3 +287,10 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - Rotation speed +-10 km/s: 13-14 targets and 88% of control still match, so the outcome is the same.
   - The motion mark was changed from 11 to 8 of 14 before the run, as the rules file explains. It made no difference: 14 matched, and position decided the verdict.
   - **Seen afterwards, not a result:** 5 of the 14 sit close together near l = 130-132, b = +1.4 to +2.6, at 1.05-1.07 mas. This was noticed by eye, so it needs its own rules and a check against known clusters before anything is claimed.
+- **2026-12-24: planted-group check of the 1991 test** (rules and code pushed first, commit `b245ea6`; run once, 1,600 samples; provisional GAVO data).
+  - **Mark 1 FAILED:** the main case (22 true near stars, depth 50 pc, 4 km/s) was found in 62.0% of samples; 90% was needed. With the published 250 pc spread it was 20.5%. Mark 2 passed: 0 of 200 false alarms.
+  - **Cause:** the "like field stars" criterion failed in 76 of the 76 misses in the main case. Field hot stars at that distance move almost as uniformly as a real association, so the criterion rejects real groups.
+  - **Consequence, as fixed in advance:** the formal "not confirmed" can't be used as evidence against the 1991 claim. The original criteria and verdict stay as they were. The draft has been changed to say this.
+  - **Direct count:** 1 of the 22 listed near stars is above 0.70 mas. If the 1991 distance and spread were right, 15-22 would be in 200 simulated samples. This is now the main evidence that most listed near stars aren't near. It was chosen after the real count was known, and it covers only the 22 stars that passed the cuts.
+  - The star-count criterion (at least 15) was met in every sample with 15 or more true near stars. The real data gave 4. Noted after the fact, so not a verdict.
+  - **Lesson:** run a planted-group check before every future test. The Phase 0 grading code already had one.
