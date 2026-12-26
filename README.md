@@ -6,7 +6,8 @@ An open, AI-assisted research program that tests two ideas of the Armenian astro
 Viktor Ambartsumian (1908–1996), founder of the Byurakan Astrophysical Observatory, with
 modern public data.
 
-**Status:** just started (December 2026). Nothing here is a result yet.
+**Status:** Phase 0 is under way; see [Progress](#progress). No result is confirmed yet, and no professional
+astronomer has reviewed the work.
 
 ## What we're testing
 
@@ -22,6 +23,21 @@ modern public data.
 
 Later phases compare the whole First Byurakan Survey with modern data, and work with
 Byurakan's unscanned photographic plates.
+
+## Progress
+
+*Last updated 26 December 2026. Details and dates are in [`DECISIONS.md`](DECISIONS.md).*
+
+| Step | Status |
+|---|---|
+| Reproduce a published study of the Perseus OB1 association (Melnik & Dambis 2020, Gaia DR2) | **Reproduced** for the expansion rates and star count, after leaving out one star the paper also excludes. The paper's separate 5.0 ± 1.7 km/s shell speed was **not** reproduced: we get 1.4 ± 0.6 ([result](results/per_ob1_reproduction_dr2.md)) |
+| Same stars and method with Gaia DR4 | Done, unconfirmed: the expansion rates agree with DR2 ([result](results/per_ob1_dr4.md)) |
+| Grading method tested on simulated skies | Done. It can miss small groups, so the rules set detection limits ([groups](results/phase0_method_validation.md), [expansion](results/phase0_expansion_validation_v2.md)) |
+| Test of a 1991 claim that Perseus OB1 is two associations | **Provisional:** not confirmed. The formal test can miss a real group, so the main evidence is the distances: 1 of 22 "near" stars is actually near ([test](results/mirzoyan1991_two_associations_provisional_gavo.md), [check of the test](results/mirzoyan_injection_provisional_gavo.md)) |
+| Grade the Byurakan associations | **Not started.** Waiting for the European Space Agency's Gaia archive, where our data requests have failed since 22 December |
+| Phase 1 (switching black holes) | Planning only. Rules are being drafted and aren't public yet; no old and new galaxy types have been compared |
+
+"Provisional" means the numbers come from a mirror of the Gaia data and will be redone with the official archive.
 
 ## How we work
 
