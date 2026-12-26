@@ -298,3 +298,11 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - Nothing official was run: no Mirzoyan rerun and no grading. All Gaia results from the mirror stay **provisional**.
   - **Limit:** every failed download since 22 Dec was for this one strip, so a fault specific to it isn't ruled out. The next check (planned for 29 Dec) uses the next strip (Dec 45.5411-45.7589), still one request.
   - **Local fault, fixed first:** the project's Python was in a temporary folder and the operating system deleted part of it, so the check couldn't start at its planned time. The same version (3.12.16) was reinstalled inside the project. All 23 tests pass, the frozen files match their SHA-256 values, and the provisional 1991 result is reproduced.
+- **2026-12-26: known gaps in the Per OB1 (1991) study, listed in one place.**
+  - Coverage: the main test uses 22 of the 38 listed near stars. The other 16 failed the quality cut or have no clear match; 30 at most are usable with no RUWE cut.
+  - Data: all numbers come from the mirror with one constant parallax correction, not ESA's per-star values.
+  - Method: the formal criteria can miss a real group (planted-group check, 24 Dec). The direct count was chosen after the data were seen.
+  - Transcription: the 1991 star lists haven't been checked by a second person.
+  - Literature: de Burgos et al. 2020 was read only in part. de Burgos et al. 2026 and Marco et al. 2026 were read as abstracts only.
+  - Review: no professional astronomer has read the work yet.
+  - Not tested: the 1991 expansion speeds, and whether photometric distance errors explain the near group.
