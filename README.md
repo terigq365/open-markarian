@@ -15,7 +15,7 @@ modern public data.
    and are drifting apart, at roughly 5 km/s. We check the associations named at Byurakan in
    1947–1951 against Gaia DR4, the European Space Agency's newest star catalogue.
 2. **Switching black holes (Phase 1, 2027–2028).** Ambartsumian also argued that galaxy
-   centres can be active or quiet. His student Benjamin Markarian catalogued 1,515 galaxies
+   centres can be active or quiet. His student Benjamin Markarian led the survey that catalogued 1,469 galaxies
    with unusual blue light. We compare their 1970s–80s spectra with today's, and the brightest
    ones' light curves back to about 1890, to find which central black holes have switched on
    or off, and whether that switching is random or cyclic.
