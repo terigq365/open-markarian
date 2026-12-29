@@ -298,3 +298,38 @@ One mark was failed: N = 60 at 2.3 kpc was recovered in 87% of fields, below the
 - A star with no `tentative_parallax_bias` is never used, and no correction is ever set to zero.
 - N_lim (13.4) counts only stars that pass RUWE < 1.4. Because that cut removes about one hot star in six in the Per I
   field, a real group needs more members than N_lim in total. Every non-detection is reported with this caveat.
+
+## 15. Amendment 3 (2026-12-29): official DR4 rows from ESA's bulk-download store
+
+Written and pushed **before** any association is graded and before any data are downloaded this way. Only the data route
+changes. No cut, method, pass mark or random seed changes.
+
+### 15.1 Why
+
+ESA's archive query service has failed every real download tried since 22 December 2026. ESA also publishes the whole
+`gaia_source` table as Parquet files (https://cdn.gea.esac.esa.int/Gaia/gdr4/GaiaSource/). ESA's disclaimer there says that
+the files are a data dump, that the archive is the only authoritative reference, and that every effort was made to make the
+contents identical to the archive at the numerical precision level. Any paper must say that this route was used.
+
+### 15.2 The rule
+
+1. When the query service fails, `gaia_source` rows may come from the bulk store (`src/gaia_bulk.py`). They count as ESA data
+   in sections 2 and 13.7, not as a mirror. The same goes for `phase0_mirzoyan1991_two_associations.md`.
+2. **Check first, and stop if it fails** (`src/gaia_bulk.py check`):
+   - Every archive row already on disk (26,480 stars around Per OB1 and two strips of 649 and 633) must be in the bulk rows
+     and agree in every column used. Empty values must be empty in both. Numbers must agree to 3 parts in 10 million
+     (single precision) or 1 part in 10^12 (double precision).
+   - The Per OB1 query's own cuts, applied to the bulk rows, must return the same stars.
+   - The Mirzoyan 1991 field must hold 69,721 rows, which is the archive's own COUNT.
+   - A mismatch that can't be explained stops the work.
+3. Files are chosen by sky area with a 0.05 deg margin. Only stars with G < 13 are kept, which is the rules' limit already.
+4. Each file's row count is compared with its header. Because only some columns are read, ESA's MD5 sums can't be checked.
+5. When the archive works again, Per I is downloaded from it too and compared. Any difference is reported.
+
+### 15.3 Limits
+
+- The archive rows used for the check are all in the Perseus field. Other parts of the sky aren't checked this way.
+- `astrometry_origin` isn't in the archive rows on disk, so it isn't checked. No cut uses it.
+- The box is cut on l and b directly, where the query route used a polygon first and then the same cut.
+- The match of published hot stars to Gaia still uses the GAVO copy for source identifiers only, as before. All values come
+  from ESA's files.

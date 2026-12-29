@@ -8,7 +8,9 @@ Melnik & Dambis 2020 (arXiv:2002.05044) via src/expansion.py, reproduced on Per 
 Usage:
   .venv/bin/python src/phase0_grade.py fetch [NAME ...]   # download/cache hot stars for target + control boxes
   .venv/bin/python src/phase0_grade.py grade [--raw]      # grade all 25 (or --raw: bias = 0 bounds run)
+  GAIA_SOURCE=bulk ... grade [NAME ...]                   # Gaia rows from ESA's bulk files (src/gaia_bulk.py, section 15)
 """
+import os
 import sys
 import time
 from pathlib import Path
@@ -24,7 +26,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from expansion import fit_association, kinematic_age_myr  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-CACHE = ROOT / "data/raw/phase0"
+BULK = os.environ.get("GAIA_SOURCE") == "bulk"  # rules section 15 (Amendment 3): ESA's bulk files, not the query service
+CACHE = ROOT / ("data/raw/phase0_bulk" if BULK else "data/raw/phase0")
 OFFSET = 32.31  # l_II = l_I + 32.31 deg (as in the table checks)
 PAD = 2.0
 GLIM = 13.0
@@ -107,6 +110,12 @@ def fetch_teff_hot(bx, tag):
     f = CACHE / f"{tag}_teffhot.ecsv"
     if f.exists():
         return Table.read(f).to_pandas()
+    if BULK:
+        import gaia_bulk
+        d = gaia_bulk.load(gaia_bulk.files_galactic(bx))
+        d = d[in_box(d.l, d.b, bx) & (d.phot_g_mean_mag < GLIM) & (d.teff >= 10000)].reset_index(drop=True)
+        Table.from_pandas(d).write(f, format="ascii.ecsv", overwrite=True)
+        return d
     parts, todo = [], [bx]
     while todo:
         b = todo.pop(0)
@@ -188,8 +197,17 @@ def fetch_cat_hot(bx, tag):
         ob2 = best.groupby("source_id").ob2.any()
         ids = ob2.index.astype("int64").tolist()
     parts = []
-    for i in range(0, len(ids), 2000):
-        chunk = ",".join(str(x) for x in ids[i:i + 2000])
+    if BULK and ids:
+        import gaia_bulk
+        d = gaia_bulk.load(gaia_bulk.files_galactic(bx))
+        d = d[d.source_id.isin(ids)].reset_index(drop=True)
+        if len(d) != len(ids):
+            raise RuntimeError(f"{len(ids) - len(d)} catalogue stars are not in the bulk files")
+        parts, ids_todo = [d], []
+    else:
+        ids_todo = ids
+    for i in range(0, len(ids_todo), 2000):
+        chunk = ",".join(str(x) for x in ids_todo[i:i + 2000])
         parts.append(esa_sync(f"SELECT {COLS} FROM gaiadr4.gaia_source WHERE source_id IN ({chunk})").to_pandas())
         time.sleep(1)
     df = pd.concat(parts) if parts else pd.DataFrame(columns=[c.strip() for c in COLS.split(",")])

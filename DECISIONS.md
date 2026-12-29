@@ -317,3 +317,7 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - Two different strips have now failed with the same error, so a fault in the first strip alone doesn't explain it. The cause on ESA's side isn't known.
   - Nothing official was run: no Mirzoyan rerun and no grading. All Gaia results from the mirror stay **provisional**.
   - **Next:** one more single-request check, planned for 1 January 2027.
+- **2026-12-29: Amendment 3, a second official route to DR4** (`prereg/phase0_rules.md` section 15; the lead approved it, and it is pushed before any data are downloaded this way).
+  - ESA's bulk-download store serves the full `gaia_source` table (2,813 Parquet files, 581 GB) and was working while the query service failed. `src/gaia_bulk.py` reads only the needed columns for the needed sky areas and keeps stars with G < 13.
+  - Seen so far: the file listing, ESA's readme and disclaimer, and file footers (row counts, column names and sizes). No star data.
+  - Order from here: the section 15 check; the Mirzoyan 1991 run of record; Per I alone, expected at about 2.2-2.3 kpc (stop if not found). The other 24 need a separate, larger download.

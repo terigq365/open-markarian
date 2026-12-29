@@ -16,6 +16,7 @@ dependencies = [
     "matplotlib>=3.9",
     "jupyterlab>=4.2",
     "pytest>=8.0",
+    "pyarrow>=18",  # reads ESA's Gaia DR4 bulk files (src/gaia_bulk.py)
 ]
 
 [tool.pytest.ini_options]
