@@ -332,4 +332,9 @@ contents identical to the archive at the numerical precision level. Any paper mu
 - `astrometry_origin` isn't in the archive rows on disk, so it isn't checked. No cut uses it.
 - The box is cut on l and b directly, where the query route used a polygon first and then the same cut.
 - The match of published hot stars to Gaia still uses the GAVO copy for source identifiers only, as before. All values come
-  from ESA's files.
+  from ESA's files. *(Replaced by 15.4.)*
+
+### 15.4 Update (2026-12-29, after the 15.2 check passed and before any association is graded)
+
+GAVO's matching query timed out three times for Per I. The same match (nearest Gaia star with G < 13 inside the same 3 or
+6 arcsec radius) is now made on ESA's bulk rows already on disk. The mirror is no longer used in grading.

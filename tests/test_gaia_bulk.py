@@ -49,3 +49,14 @@ def test_sparse_reader_joins_neighbours_and_refuses_gaps():
     assert s.read(4) == b"bcde" and s.tell() == 15
     with pytest.raises(IOError):
         s.read(2)
+
+
+def test_match_uses_each_stars_own_radius():
+    import phase0_grade as p
+    asec = 1 / 3600
+    pts = pd.DataFrame({"cid": [0, 1], "ra": [10.0, 20.0], "dec": [0.0, 0.0], "rad": [3.0, 6.0]})
+    gaia = pd.DataFrame({"source_id": [1, 2, 3, 4, 5], "ra": [10 + 2 * asec, 10 + 5 * asec, 20 + 5 * asec, 20 + 1 * asec, 20 + 7 * asec],
+                         "dec": [0.0] * 5, "phot_g_mean_mag": [10, 10, 12.9, 13.1, 10]})
+    m = p.match_positions(pts, gaia).sort_values("source_id")
+    assert list(zip(m.cid, m.source_id)) == [(0, 1), (1, 3)]
+    assert np.allclose(m.sep, [2, 5], atol=1e-6)

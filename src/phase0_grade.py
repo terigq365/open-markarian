@@ -169,29 +169,44 @@ def catalogue_hot(bx):
     return p[in_box(g.l.deg, g.b.deg, bx)].reset_index(drop=True)
 
 
+def match_positions(pts, g):
+    """All Gaia stars (G < GLIM) within each catalogue star's own radius: the same match as the GAVO query below, made on
+    ESA's bulk rows (rules section 15.4)."""
+    g = g[g.phot_g_mean_mag < GLIM]
+    a = SkyCoord(pts.ra.values * u.deg, pts.dec.values * u.deg)
+    b = SkyCoord(g.ra.values * u.deg, g.dec.values * u.deg)
+    ib, ia, sep, _ = a.search_around_sky(b, pts.rad.max() * u.arcsec)
+    m = pd.DataFrame(dict(cid=pts.cid.values[ia], source_id=g.source_id.values[ib], sep=sep.arcsec))
+    return m[m.sep <= pts.rad.values[ia]].reset_index(drop=True)
+
+
 def fetch_cat_hot(bx, tag):
     f = CACHE / f"{tag}_cathot.ecsv"
     if f.exists():
         return Table.read(f).to_pandas()
-    import pyvo
     pts = catalogue_hot(bx)
     ids = []
     if len(pts):
         pts["cid"] = np.arange(len(pts))
-        up = Table.from_pandas(pts[["cid", "ra", "dec", "rad"]])
-        q = ("SELECT u.cid, g.source_id, DISTANCE(POINT('ICRS',g.ra,g.dec), POINT('ICRS',u.ra,u.dec))*3600 AS sep "
-             "FROM gaia.dr4lite AS g JOIN TAP_UPLOAD.cat AS u ON 1=CONTAINS(POINT('ICRS',g.ra,g.dec), "
-             f"CIRCLE('ICRS',u.ra,u.dec,u.rad/3600.)) WHERE g.phot_g_mean_mag < {GLIM}")
-        s = pyvo.dal.TAPService("https://dc.g-vo.org/tap")
-        for k in range(5):
-            try:
-                m = s.run_sync(q, uploads={"cat": up}, maxrec=500000).to_table().to_pandas()
-                break
-            except Exception as exc:
-                print(f"   GAVO attempt {k + 1} failed: {str(exc)[:70]}", flush=True)
-                time.sleep(30 * (k + 1))
+        if BULK:
+            import gaia_bulk
+            m = match_positions(pts, gaia_bulk.load(gaia_bulk.files_galactic(bx)))
         else:
-            raise RuntimeError("GAVO unavailable")
+            import pyvo
+            up = Table.from_pandas(pts[["cid", "ra", "dec", "rad"]])
+            q = ("SELECT u.cid, g.source_id, DISTANCE(POINT('ICRS',g.ra,g.dec), POINT('ICRS',u.ra,u.dec))*3600 AS sep "
+                 "FROM gaia.dr4lite AS g JOIN TAP_UPLOAD.cat AS u ON 1=CONTAINS(POINT('ICRS',g.ra,g.dec), "
+                 f"CIRCLE('ICRS',u.ra,u.dec,u.rad/3600.)) WHERE g.phot_g_mean_mag < {GLIM}")
+            s = pyvo.dal.TAPService("https://dc.g-vo.org/tap")
+            for k in range(5):
+                try:
+                    m = s.run_sync(q, uploads={"cat": up}, maxrec=500000).to_table().to_pandas()
+                    break
+                except Exception as exc:
+                    print(f"   GAVO attempt {k + 1} failed: {str(exc)[:70]}", flush=True)
+                    time.sleep(30 * (k + 1))
+            else:
+                raise RuntimeError("GAVO unavailable")
         best = m.sort_values("sep").drop_duplicates("cid").merge(pts[["cid", "sp"]], on="cid")
         best["ob2"] = best.sp.str.match(OB2_RE)
         ob2 = best.groupby("source_id").ob2.any()
