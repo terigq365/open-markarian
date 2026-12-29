@@ -63,6 +63,7 @@ def box(lc, half_w, b0, b1, pad):
 
 
 def in_box(l, b, bx):
+    b = np.asarray(b)
     return (np.abs(dl(l, bx["lc"])) <= bx["half_w"]) & (b >= bx["b0"]) & (b <= bx["b1"])
 
 

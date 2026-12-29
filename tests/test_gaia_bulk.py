@@ -60,3 +60,10 @@ def test_match_uses_each_stars_own_radius():
     m = p.match_positions(pts, gaia).sort_values("source_id")
     assert list(zip(m.cid, m.source_id)) == [(0, 1), (1, 3)]
     assert np.allclose(m.sep, [2, 5], atol=1e-6)
+
+
+def test_in_box_accepts_plain_lists_and_floats():
+    import phase0_grade as p
+    bx = dict(lc=1.0, half_w=2.0, b0=-1.0, b1=1.0)
+    assert p.in_box([359.5, 3.5], [0.0, 0.0], bx).tolist() == [True, False]
+    assert p.in_box([1.0], [1.5], bx).tolist() == [False]
