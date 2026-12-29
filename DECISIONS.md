@@ -321,3 +321,8 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - ESA's bulk-download store serves the full `gaia_source` table (2,813 Parquet files, 581 GB) and was working while the query service failed. `src/gaia_bulk.py` reads only the needed columns for the needed sky areas and keeps stars with G < 13.
   - Seen so far: the file listing, ESA's readme and disclaimer, and file footers (row counts, column names and sizes). No star data.
   - Order from here: the section 15 check; the Mirzoyan 1991 run of record; Per I alone, expected at about 2.2-2.3 kpc (stop if not found). The other 24 need a separate, larger download.
+- **2026-12-29: bulk data downloaded and checked; the section 15 check passed** (85 files, 5.26 GB read, 45 MB kept).
+  - All 27,762 archive rows on disk (26,480 + 649 + 633) are in the bulk rows, with no difference in any of the columns compared. The Per OB1 query's own cuts return the same 26,480 stars.
+  - **The first run of the check failed on one item, and it is explained:** 69,720 rows in the Mirzoyan field against the archive COUNT of 69,721. The COUNT was made on the box rounded to 0.01 deg (`src/fetch_gavo_field.py`), and my check used the unrounded box. On the rounded box the bulk rows give 69,721, and they are the same stars as the GAVO copy. Eleven stars lie between the two boxes. The check now uses the rounded box. The run of record uses the exact box, as its query says: 69,720 rows.
+  - An earlier start of the download stopped on a file-reading error in `src/gaia_bulk.py` before anything was saved. It was fixed and a test was added.
+  - Written and pushed before the 1991 run of record and before any grading.

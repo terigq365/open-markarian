@@ -7,6 +7,7 @@ Usage:
   .venv/bin/python src/gaia_bulk.py plan  mirzoyan Per_I    # files and GB, nothing downloaded except file footers
   .venv/bin/python src/gaia_bulk.py fetch mirzoyan Per_I    # download (finished files are skipped on a rerun)
   .venv/bin/python src/gaia_bulk.py check                   # section 15 checks against rows from the archive
+  .venv/bin/python src/gaia_bulk.py write-mirzoyan          # field file for src/mirzoyan_two_assoc.py
 """
 import functools
 import http.client
@@ -124,12 +125,17 @@ class _Sparse:
 
     def read(self, k=-1):
         k = self.n - self.i if k is None or k < 0 else min(k, self.n - self.i)
-        for a, d in self.seg:
-            if a <= self.i and self.i + k <= a + len(d):
-                out = d[self.i - a:self.i - a + k]
-                self.i += k
-                return out
-        raise IOError(f"bytes {self.i}+{k} were not fetched")
+        out, end = b"", self.i + k
+        while self.i < end:  # a read may run across neighbouring columns, fetched separately
+            for a, d in self.seg:
+                if a <= self.i < a + len(d):
+                    part = d[self.i - a:end - a]
+                    out += part
+                    self.i += len(part)
+                    break
+            else:
+                raise IOError(f"bytes {self.i} to {end} were not fetched")
+        return out
 
     def seek(self, o, w=0):
         self.i = o + (0, self.i, self.n)[w]
@@ -153,7 +159,7 @@ def _open(key, size):
     s = _Sparse(size)
     tail = min(size, max(n + 8, 65536))  # pyarrow always reads the last 64 KB first
     s.add(size - tail, _get(HOST, "/" + key, (size - tail, size - 1)))
-    pf = pq.ParquetFile(pa.PythonFile(s, mode="r"), page_checksum_verification=True)
+    pf = pq.ParquetFile(pa.PythonFile(s, mode="r"), page_checksum_verification=True, pre_buffer=False)
     ranges = []
     for g in range(pf.metadata.num_row_groups):
         rg, seen = pf.metadata.row_group(g), set()
@@ -276,9 +282,14 @@ def check():
     ok = True
     bulk = pd.concat([pd.read_parquet(f) for f in sorted(STORE.glob("GaiaSource_*.parquet"))], ignore_index=True)
     r0, r1, d0, d1 = field_box_icrs()
-    box = bulk[bulk.ra.between(r0, r1) & bulk.dec.between(d0, d1) & (bulk.phot_g_mean_mag < GLIM)]
-    print(f"Mirzoyan field: {len(box)} rows (archive COUNT: 69721)")
-    ok &= len(box) == 69721
+    exact = bulk[bulk.ra.between(r0, r1) & bulk.dec.between(d0, d1) & (bulk.phot_g_mean_mag < GLIM)]
+    # The archive COUNT was made on this box rounded to 0.01 deg (src/fetch_gavo_field.py), so it is compared on that box.
+    from fetch_gavo_field import DE0, DE1, OUT, RA0, RA1
+    box = bulk[bulk.ra.between(RA0, RA1) & bulk.dec.between(DE0, DE1) & (bulk.phot_g_mean_mag < GLIM)]
+    diff = len(set(box.source_id) ^ set(Table.read(OUT)["source_id"].tolist()))
+    print(f"Mirzoyan field, rounded box: {len(box)} rows (archive COUNT: 69721), {diff} stars differ from GAVO; "
+          f"exact box: {len(exact)} rows")
+    ok &= len(box) == 69721 and diff == 0
     for f in [ROOT / "data/raw/per_ob1_gaiadr4.ecsv", *sorted((ROOT / "data/raw/mirzoyan1991_strips").glob("*.ecsv"))]:
         a = Table.read(f).to_pandas()
         missing, bad = compare(a, bulk)
@@ -295,8 +306,21 @@ def check():
     return ok
 
 
+def write_mirzoyan():
+    """The exact field of queries/mirzoyan1991_field.sql, saved where src/mirzoyan_two_assoc.py looks for it."""
+    from astropy.table import Table
+    from mirzoyan_two_assoc import GLIM, RAW, field_box_icrs
+    r0, r1, d0, d1 = field_box_icrs()
+    d = load(files_mirzoyan())
+    d = d[d.ra.between(r0, r1) & d.dec.between(d0, d1) & (d.phot_g_mean_mag < GLIM)].sort_values("source_id")
+    Table.from_pandas(d.reset_index(drop=True)).write(RAW, format="ascii.ecsv", overwrite=False)
+    print(f"{len(d)} rows -> {RAW.name}")
+
+
 def main():
     cmd, names = sys.argv[1], sys.argv[2:]
+    if cmd == "write-mirzoyan":
+        return write_mirzoyan()
     if cmd == "check":
         sys.exit(0 if check() else 1)
     files = sorted({f for n in names for f in files_for(n)})

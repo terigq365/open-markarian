@@ -39,3 +39,13 @@ def test_compare_sees_missing_rows_and_changed_values():
     b.loc[0, "parallax"] += 1e-9
     b.loc[1, "ruwe"] = 1.0
     assert g.compare(a, b[:2]) == (1, {"parallax": 1, "ruwe": 1})
+
+
+def test_sparse_reader_joins_neighbours_and_refuses_gaps():
+    s = g._Sparse(100)
+    s.add(10, b"abc")
+    s.add(13, b"def")
+    s.seek(11)
+    assert s.read(4) == b"bcde" and s.tell() == 15
+    with pytest.raises(IOError):
+        s.read(2)
