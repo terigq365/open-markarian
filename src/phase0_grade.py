@@ -28,6 +28,7 @@ from expansion import fit_association, kinematic_age_myr  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 BULK = os.environ.get("GAIA_SOURCE") == "bulk"  # rules section 15 (Amendment 3): ESA's bulk files, not the query service
 CACHE = ROOT / ("data/raw/phase0_bulk" if BULK else "data/raw/phase0")
+VIZIER = os.environ.get("VIZIER_HOST", "vizier.idia.ac.za")  # official VizieR mirror (DECISIONS.md, 2026-12-30)
 OFFSET = 32.31  # l_II = l_I + 32.31 deg (as in the table checks)
 PAD = 2.0
 GLIM = 13.0
@@ -136,14 +137,14 @@ def fetch_teff_hot(bx, tag):
 
 
 def catalogue_hot(bx):
-    """O/B0-B9 stars from Skiff B/mk (Harvard mirror) and Blanco II/4 inside the box: (ra, dec, radius_arcsec)."""
+    """O/B0-B9 stars from Skiff B/mk (official VizieR mirror) and Blanco II/4 inside the box: (ra, dec, radius_arcsec)."""
     import urllib.request
     pts = []
     c = SkyCoord((np.r_[-1, 1, 1, -1] * bx["half_w"] + bx["lc"]) * u.deg,
                  np.r_[bx["b0"], bx["b0"], bx["b1"], bx["b1"]] * u.deg, frame="galactic")
     cc = SkyCoord(bx["lc"] * u.deg, ((bx["b0"] + bx["b1"]) / 2) * u.deg, frame="galactic").icrs
     rad = float(cc.separation(c.icrs).deg.max()) + 0.5
-    url = ("https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B/mk/mktypes&-out.max=unlimited"
+    url = (f"https://{VIZIER}/viz-bin/asu-tsv?-source=B/mk/mktypes&-out.max=unlimited"
            f"&-out=SpType,Mag,RAJ2000,DEJ2000&-c={cc.ra.deg:.4f}{cc.dec.deg:+.4f}&-c.rd={rad:.3f}&Mag=<{GLIM}")
     for k in range(5):
         try:
