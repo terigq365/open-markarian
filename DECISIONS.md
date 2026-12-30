@@ -348,3 +348,12 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - Six new tests (`tests/test_phase0_merging.py`, made-up stars, frozen settings) check the joining step's answer, not only that it runs: two clumps 25 pc apart become one group, and two clumps 100 pc apart stay two, for three random skies each. All pass.
   - `pyproject.toml` now requires NumPy below 2.4. Frozen code and settings are unchanged.
   - **Still a limit:** this shows the joining step does what it is meant to do. It doesn't measure how often the full finder is right on fields that need joining.
+- **2026-12-30: Per I graded, the first of 25** (`results/phase0_per_i_grade.md`; ESA bulk rows, NumPy 2.3.5, frozen code, nothing tuned). Per I is flagged *seen before rules*.
+  - G1 *real group* (S = 18.7, 343 members), at 2258 pc, inside the 2.2–2.3 kpc expected in advance (13.7), so the gate for the other 24 is passed. *Confirmed* by the section 10 radial-velocity rule (51 members; 5 needed).
+  - G2 *consistent* with Markarian's 1514 pc only because his window is wide (2σ = 0.98 mag). With raw parallaxes it is *farther* (2584 pc), so G2 depends on the parallax correction.
+  - G3 *mixed*: M1 passes (8.8σ). M2 is significant (22.5σ) but flagged *unstable*, so it counts as not detected. No line-of-sight expansion (0.8σ).
+  - The sensitivity runs of 13.8 and 14.3 give the same G1 and G3.
+  - **A mistake caught before publishing:** in the first run of `src/phase0_sensitivity.py`, the S_min 5 setting leaked into the second-seed run through a reused process (3 control groups instead of 2). Each run now has its own process. The main grade was never affected.
+  - **A concern about the stability flag, not acted on:** the plain fit is known to be biased low (13.5), and in a rich group the bootstrap errors are tiny, so the bias alone may raise the flag. To be measured on made-up rich groups. The rule is not changed after seeing this result.
+  - README progress table updated; the 1991 row now points to the official run.
+- **Next:** measure the stability flag on made-up rich groups; ask the lead before the roughly 80 GB read for the other 24.
