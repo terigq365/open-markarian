@@ -428,6 +428,10 @@ def grade_one(row, regions, raw, seed=BOOT_SEED, allow_empty=False):
         out["G3"] = "not graded"
     else:
         out["G3"] = "expanding" if m1_ok and m2_ok else ("mixed" if m1_ok or m2_ok else "not detected")
+    # section 16 (Amendment 4): reported beside G3, never replacing it: the same verdict if the unstable flag is ignored
+    m2_nf = fit["n_eff"] >= 10 and sig >= 3
+    out["G3_without_flag"] = out["G3"] if out["G3"] == "not graded" else (
+        "expanding" if m1_ok and m2_nf else ("mixed" if m1_ok or m2_nf else "not detected"))
     R = row.R_M / 1000 * (dG * 1000 / row.d_M)  # kpc, Markarian's radius rescaled to the Gaia distance
     out.update(vR_l=fit["p_l"] * R, vR_b=fit["p_b"] * R, R_pc=R * 1000)
     p_mean = (fit["p_l"] + fit["p_b"]) / 2
@@ -471,7 +475,8 @@ def main():
             continue
         o, m = grade_one(r, regions, raw)
         alt, _ = grade_one(r, regions, raw, allow_empty=True)  # section 14.3: always reported beside the result
-        o.update(G1_empty_ok=alt["G1"], G3_empty_ok=alt.get("G3"), d_G_empty_ok=alt.get("d_G"), n_M2_empty_ok=alt.get("n_M2"),
+        o.update(G1_empty_ok=alt["G1"], G3_empty_ok=alt.get("G3"), G3_without_flag_empty_ok=alt.get("G3_without_flag"),
+                 d_G_empty_ok=alt.get("d_G"), n_M2_empty_ok=alt.get("n_M2"),
                  n_input_empty_ok=alt["n_input"],
                  depends_on_binary_rule=alt["G1"] != o["G1"] or alt.get("G3") != o.get("G3"))
         o["seen_before_rules"] = r.key == "Per_I"

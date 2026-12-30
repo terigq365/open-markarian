@@ -362,3 +362,4 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - My first tally printed about 1 in 12, because it added true/false values wrongly. The saved data were right, and the tally is fixed.
   - **No rule or grade is changed.** Per I stays *mixed*. The flag makes the rules slow to call a rich group expanding, and this must be said wherever G3 is reported.
   - **Proposed for the other 24, to be written and pushed before their data are read:** keep the G3 verdict as registered, and report beside it what it would be without the flag.
+- **2026-12-30: Amendment 4 (rules section 16): G3 is also reported without the stability flag, beside the registered verdict.** Pushed before the data for the other 24 are read. The lead approved the roughly 80 GB read from ESA's bulk store the same day.

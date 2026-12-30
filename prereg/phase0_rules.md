@@ -338,3 +338,16 @@ contents identical to the archive at the numerical precision level. Any paper mu
 
 GAVO's matching query timed out three times for Per I. The same match (nearest Gaia star with G < 13 inside the same 3 or
 6 arcsec radius) is now made on ESA's bulk rows already on disk. The mirror is no longer used in grading.
+
+## 16. Amendment 4 (2026-12-30): a second expansion column, without the stability flag
+
+Written and pushed after Per I was graded and **before** the bulk data for any of the other 24 associations are read. No cut,
+method, pass mark, seed or verdict changes.
+
+1. **Why.** Per I came out *mixed* only because the M2 fit was flagged *unstable* (13.5). On made-up groups that truly expand,
+   the flag went up in 47 of 70 (`src/phase0_stability_check.py`). It mostly reacts to the plain fit's known low bias. This was
+   measured after Per I was seen, so the flag isn't removed.
+2. **What is added.** Beside G3, the table also gives **G3 without the flag**: the same verdict if the *unstable* flag is ignored.
+3. **How it may be used.** G3 as registered stays the result, in every table, count and abstract. The second column is a
+   sensitivity check. It can't turn a result into *expanding*. If the two differ, the text says so and gives both.
+4. For Per I the second column would read *expanding*. That was known when this was written.
