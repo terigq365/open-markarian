@@ -25,9 +25,20 @@ The rules call a group *expanding* only if two member lists both show it.
 
 No kinematic age is given, because the verdict isn't *expanding*.
 
-**A limit of the rule, noticed here.** The rules already say the simpler fit is biased low. In a rich group the error bars
-are very small, so that known bias alone may be enough to raise the flag. If so, other rich groups may come out *mixed*
-too. This hasn't been tested yet. The rule stays as it is, because it was set before the result.
+**A limit of the rule, found here and then measured.** The rules already say the simpler fit is biased low. We planted 72
+made-up groups that truly expand at 60 km/s/kpc (`src/phase0_stability_check.py`,
+`data/derived/phase0_stability_check.csv`); 70 were found. The flag went up although nothing was wrong:
+
+| Group size | Internal velocity spread 1.2 km/s | 2.5 km/s |
+|---|---|---|
+| 100 stars | 9 of 12 | 0 of 10 |
+| 300 stars | 9 of 12 | 9 of 12 |
+| 500 stars | 10 of 12 | 10 of 12 |
+
+In the groups of 300 and 500 stars the main fit gave a median of 57 to 59, close to the true 60, while the simpler fit gave
+34 to 45. So the flag mostly reacts to the simpler fit's known bias, and *mixed* for Per I should not be read as evidence
+against expansion. **The verdict stays *mixed***, because the rule was set before the result. The made-up groups are
+simpler than real ones, so this doesn't prove that Per I's main fit is right.
 
 ## Sensitivity checks (13.8 and 14.3)
 

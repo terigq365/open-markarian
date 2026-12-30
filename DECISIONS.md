@@ -357,3 +357,8 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - **A concern about the stability flag, not acted on:** the plain fit is known to be biased low (13.5), and in a rich group the bootstrap errors are tiny, so the bias alone may raise the flag. To be measured on made-up rich groups. The rule is not changed after seeing this result.
   - README progress table updated; the 1991 row now points to the official run.
 - **Next:** measure the stability flag on made-up rich groups; ask the lead before the roughly 80 GB read for the other 24.
+- **2026-12-30: the stability flag of section 13.5 trips on good fits** (`src/phase0_stability_check.py`; made-up stars; description only, no pass mark, planned and run after seeing Per I).
+  - 72 planted groups truly expanding at 60 km/s/kpc at 2258 pc, 70 found: the flag went up in 47. For 300 and 500 stars it went up in 38 of 48. The mixture fit was close to the truth there (medians 57 to 59); the plain fit gave 34 to 45.
+  - My first tally printed about 1 in 12, because it added true/false values wrongly. The saved data were right, and the tally is fixed.
+  - **No rule or grade is changed.** Per I stays *mixed*. The flag makes the rules slow to call a rich group expanding, and this must be said wherever G3 is reported.
+  - **Proposed for the other 24, to be written and pushed before their data are read:** keep the G3 verdict as registered, and report beside it what it would be without the flag.
