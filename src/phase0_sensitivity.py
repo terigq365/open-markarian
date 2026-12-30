@@ -1,9 +1,9 @@
 """Sensitivity checks of rules section 13.8 (reported only, they never replace the result), for already fetched regions.
 
-    GAIA_SOURCE=bulk python src/phase0_sensitivity.py Per_I
+    GAIA_SOURCE=bulk python src/phase0_sensitivity.py Per_I      # or: all
 
 Writes data/derived/phase0_<NAME>_grade.csv: one row per run (main, raw parallaxes, S_min 5 and 7, N_BOOT 400, second
-bootstrap seed) and data/derived/phase0_<NAME>_groups.csv: every accepted group in the search region and both control
+bootstrap seed) and data/derived/phase0_<NAME>_groups.csv (NAME is "all" for the whole list): every accepted group in the search region and both control
 boxes for the main run. The frozen modules are used as they are; only the settings named in 13.8 change, one at a time.
 """
 import sys
@@ -59,17 +59,19 @@ def groups(name):
 
 
 def main():
-    name = sys.argv[1]
+    names = sys.argv[1:]
+    names = list(pg.load_list().key) if names == ["all"] else names
+    label = names[0] if len(names) == 1 else "all"
     pg.check_frozen()
     # a fresh process per run, so a changed setting can never leak into the next run
-    with ProcessPoolExecutor(3, max_tasks_per_child=1) as ex:
-        res = pd.DataFrame(ex.map(one, [(name, r) for r in RUNS]))
-    res.to_csv(pg.ROOT / f"data/derived/phase0_{name}_grade.csv", index=False)
-    g = groups(name)
-    g.to_csv(pg.ROOT / f"data/derived/phase0_{name}_groups.csv", index=False)
-    print(res[["run", "G1", "G2", "G3", "d_G", "n_M2", "ctrl_groups", "n_cands", "M1_sig", "M2_sig", "M2_utl", "M2_utb",
-               "M2_pl", "M2_pl_e", "M2_pb", "M2_pb_e", "M2_unstable"]].round(3).to_string())
-    print(g.round(3).to_string())
+    with ProcessPoolExecutor(4, max_tasks_per_child=1) as ex:
+        res = pd.DataFrame(ex.map(one, [(n, r) for n in names for r in RUNS]))
+        g = pd.concat([d.assign(association=n) for n, d in zip(names, ex.map(groups, names))], ignore_index=True)
+    res.to_csv(pg.ROOT / f"data/derived/phase0_{label}_grade.csv", index=False)
+    g.to_csv(pg.ROOT / f"data/derived/phase0_{label}_groups.csv", index=False)
+    print(res[["name", "run", "G1", "G2", "G3", "G3_without_flag", "d_G", "n_M2", "ctrl_groups", "n_cands", "M1_sig",
+               "M2_sig", "M2_unstable"]].round(2).to_string())
+    print(g.round(2).to_string())
 
 
 if __name__ == "__main__":
