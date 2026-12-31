@@ -11,3 +11,4 @@
 - `phase0b_named_clusters.py`, `phase0b_cluster_distances.py`: clusters Markarian named, from Hunt & Reffert 2023 (A&A 673, A114; VizieR J/A+A/673/A114).
 - `phase0b_q25_table.py`, `phase0b_realsky_fields.py`, `phase0b_realsky.py`: real-sky test on associations of Quintana et al. 2025 (arXiv:2512.05854).
 - Paths in frozen files and older notes may say `drafts/`, where this work was done before it was published.
+- `phase0b_realsky_complete.py`, `phase0b_realsky_after.py`: completeness check before the real-sky test, and checks made after it. Result: `results/phase0b_realsky.md`.

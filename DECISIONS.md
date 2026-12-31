@@ -381,3 +381,8 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - Hunt & Reffert 2023 cluster table (A&A 673, A114; VizieR, 7,167 rows) downloaded with the lead's approval, after the rule for "is it Markarian's group?" was written. That rule was amended after the names were looked up and before any comparison with our groups.
   - **Exploratory, no rule published first:** the clusters Markarian named are farther than his 1952 distances in 21 of 22 associations (median ratio 1.37, 95% 1.23-1.69; `phase0b/phase0b_cluster_distances.py`). This doesn't use our group finder.
   - Next, in this order: a one-time test on 13 published associations (`prereg/phase0b_realsky_plan.md`; pass = 3 of 5 main ones), then Markarian's 25 only if it passes. The new finder has not been run on any real star yet. The field rule first left no field at all and was loosened before any star was looked at; the plan says how.
+- **2026-12-30: Phase 0B real-sky test run once: formal PASS at the minimum, 3 of 5, judged weak** (`results/phase0b_realsky.md`).
+  - Data: 528 new ESA files, 31.56 GB, none missing; all 1,325 files needed are on disk; 2,895,923 stars, none twice, no empty patch.
+  - Vela OB2 counts under the rule but is very probably a wrong match (the group is Alessi 34). Strictly that is 2 of 5. By luck, 3 or more of 5 would come up in about 8% of draws. Second set (no pass mark): 4 of 8.
+  - **Flaw found in the identity rule:** it credits a cluster even when another fits the group far better. The rule isn't changed for this test.
+  - Markarian's 25 have **not** been run, although the rules would allow it. Any tighter matching rule or further test is to be written and pushed before new results are seen.

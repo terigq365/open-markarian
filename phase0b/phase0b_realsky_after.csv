@@ -1,0 +1,14 @@
+field,set,found,related,hidden,related_matched,pool,pool_matched,chance_by_luck,related_dist,related_names
+Ori OB1a,second,False,1,0,0,3,0,0.0,318,NGC_2232
+Her OB1b,second,True,1,0,1,11,3,0.2805,355,Stephenson_1
+Vela OB2,main,True,3,0,1,23,3,0.357,389;399;347,OC_0470;OC_0479;Pozzo_1
+Tr. 10b,second,True,2,0,2,26,3,0.22575,407;326,NGC_2516;Theia_613
+Sco OB3,second,False,3,0,0,11,0,0.0,477;548;450,Alessi_24;Theia_181;UBC_11
+Car OB3b,main,False,4,0,0,16,0,0.0,529;619;590;660,HSC_2271;HSC_2298;Theia_149;Theia_1170
+Aql OB2,second,True,4,0,2,11,3,0.7875,738;570;727;640,ASCC_106;CWNU_313;CWNU_1074;OC_0069
+Sco OB6,second,False,2,0,0,6,0,0.0,690;638,HSC_2865;Theia_551
+Sgr OB2b,second,True,1,0,1,5,2,0.3825,704,Collinder_394
+Cep OB7,second,False,2,0,0,8,1,0.2465,714;650,Alessi_37;UPK_166
+Sge OB1,main,True,2,0,2,14,4,0.50975,812;765,UPK_54;UPK_56
+Sct OB4,main,False,3,0,0,7,0,0.0,886;786;909,HSC_276;HSC_330;UBC_1595
+Cam OB1,main,True,4,0,1,9,1,0.4445,825;845;891;872,CWNU_77;Collinder_463;FSR_0569;UBC_415
