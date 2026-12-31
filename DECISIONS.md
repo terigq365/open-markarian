@@ -393,3 +393,6 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - The lead approved publishing this and reading 299 files, about 18 GB, from ESA. Markarian's 25 follow only if the exam passes.
 - **2026-12-31: exam 2 targets counted and published before the finder is run.** 299 files, about 18 GB, read in two parts (the connection dropped once); all 1,525 files needed are on disk; completeness check passed (3,180,428 stars, none twice).
   - **Mistake in our plan, caught before the run:** some fields overlap exam 1, so 14 of 35 targets had been seen by the finder. They are removed (plan, change 1). 21 targets remain, 15 fresh.
+- **2026-12-31: the second real-sky exam FAILED** (`results/phase0b_exam2.md`): 13 of 21 targets (17 needed), 9 of 15 fresh (10 needed); 3 of 48 credits to nearly empty clusters (within the mark).
+  - By the published rule the Phase 0B finder isn't used on Markarian's list. The 25 Phase 0 grades stand.
+  - Five of the eight misses are in one crowded field. The cause isn't known yet. No setting is changed, and this sky can't be used as a test again.
