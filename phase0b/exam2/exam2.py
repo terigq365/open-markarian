@@ -42,7 +42,11 @@ def stars(f):
 def inner(h, f):
     """Listed clusters at least 1 deg inside the field and outside Markarian's hidden regions."""
     b = dict(lc=f["lc"], half_w=f["half_w"] - 1, b0=f["b0"] + 1, b1=f["b1"] - 1)
-    return P.hide_targets(h[np.asarray(G.in_box(h.l, h.b, b)) & h.dist50.between(300, 3000)])
+    k = P.hide_targets(h[np.asarray(G.in_box(h.l, h.b, b)) & h.dist50.between(300, 3000)])
+    if f["set"] != "old":      # change 1 of the plan: clusters inside a field of exam 1 were already seen by this finder, so they don't count
+        for r in P.fields().itertuples():
+            k = k[~np.asarray(G.in_box(k.l, k.b, dict(lc=r.lc, half_w=r.half_w, b0=r.b0, b1=r.b1)))]
+    return k
 
 
 def offsets(s, c):

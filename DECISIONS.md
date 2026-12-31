@@ -391,3 +391,5 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - Under the new rule the first exam's main set is 2 of 5. Its published formal verdict stands as recorded, with that remark.
   - 67 fields: 17 fresh, 50 old control boxes. Targets are counted and published before the finder runs. Pass marks: 80% of targets, two thirds of fresh ones, at most 10% of credits to nearly empty clusters.
   - The lead approved publishing this and reading 299 files, about 18 GB, from ESA. Markarian's 25 follow only if the exam passes.
+- **2026-12-31: exam 2 targets counted and published before the finder is run.** 299 files, about 18 GB, read in two parts (the connection dropped once); all 1,525 files needed are on disk; completeness check passed (3,180,428 stars, none twice).
+  - **Mistake in our plan, caught before the run:** some fields overlap exam 1, so 14 of 35 targets had been seen by the finder. They are removed (plan, change 1). 21 targets remain, 15 fresh.

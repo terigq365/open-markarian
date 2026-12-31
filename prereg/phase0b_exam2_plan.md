@@ -72,3 +72,13 @@ Fingerprints at publication:
     e4541c0965dec29c9fe1cbd0b3b19f03891ca5ac6d74c5f17790ea37f44ae528  phase0b/exam2/match2.py
     65a2d6f2383e479a308ea0cff8e99e69638a52185133c5456b0c4866f7e98b8f  phase0b/exam2/complete.py
     33d8b3d75234177add09389f4a54c290fe9e7be22824a83a7ab6778a9c3342c2  phase0b/exam2/fields_fresh.csv
+
+## Change 1, 31 December 2026: after the targets were counted, before the finder was run
+
+Section 2 wrongly said the new finder had never been used on the old sky. Several control boxes, and the edges of some fresh fields, overlap the fields of exam 1. **Listed clusters
+inside any exam-1 field no longer count**, as targets or as nearly empty clusters. This removes 14 of 35 targets, all from sky where the finder had already done well, so it makes the exam harder.
+Left: **21 targets, 15 in fresh sky, 18 beyond 1 kpc** (`phase0b/exam2/exam2_targets.csv`; 1,093 clusters measured). To pass: at least 17 of 21, at least 10 of 15 fresh, at most 10%
+of credits to nearly empty clusters. New fingerprints:
+
+    d968db48109db361a4975b77c551b62f01e5126dbfbc5d70a09362099f4a449b  phase0b/exam2/exam2.py
+    d509c0843fc14bdc4ea4d38079930b0dd9f74b48c3855f6d394908f3a04ecc8e  phase0b/exam2/exam2_targets.csv
