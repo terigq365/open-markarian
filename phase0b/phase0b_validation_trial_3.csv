@@ -1,0 +1,13 @@
+case,seed,target,n_found,n_planted,false,mixed
+null patchy,9901000,False,0,0,0,0
+null patchy dense,9902001,False,0,0,0,0
+stream 3 km/s,9903002,False,0,0,0,0
+stream 10 km/s,9905000,False,0,0,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",9906001,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9907002,True,1,1,0,0
+40 at 0.4 kpc,9909000,False,0,1,0,0
+20 at 0.3 kpc,9910001,False,0,1,0,0
+40 at 0.7 kpc,9911002,True,1,1,0,0
+40 at 1.5 kpc,9913000,True,1,1,0,0
+40 at 2.5 kpc,9914001,True,1,1,0,0
+60 at 2.5 kpc,9915002,True,1,1,0,0

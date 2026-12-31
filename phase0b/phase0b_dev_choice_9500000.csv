@@ -1,0 +1,1351 @@
+case,seed,var,target,false
+stream 3 km/s,9500000,B now,False,False
+stream 3 km/s,9500000,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500000,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501000,B now,False,False
+stream 6 km/s,9501000,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501000,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502000,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502000,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502000,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500001,B now,False,False
+stream 3 km/s,9500001,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500001,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501001,B now,False,False
+stream 6 km/s,9501001,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501001,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502001,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502001,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502001,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500002,B now,False,False
+stream 3 km/s,9500002,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500002,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501002,B now,False,True
+stream 6 km/s,9501002,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501002,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502002,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502002,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502002,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500003,B now,False,False
+stream 3 km/s,9500003,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500003,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501003,B now,False,False
+stream 6 km/s,9501003,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501003,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502003,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502003,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502003,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500004,B now,False,False
+stream 3 km/s,9500004,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500004,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501004,B now,False,False
+stream 6 km/s,9501004,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501004,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502004,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502004,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502004,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500005,B now,False,False
+stream 3 km/s,9500005,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500005,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501005,B now,False,False
+stream 6 km/s,9501005,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501005,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502005,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502005,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502005,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500006,B now,False,False
+stream 3 km/s,9500006,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500006,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501006,B now,False,True
+stream 6 km/s,9501006,"E +40pc/2.25,n25,L6",False,True
+stream 6 km/s,9501006,"F +40pc/3,n30,L6",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9502006,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502006,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502006,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500007,B now,False,False
+stream 3 km/s,9500007,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500007,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501007,B now,False,False
+stream 6 km/s,9501007,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501007,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502007,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502007,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502007,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500008,B now,False,False
+stream 3 km/s,9500008,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500008,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501008,B now,False,False
+stream 6 km/s,9501008,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501008,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502008,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502008,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502008,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500009,B now,False,False
+stream 3 km/s,9500009,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500009,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501009,B now,False,False
+stream 6 km/s,9501009,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501009,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502009,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502009,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502009,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500010,B now,False,False
+stream 3 km/s,9500010,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500010,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501010,B now,False,False
+stream 6 km/s,9501010,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501010,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502010,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502010,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502010,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500011,B now,False,False
+stream 3 km/s,9500011,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500011,"F +40pc/3,n30,L6",False,True
+stream 6 km/s,9501011,B now,False,False
+stream 6 km/s,9501011,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501011,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502011,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502011,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502011,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500012,B now,False,False
+stream 3 km/s,9500012,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500012,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501012,B now,False,False
+stream 6 km/s,9501012,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501012,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502012,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502012,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502012,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500013,B now,False,False
+stream 3 km/s,9500013,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500013,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501013,B now,False,False
+stream 6 km/s,9501013,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501013,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502013,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502013,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502013,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500014,B now,False,False
+stream 3 km/s,9500014,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500014,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501014,B now,False,False
+stream 6 km/s,9501014,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501014,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502014,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502014,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502014,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500015,B now,False,False
+stream 3 km/s,9500015,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500015,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501015,B now,False,False
+stream 6 km/s,9501015,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501015,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502015,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502015,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502015,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500016,B now,False,False
+stream 3 km/s,9500016,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500016,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501016,B now,False,False
+stream 6 km/s,9501016,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501016,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502016,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502016,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502016,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500017,B now,False,False
+stream 3 km/s,9500017,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500017,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501017,B now,False,False
+stream 6 km/s,9501017,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501017,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502017,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502017,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502017,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500018,B now,False,False
+stream 3 km/s,9500018,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500018,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501018,B now,False,False
+stream 6 km/s,9501018,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501018,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502018,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502018,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502018,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500019,B now,False,False
+stream 3 km/s,9500019,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500019,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501019,B now,False,False
+stream 6 km/s,9501019,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501019,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502019,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502019,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502019,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500020,B now,False,False
+stream 3 km/s,9500020,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500020,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501020,B now,False,False
+stream 6 km/s,9501020,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501020,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502020,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502020,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502020,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500021,B now,False,False
+stream 3 km/s,9500021,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500021,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501021,B now,False,False
+stream 6 km/s,9501021,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501021,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502021,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502021,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502021,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500022,B now,False,False
+stream 3 km/s,9500022,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500022,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501022,B now,False,False
+stream 6 km/s,9501022,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501022,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502022,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502022,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502022,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500023,B now,False,False
+stream 3 km/s,9500023,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500023,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501023,B now,False,False
+stream 6 km/s,9501023,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501023,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502023,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502023,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502023,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500024,B now,False,True
+stream 3 km/s,9500024,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500024,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501024,B now,False,False
+stream 6 km/s,9501024,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501024,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502024,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502024,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502024,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500025,B now,False,False
+stream 3 km/s,9500025,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500025,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501025,B now,False,False
+stream 6 km/s,9501025,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501025,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502025,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502025,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502025,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500026,B now,False,False
+stream 3 km/s,9500026,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500026,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501026,B now,False,False
+stream 6 km/s,9501026,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501026,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502026,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502026,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502026,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500027,B now,False,False
+stream 3 km/s,9500027,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500027,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501027,B now,False,False
+stream 6 km/s,9501027,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501027,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502027,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502027,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502027,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500028,B now,False,False
+stream 3 km/s,9500028,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500028,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501028,B now,False,False
+stream 6 km/s,9501028,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501028,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502028,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502028,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502028,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500029,B now,False,False
+stream 3 km/s,9500029,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500029,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501029,B now,False,False
+stream 6 km/s,9501029,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501029,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502029,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502029,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502029,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500030,B now,False,False
+stream 3 km/s,9500030,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500030,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501030,B now,False,False
+stream 6 km/s,9501030,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501030,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502030,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502030,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502030,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500031,B now,False,False
+stream 3 km/s,9500031,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500031,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501031,B now,False,False
+stream 6 km/s,9501031,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501031,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502031,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502031,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502031,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500032,B now,False,False
+stream 3 km/s,9500032,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500032,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501032,B now,False,False
+stream 6 km/s,9501032,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501032,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502032,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502032,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502032,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500033,B now,False,False
+stream 3 km/s,9500033,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500033,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501033,B now,False,False
+stream 6 km/s,9501033,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501033,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502033,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502033,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502033,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500034,B now,False,False
+stream 3 km/s,9500034,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500034,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501034,B now,False,False
+stream 6 km/s,9501034,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501034,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502034,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502034,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502034,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500035,B now,False,False
+stream 3 km/s,9500035,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500035,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501035,B now,False,False
+stream 6 km/s,9501035,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501035,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502035,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502035,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502035,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500036,B now,False,True
+stream 3 km/s,9500036,"E +40pc/2.25,n25,L6",False,True
+stream 3 km/s,9500036,"F +40pc/3,n30,L6",False,True
+stream 6 km/s,9501036,B now,False,False
+stream 6 km/s,9501036,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501036,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502036,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502036,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502036,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500037,B now,False,False
+stream 3 km/s,9500037,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500037,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501037,B now,False,False
+stream 6 km/s,9501037,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501037,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502037,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502037,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502037,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500038,B now,False,False
+stream 3 km/s,9500038,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500038,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501038,B now,False,False
+stream 6 km/s,9501038,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501038,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502038,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502038,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502038,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500039,B now,False,False
+stream 3 km/s,9500039,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500039,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501039,B now,False,False
+stream 6 km/s,9501039,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501039,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502039,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502039,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502039,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500040,B now,False,False
+stream 3 km/s,9500040,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500040,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501040,B now,False,False
+stream 6 km/s,9501040,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501040,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502040,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502040,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502040,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500041,B now,False,False
+stream 3 km/s,9500041,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500041,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501041,B now,False,False
+stream 6 km/s,9501041,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501041,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502041,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502041,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502041,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500042,B now,False,False
+stream 3 km/s,9500042,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500042,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501042,B now,False,False
+stream 6 km/s,9501042,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501042,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502042,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502042,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502042,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500043,B now,False,False
+stream 3 km/s,9500043,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500043,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501043,B now,False,False
+stream 6 km/s,9501043,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501043,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502043,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502043,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502043,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500044,B now,False,False
+stream 3 km/s,9500044,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500044,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501044,B now,False,False
+stream 6 km/s,9501044,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501044,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502044,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502044,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502044,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500045,B now,False,False
+stream 3 km/s,9500045,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500045,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501045,B now,False,False
+stream 6 km/s,9501045,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501045,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502045,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502045,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502045,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500046,B now,False,False
+stream 3 km/s,9500046,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500046,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501046,B now,False,False
+stream 6 km/s,9501046,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501046,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502046,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502046,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502046,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500047,B now,False,False
+stream 3 km/s,9500047,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500047,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501047,B now,False,False
+stream 6 km/s,9501047,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501047,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502047,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502047,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502047,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500048,B now,False,False
+stream 3 km/s,9500048,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500048,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501048,B now,False,False
+stream 6 km/s,9501048,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501048,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502048,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502048,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502048,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500049,B now,False,False
+stream 3 km/s,9500049,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500049,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501049,B now,False,False
+stream 6 km/s,9501049,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501049,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502049,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502049,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502049,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500050,B now,False,False
+stream 3 km/s,9500050,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500050,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501050,B now,False,False
+stream 6 km/s,9501050,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501050,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502050,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502050,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502050,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500051,B now,False,False
+stream 3 km/s,9500051,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500051,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501051,B now,False,False
+stream 6 km/s,9501051,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501051,"F +40pc/3,n30,L6",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9502051,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502051,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502051,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500052,B now,False,False
+stream 3 km/s,9500052,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500052,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501052,B now,False,False
+stream 6 km/s,9501052,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501052,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502052,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502052,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502052,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500053,B now,False,False
+stream 3 km/s,9500053,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500053,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501053,B now,False,False
+stream 6 km/s,9501053,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501053,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502053,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502053,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502053,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500054,B now,False,False
+stream 3 km/s,9500054,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500054,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501054,B now,False,False
+stream 6 km/s,9501054,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501054,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502054,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502054,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502054,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500055,B now,False,False
+stream 3 km/s,9500055,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500055,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501055,B now,False,False
+stream 6 km/s,9501055,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501055,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502055,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502055,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502055,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500056,B now,False,False
+stream 3 km/s,9500056,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500056,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501056,B now,False,False
+stream 6 km/s,9501056,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501056,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502056,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502056,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502056,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500057,B now,False,False
+stream 3 km/s,9500057,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500057,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501057,B now,False,False
+stream 6 km/s,9501057,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501057,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502057,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502057,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502057,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500058,B now,False,False
+stream 3 km/s,9500058,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500058,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501058,B now,False,False
+stream 6 km/s,9501058,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501058,"F +40pc/3,n30,L6",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9502058,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502058,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502058,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500059,B now,False,False
+stream 3 km/s,9500059,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500059,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501059,B now,False,False
+stream 6 km/s,9501059,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501059,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502059,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502059,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502059,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500060,B now,False,False
+stream 3 km/s,9500060,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500060,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501060,B now,False,False
+stream 6 km/s,9501060,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501060,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502060,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502060,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502060,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500061,B now,False,False
+stream 3 km/s,9500061,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500061,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501061,B now,False,False
+stream 6 km/s,9501061,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501061,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502061,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502061,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502061,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500062,B now,False,False
+stream 3 km/s,9500062,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500062,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501062,B now,False,False
+stream 6 km/s,9501062,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501062,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502062,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502062,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502062,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500063,B now,False,False
+stream 3 km/s,9500063,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500063,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501063,B now,False,False
+stream 6 km/s,9501063,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501063,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502063,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502063,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502063,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500064,B now,False,False
+stream 3 km/s,9500064,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500064,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501064,B now,False,False
+stream 6 km/s,9501064,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501064,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502064,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502064,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502064,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500065,B now,False,False
+stream 3 km/s,9500065,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500065,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501065,B now,False,False
+stream 6 km/s,9501065,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501065,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502065,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502065,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502065,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500066,B now,False,False
+stream 3 km/s,9500066,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500066,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501066,B now,False,False
+stream 6 km/s,9501066,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501066,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502066,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502066,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502066,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500067,B now,False,False
+stream 3 km/s,9500067,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500067,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501067,B now,False,False
+stream 6 km/s,9501067,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501067,"F +40pc/3,n30,L6",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9502067,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502067,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502067,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500068,B now,False,False
+stream 3 km/s,9500068,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500068,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501068,B now,False,False
+stream 6 km/s,9501068,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501068,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502068,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502068,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502068,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500069,B now,False,False
+stream 3 km/s,9500069,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500069,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501069,B now,False,False
+stream 6 km/s,9501069,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501069,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502069,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502069,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502069,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500070,B now,False,False
+stream 3 km/s,9500070,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500070,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501070,B now,False,False
+stream 6 km/s,9501070,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501070,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502070,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502070,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502070,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500071,B now,False,False
+stream 3 km/s,9500071,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500071,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501071,B now,False,False
+stream 6 km/s,9501071,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501071,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502071,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502071,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502071,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500072,B now,False,False
+stream 3 km/s,9500072,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500072,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501072,B now,False,False
+stream 6 km/s,9501072,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501072,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502072,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502072,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502072,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500073,B now,False,False
+stream 3 km/s,9500073,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500073,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501073,B now,False,False
+stream 6 km/s,9501073,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501073,"F +40pc/3,n30,L6",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9502073,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502073,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502073,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500074,B now,False,False
+stream 3 km/s,9500074,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500074,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501074,B now,False,False
+stream 6 km/s,9501074,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501074,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502074,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502074,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502074,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500075,B now,False,False
+stream 3 km/s,9500075,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500075,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501075,B now,False,False
+stream 6 km/s,9501075,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501075,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502075,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502075,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502075,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500076,B now,False,False
+stream 3 km/s,9500076,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500076,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501076,B now,False,False
+stream 6 km/s,9501076,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501076,"F +40pc/3,n30,L6",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9502076,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502076,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502076,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500077,B now,False,False
+stream 3 km/s,9500077,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500077,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501077,B now,False,False
+stream 6 km/s,9501077,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501077,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502077,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502077,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502077,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500078,B now,False,False
+stream 3 km/s,9500078,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500078,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501078,B now,False,False
+stream 6 km/s,9501078,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501078,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502078,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502078,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502078,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500079,B now,False,False
+stream 3 km/s,9500079,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500079,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501079,B now,False,False
+stream 6 km/s,9501079,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501079,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502079,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502079,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502079,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500080,B now,False,False
+stream 3 km/s,9500080,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500080,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501080,B now,False,False
+stream 6 km/s,9501080,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501080,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502080,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502080,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502080,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500081,B now,False,False
+stream 3 km/s,9500081,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500081,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501081,B now,False,False
+stream 6 km/s,9501081,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501081,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502081,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502081,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502081,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500082,B now,False,False
+stream 3 km/s,9500082,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500082,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501082,B now,False,False
+stream 6 km/s,9501082,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501082,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502082,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502082,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502082,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500083,B now,False,False
+stream 3 km/s,9500083,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500083,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501083,B now,False,False
+stream 6 km/s,9501083,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501083,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502083,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502083,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502083,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500084,B now,False,False
+stream 3 km/s,9500084,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500084,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501084,B now,False,False
+stream 6 km/s,9501084,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501084,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502084,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502084,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502084,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500085,B now,False,False
+stream 3 km/s,9500085,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500085,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501085,B now,False,False
+stream 6 km/s,9501085,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501085,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502085,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502085,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502085,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500086,B now,False,False
+stream 3 km/s,9500086,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500086,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501086,B now,False,False
+stream 6 km/s,9501086,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501086,"F +40pc/3,n30,L6",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9502086,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502086,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502086,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500087,B now,False,False
+stream 3 km/s,9500087,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500087,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501087,B now,False,False
+stream 6 km/s,9501087,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501087,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502087,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502087,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502087,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500088,B now,False,False
+stream 3 km/s,9500088,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500088,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501088,B now,False,False
+stream 6 km/s,9501088,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501088,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502088,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502088,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502088,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500089,B now,False,False
+stream 3 km/s,9500089,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500089,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501089,B now,False,False
+stream 6 km/s,9501089,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501089,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502089,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502089,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502089,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500090,B now,False,False
+stream 3 km/s,9500090,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500090,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501090,B now,False,False
+stream 6 km/s,9501090,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501090,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502090,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502090,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502090,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500091,B now,False,False
+stream 3 km/s,9500091,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500091,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501091,B now,False,False
+stream 6 km/s,9501091,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501091,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502091,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502091,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502091,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500092,B now,False,False
+stream 3 km/s,9500092,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500092,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501092,B now,False,False
+stream 6 km/s,9501092,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501092,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502092,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502092,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502092,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500093,B now,False,False
+stream 3 km/s,9500093,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500093,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501093,B now,False,False
+stream 6 km/s,9501093,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501093,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502093,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502093,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502093,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500094,B now,False,False
+stream 3 km/s,9500094,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500094,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501094,B now,False,False
+stream 6 km/s,9501094,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501094,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502094,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502094,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502094,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500095,B now,False,False
+stream 3 km/s,9500095,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500095,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501095,B now,False,False
+stream 6 km/s,9501095,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501095,"F +40pc/3,n30,L6",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9502095,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502095,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502095,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500096,B now,False,False
+stream 3 km/s,9500096,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500096,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501096,B now,False,False
+stream 6 km/s,9501096,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501096,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502096,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502096,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502096,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500097,B now,False,False
+stream 3 km/s,9500097,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500097,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501097,B now,False,False
+stream 6 km/s,9501097,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501097,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502097,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502097,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502097,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500098,B now,False,False
+stream 3 km/s,9500098,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500098,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501098,B now,False,False
+stream 6 km/s,9501098,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501098,"F +40pc/3,n30,L6",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9502098,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502098,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502098,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500099,B now,False,False
+stream 3 km/s,9500099,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500099,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501099,B now,False,False
+stream 6 km/s,9501099,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501099,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502099,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502099,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502099,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500100,B now,False,False
+stream 3 km/s,9500100,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500100,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501100,B now,False,False
+stream 6 km/s,9501100,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501100,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502100,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502100,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502100,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500101,B now,False,False
+stream 3 km/s,9500101,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500101,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501101,B now,False,False
+stream 6 km/s,9501101,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501101,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502101,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502101,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502101,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500102,B now,False,False
+stream 3 km/s,9500102,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500102,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501102,B now,False,False
+stream 6 km/s,9501102,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501102,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502102,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502102,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502102,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500103,B now,False,False
+stream 3 km/s,9500103,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500103,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501103,B now,False,False
+stream 6 km/s,9501103,"E +40pc/2.25,n25,L6",False,True
+stream 6 km/s,9501103,"F +40pc/3,n30,L6",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9502103,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502103,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502103,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500104,B now,False,False
+stream 3 km/s,9500104,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500104,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501104,B now,False,False
+stream 6 km/s,9501104,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501104,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502104,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502104,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502104,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500105,B now,False,False
+stream 3 km/s,9500105,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500105,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501105,B now,False,False
+stream 6 km/s,9501105,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501105,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502105,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502105,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502105,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500106,B now,False,False
+stream 3 km/s,9500106,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500106,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501106,B now,False,False
+stream 6 km/s,9501106,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501106,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502106,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502106,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502106,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500107,B now,False,False
+stream 3 km/s,9500107,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500107,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501107,B now,False,False
+stream 6 km/s,9501107,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501107,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502107,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502107,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502107,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500108,B now,False,False
+stream 3 km/s,9500108,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500108,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501108,B now,False,False
+stream 6 km/s,9501108,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501108,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502108,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502108,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502108,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500109,B now,False,False
+stream 3 km/s,9500109,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500109,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501109,B now,False,False
+stream 6 km/s,9501109,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501109,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502109,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502109,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502109,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500110,B now,False,False
+stream 3 km/s,9500110,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500110,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501110,B now,False,False
+stream 6 km/s,9501110,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501110,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502110,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502110,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502110,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500111,B now,False,False
+stream 3 km/s,9500111,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500111,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501111,B now,False,False
+stream 6 km/s,9501111,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501111,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502111,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502111,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502111,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500112,B now,False,False
+stream 3 km/s,9500112,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500112,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501112,B now,False,False
+stream 6 km/s,9501112,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501112,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502112,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502112,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502112,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500113,B now,False,False
+stream 3 km/s,9500113,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500113,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501113,B now,False,False
+stream 6 km/s,9501113,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501113,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502113,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502113,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502113,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500114,B now,False,False
+stream 3 km/s,9500114,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500114,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501114,B now,False,False
+stream 6 km/s,9501114,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501114,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502114,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502114,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502114,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500115,B now,False,False
+stream 3 km/s,9500115,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500115,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501115,B now,False,False
+stream 6 km/s,9501115,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501115,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502115,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502115,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502115,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500116,B now,False,False
+stream 3 km/s,9500116,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500116,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501116,B now,False,False
+stream 6 km/s,9501116,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501116,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502116,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502116,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502116,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500117,B now,False,False
+stream 3 km/s,9500117,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500117,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501117,B now,False,False
+stream 6 km/s,9501117,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501117,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502117,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502117,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502117,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500118,B now,False,False
+stream 3 km/s,9500118,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500118,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501118,B now,False,False
+stream 6 km/s,9501118,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501118,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502118,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502118,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502118,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500119,B now,False,False
+stream 3 km/s,9500119,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500119,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501119,B now,False,False
+stream 6 km/s,9501119,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501119,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502119,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502119,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502119,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500120,B now,False,False
+stream 3 km/s,9500120,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500120,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501120,B now,False,False
+stream 6 km/s,9501120,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501120,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502120,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502120,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502120,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500121,B now,False,False
+stream 3 km/s,9500121,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500121,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501121,B now,False,False
+stream 6 km/s,9501121,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501121,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502121,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502121,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502121,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500122,B now,False,False
+stream 3 km/s,9500122,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500122,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501122,B now,False,False
+stream 6 km/s,9501122,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501122,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502122,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502122,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502122,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500123,B now,False,False
+stream 3 km/s,9500123,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500123,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501123,B now,False,False
+stream 6 km/s,9501123,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501123,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502123,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502123,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502123,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500124,B now,False,False
+stream 3 km/s,9500124,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500124,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501124,B now,False,False
+stream 6 km/s,9501124,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501124,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502124,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502124,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502124,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500125,B now,False,False
+stream 3 km/s,9500125,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500125,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501125,B now,False,False
+stream 6 km/s,9501125,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501125,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502125,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502125,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502125,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500126,B now,False,False
+stream 3 km/s,9500126,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500126,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501126,B now,False,False
+stream 6 km/s,9501126,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501126,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502126,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502126,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502126,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500127,B now,False,False
+stream 3 km/s,9500127,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500127,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501127,B now,False,False
+stream 6 km/s,9501127,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501127,"F +40pc/3,n30,L6",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9502127,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502127,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502127,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500128,B now,False,False
+stream 3 km/s,9500128,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500128,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501128,B now,False,False
+stream 6 km/s,9501128,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501128,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502128,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502128,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502128,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500129,B now,False,False
+stream 3 km/s,9500129,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500129,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501129,B now,False,False
+stream 6 km/s,9501129,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501129,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502129,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502129,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502129,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500130,B now,False,False
+stream 3 km/s,9500130,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500130,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501130,B now,False,False
+stream 6 km/s,9501130,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501130,"F +40pc/3,n30,L6",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9502130,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502130,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502130,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500131,B now,False,False
+stream 3 km/s,9500131,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500131,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501131,B now,False,False
+stream 6 km/s,9501131,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501131,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502131,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502131,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502131,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500132,B now,False,True
+stream 3 km/s,9500132,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500132,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501132,B now,False,False
+stream 6 km/s,9501132,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501132,"F +40pc/3,n30,L6",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9502132,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502132,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502132,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500133,B now,False,False
+stream 3 km/s,9500133,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500133,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501133,B now,False,False
+stream 6 km/s,9501133,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501133,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502133,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502133,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502133,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500134,B now,False,False
+stream 3 km/s,9500134,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500134,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501134,B now,False,False
+stream 6 km/s,9501134,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501134,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502134,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502134,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502134,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500135,B now,False,False
+stream 3 km/s,9500135,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500135,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501135,B now,False,False
+stream 6 km/s,9501135,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501135,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502135,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502135,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502135,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500136,B now,False,False
+stream 3 km/s,9500136,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500136,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501136,B now,False,False
+stream 6 km/s,9501136,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501136,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502136,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502136,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502136,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500137,B now,False,False
+stream 3 km/s,9500137,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500137,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501137,B now,False,False
+stream 6 km/s,9501137,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501137,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502137,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502137,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502137,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500138,B now,False,False
+stream 3 km/s,9500138,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500138,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501138,B now,False,False
+stream 6 km/s,9501138,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501138,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502138,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502138,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502138,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500139,B now,False,False
+stream 3 km/s,9500139,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500139,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501139,B now,False,False
+stream 6 km/s,9501139,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501139,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502139,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502139,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502139,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500140,B now,False,False
+stream 3 km/s,9500140,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500140,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501140,B now,False,False
+stream 6 km/s,9501140,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501140,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502140,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502140,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502140,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500141,B now,False,False
+stream 3 km/s,9500141,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500141,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501141,B now,False,False
+stream 6 km/s,9501141,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501141,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502141,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502141,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502141,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500142,B now,False,False
+stream 3 km/s,9500142,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500142,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501142,B now,False,False
+stream 6 km/s,9501142,"E +40pc/2.25,n25,L6",False,True
+stream 6 km/s,9501142,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502142,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502142,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502142,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500143,B now,False,False
+stream 3 km/s,9500143,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500143,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501143,B now,False,False
+stream 6 km/s,9501143,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501143,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502143,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502143,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502143,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500144,B now,False,False
+stream 3 km/s,9500144,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500144,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501144,B now,False,False
+stream 6 km/s,9501144,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501144,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502144,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502144,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502144,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9500145,B now,False,False
+stream 3 km/s,9500145,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500145,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501145,B now,False,False
+stream 6 km/s,9501145,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501145,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502145,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502145,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502145,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500146,B now,False,False
+stream 3 km/s,9500146,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500146,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501146,B now,False,False
+stream 6 km/s,9501146,"E +40pc/2.25,n25,L6",False,True
+stream 6 km/s,9501146,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502146,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502146,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502146,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500147,B now,False,False
+stream 3 km/s,9500147,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500147,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501147,B now,False,False
+stream 6 km/s,9501147,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501147,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502147,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502147,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502147,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500148,B now,False,False
+stream 3 km/s,9500148,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500148,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501148,B now,False,False
+stream 6 km/s,9501148,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501148,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502148,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502148,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502148,"F +40pc/3,n30,L6",True,False
+stream 3 km/s,9500149,B now,False,False
+stream 3 km/s,9500149,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9500149,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9501149,B now,False,False
+stream 6 km/s,9501149,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9501149,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502149,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502149,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9502149,"F +40pc/3,n30,L6",True,False

@@ -1,0 +1,2311 @@
+case,seed,var,target,false
+stream 3 km/s,9000000,B now,False,False
+stream 3 km/s,9000000,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000000,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000000,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000000,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000000,"G small n15,L5 +D",False,False
+stream 3 km/s,9000000,"H small n12,L6 +E",False,False
+stream 6 km/s,9001000,B now,False,False
+stream 6 km/s,9001000,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001000,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001000,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001000,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001000,"G small n15,L5 +D",False,False
+stream 6 km/s,9001000,"H small n12,L6 +E",False,False
+stream 10 km/s,9002000,B now,False,False
+stream 10 km/s,9002000,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002000,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002000,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002000,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002000,"G small n15,L5 +D",False,False
+stream 10 km/s,9002000,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003000,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003000,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003000,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003000,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003000,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003000,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003000,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004000,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004000,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004000,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004000,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004000,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004000,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004000,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005000,B now,False,False
+20 at 0.3 kpc,9005000,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005000,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005000,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005000,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005000,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005000,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006000,B now,False,False
+25 at 1.5 kpc,9006000,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006000,"D +40pc/2.25,n25",False,False
+25 at 1.5 kpc,9006000,"E +40pc/2.25,n25,L6",False,False
+25 at 1.5 kpc,9006000,"F +40pc/3,n30,L6",False,False
+25 at 1.5 kpc,9006000,"G small n15,L5 +D",False,False
+25 at 1.5 kpc,9006000,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007000,B now,True,False
+40 at 1.5 kpc,9007000,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007000,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007000,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007000,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007000,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007000,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008000,B now,True,False
+40 at 2.5 kpc,9008000,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008000,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008000,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008000,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008000,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008000,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009000,B now,True,False
+60 at 2.5 kpc,9009000,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009000,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009000,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009000,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009000,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009000,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010000,B now,True,False
+Orion-like 80 at 0.4 kpc,9010000,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010000,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010000,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010000,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010000,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010000,"H small n12,L6 +E",True,False
+stream 3 km/s,9000001,B now,False,False
+stream 3 km/s,9000001,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000001,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000001,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000001,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000001,"G small n15,L5 +D",False,False
+stream 3 km/s,9000001,"H small n12,L6 +E",False,False
+stream 6 km/s,9001001,B now,False,False
+stream 6 km/s,9001001,"C +40pc/2.25,n20",False,True
+stream 6 km/s,9001001,"D +40pc/2.25,n25",False,True
+stream 6 km/s,9001001,"E +40pc/2.25,n25,L6",False,True
+stream 6 km/s,9001001,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001001,"G small n15,L5 +D",False,True
+stream 6 km/s,9001001,"H small n12,L6 +E",False,True
+stream 10 km/s,9002001,B now,False,False
+stream 10 km/s,9002001,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002001,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002001,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002001,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002001,"G small n15,L5 +D",False,False
+stream 10 km/s,9002001,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003001,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003001,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003001,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003001,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003001,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003001,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003001,"H small n12,L6 +E",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004001,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004001,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004001,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004001,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004001,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004001,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004001,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005001,B now,False,False
+20 at 0.3 kpc,9005001,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005001,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005001,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005001,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005001,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005001,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006001,B now,False,False
+25 at 1.5 kpc,9006001,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006001,"D +40pc/2.25,n25",False,False
+25 at 1.5 kpc,9006001,"E +40pc/2.25,n25,L6",False,False
+25 at 1.5 kpc,9006001,"F +40pc/3,n30,L6",False,False
+25 at 1.5 kpc,9006001,"G small n15,L5 +D",False,False
+25 at 1.5 kpc,9006001,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007001,B now,True,False
+40 at 1.5 kpc,9007001,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007001,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007001,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007001,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007001,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007001,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008001,B now,True,False
+40 at 2.5 kpc,9008001,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008001,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008001,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008001,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008001,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008001,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009001,B now,True,False
+60 at 2.5 kpc,9009001,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009001,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009001,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009001,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009001,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009001,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010001,B now,True,False
+Orion-like 80 at 0.4 kpc,9010001,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010001,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010001,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010001,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010001,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010001,"H small n12,L6 +E",True,False
+stream 3 km/s,9000002,B now,False,False
+stream 3 km/s,9000002,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000002,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000002,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000002,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000002,"G small n15,L5 +D",False,False
+stream 3 km/s,9000002,"H small n12,L6 +E",False,False
+stream 6 km/s,9001002,B now,False,False
+stream 6 km/s,9001002,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001002,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001002,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001002,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001002,"G small n15,L5 +D",False,False
+stream 6 km/s,9001002,"H small n12,L6 +E",False,False
+stream 10 km/s,9002002,B now,False,False
+stream 10 km/s,9002002,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002002,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002002,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002002,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002002,"G small n15,L5 +D",False,False
+stream 10 km/s,9002002,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003002,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003002,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003002,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003002,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003002,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003002,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003002,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004002,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004002,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004002,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004002,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004002,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004002,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004002,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005002,B now,False,False
+20 at 0.3 kpc,9005002,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005002,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005002,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005002,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005002,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005002,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006002,B now,True,False
+25 at 1.5 kpc,9006002,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006002,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006002,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006002,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006002,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006002,"H small n12,L6 +E",True,False
+40 at 1.5 kpc,9007002,B now,True,False
+40 at 1.5 kpc,9007002,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007002,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007002,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007002,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007002,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007002,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008002,B now,True,False
+40 at 2.5 kpc,9008002,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008002,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008002,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008002,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008002,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008002,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009002,B now,False,False
+60 at 2.5 kpc,9009002,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009002,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009002,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009002,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009002,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009002,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010002,B now,True,False
+Orion-like 80 at 0.4 kpc,9010002,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010002,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010002,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010002,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010002,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010002,"H small n12,L6 +E",True,False
+stream 3 km/s,9000003,B now,False,False
+stream 3 km/s,9000003,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000003,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000003,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000003,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000003,"G small n15,L5 +D",False,False
+stream 3 km/s,9000003,"H small n12,L6 +E",False,False
+stream 6 km/s,9001003,B now,False,False
+stream 6 km/s,9001003,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001003,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001003,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001003,"F +40pc/3,n30,L6",False,True
+stream 6 km/s,9001003,"G small n15,L5 +D",False,False
+stream 6 km/s,9001003,"H small n12,L6 +E",False,False
+stream 10 km/s,9002003,B now,False,False
+stream 10 km/s,9002003,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002003,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002003,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002003,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002003,"G small n15,L5 +D",False,False
+stream 10 km/s,9002003,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003003,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003003,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003003,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003003,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003003,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003003,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003003,"H small n12,L6 +E",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004003,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004003,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004003,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004003,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004003,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004003,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004003,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005003,B now,False,False
+20 at 0.3 kpc,9005003,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005003,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005003,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005003,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005003,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005003,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006003,B now,True,False
+25 at 1.5 kpc,9006003,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006003,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006003,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006003,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006003,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006003,"H small n12,L6 +E",True,False
+40 at 1.5 kpc,9007003,B now,True,False
+40 at 1.5 kpc,9007003,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007003,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007003,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007003,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007003,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007003,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008003,B now,True,False
+40 at 2.5 kpc,9008003,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008003,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008003,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008003,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008003,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008003,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009003,B now,True,False
+60 at 2.5 kpc,9009003,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009003,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009003,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009003,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009003,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009003,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010003,B now,True,False
+Orion-like 80 at 0.4 kpc,9010003,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010003,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010003,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010003,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010003,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010003,"H small n12,L6 +E",True,False
+stream 3 km/s,9000004,B now,False,False
+stream 3 km/s,9000004,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000004,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000004,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000004,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000004,"G small n15,L5 +D",False,False
+stream 3 km/s,9000004,"H small n12,L6 +E",False,False
+stream 6 km/s,9001004,B now,False,False
+stream 6 km/s,9001004,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001004,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001004,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001004,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001004,"G small n15,L5 +D",False,False
+stream 6 km/s,9001004,"H small n12,L6 +E",False,False
+stream 10 km/s,9002004,B now,False,False
+stream 10 km/s,9002004,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002004,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002004,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002004,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002004,"G small n15,L5 +D",False,False
+stream 10 km/s,9002004,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003004,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003004,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003004,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003004,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003004,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003004,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003004,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004004,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004004,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004004,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004004,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004004,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004004,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004004,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005004,B now,False,False
+20 at 0.3 kpc,9005004,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005004,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005004,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005004,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005004,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005004,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006004,B now,True,False
+25 at 1.5 kpc,9006004,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006004,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006004,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006004,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006004,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006004,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007004,B now,True,False
+40 at 1.5 kpc,9007004,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007004,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007004,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007004,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007004,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007004,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008004,B now,False,False
+40 at 2.5 kpc,9008004,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008004,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008004,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008004,"F +40pc/3,n30,L6",False,False
+40 at 2.5 kpc,9008004,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008004,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009004,B now,True,False
+60 at 2.5 kpc,9009004,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009004,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009004,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009004,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009004,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009004,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010004,B now,True,False
+Orion-like 80 at 0.4 kpc,9010004,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010004,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010004,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010004,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010004,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010004,"H small n12,L6 +E",True,False
+stream 3 km/s,9000005,B now,False,False
+stream 3 km/s,9000005,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000005,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000005,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000005,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000005,"G small n15,L5 +D",False,False
+stream 3 km/s,9000005,"H small n12,L6 +E",False,False
+stream 6 km/s,9001005,B now,False,False
+stream 6 km/s,9001005,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001005,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001005,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001005,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001005,"G small n15,L5 +D",False,False
+stream 6 km/s,9001005,"H small n12,L6 +E",False,False
+stream 10 km/s,9002005,B now,False,False
+stream 10 km/s,9002005,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002005,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002005,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002005,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002005,"G small n15,L5 +D",False,False
+stream 10 km/s,9002005,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003005,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003005,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003005,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003005,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003005,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003005,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003005,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004005,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004005,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004005,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004005,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004005,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004005,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004005,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005005,B now,False,False
+20 at 0.3 kpc,9005005,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005005,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005005,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005005,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005005,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005005,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006005,B now,False,False
+25 at 1.5 kpc,9006005,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006005,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006005,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006005,"F +40pc/3,n30,L6",False,False
+25 at 1.5 kpc,9006005,"G small n15,L5 +D",False,False
+25 at 1.5 kpc,9006005,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007005,B now,True,False
+40 at 1.5 kpc,9007005,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007005,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007005,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007005,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007005,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007005,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008005,B now,True,False
+40 at 2.5 kpc,9008005,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008005,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008005,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008005,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008005,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008005,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009005,B now,False,False
+60 at 2.5 kpc,9009005,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009005,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009005,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009005,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009005,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009005,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010005,B now,True,False
+Orion-like 80 at 0.4 kpc,9010005,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010005,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010005,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010005,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010005,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010005,"H small n12,L6 +E",True,False
+stream 3 km/s,9000006,B now,False,False
+stream 3 km/s,9000006,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000006,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000006,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000006,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000006,"G small n15,L5 +D",False,False
+stream 3 km/s,9000006,"H small n12,L6 +E",False,False
+stream 6 km/s,9001006,B now,False,False
+stream 6 km/s,9001006,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001006,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001006,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001006,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001006,"G small n15,L5 +D",False,False
+stream 6 km/s,9001006,"H small n12,L6 +E",False,False
+stream 10 km/s,9002006,B now,False,False
+stream 10 km/s,9002006,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002006,"D +40pc/2.25,n25",False,True
+stream 10 km/s,9002006,"E +40pc/2.25,n25,L6",False,True
+stream 10 km/s,9002006,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002006,"G small n15,L5 +D",False,False
+stream 10 km/s,9002006,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003006,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003006,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003006,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003006,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003006,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003006,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003006,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004006,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004006,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004006,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004006,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004006,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004006,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004006,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005006,B now,False,False
+20 at 0.3 kpc,9005006,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005006,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005006,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005006,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005006,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005006,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006006,B now,True,False
+25 at 1.5 kpc,9006006,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006006,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006006,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006006,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006006,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006006,"H small n12,L6 +E",True,False
+40 at 1.5 kpc,9007006,B now,True,False
+40 at 1.5 kpc,9007006,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007006,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007006,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007006,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007006,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007006,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008006,B now,False,False
+40 at 2.5 kpc,9008006,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008006,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008006,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008006,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008006,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008006,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009006,B now,True,False
+60 at 2.5 kpc,9009006,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009006,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009006,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009006,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009006,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009006,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010006,B now,True,False
+Orion-like 80 at 0.4 kpc,9010006,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010006,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010006,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010006,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010006,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010006,"H small n12,L6 +E",True,False
+stream 3 km/s,9000007,B now,False,False
+stream 3 km/s,9000007,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000007,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000007,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000007,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000007,"G small n15,L5 +D",False,False
+stream 3 km/s,9000007,"H small n12,L6 +E",False,False
+stream 6 km/s,9001007,B now,False,False
+stream 6 km/s,9001007,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001007,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001007,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001007,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001007,"G small n15,L5 +D",False,False
+stream 6 km/s,9001007,"H small n12,L6 +E",False,False
+stream 10 km/s,9002007,B now,False,False
+stream 10 km/s,9002007,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002007,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002007,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002007,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002007,"G small n15,L5 +D",False,False
+stream 10 km/s,9002007,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003007,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003007,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003007,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003007,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003007,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003007,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003007,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004007,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004007,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004007,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004007,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004007,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004007,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004007,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005007,B now,False,False
+20 at 0.3 kpc,9005007,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005007,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005007,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005007,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005007,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005007,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006007,B now,False,False
+25 at 1.5 kpc,9006007,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006007,"D +40pc/2.25,n25",False,False
+25 at 1.5 kpc,9006007,"E +40pc/2.25,n25,L6",False,False
+25 at 1.5 kpc,9006007,"F +40pc/3,n30,L6",False,False
+25 at 1.5 kpc,9006007,"G small n15,L5 +D",False,False
+25 at 1.5 kpc,9006007,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007007,B now,True,False
+40 at 1.5 kpc,9007007,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007007,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007007,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007007,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007007,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007007,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008007,B now,True,False
+40 at 2.5 kpc,9008007,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008007,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008007,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008007,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008007,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008007,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009007,B now,True,False
+60 at 2.5 kpc,9009007,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009007,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009007,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009007,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009007,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009007,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010007,B now,True,False
+Orion-like 80 at 0.4 kpc,9010007,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010007,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010007,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010007,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010007,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010007,"H small n12,L6 +E",True,False
+stream 3 km/s,9000008,B now,False,False
+stream 3 km/s,9000008,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000008,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000008,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000008,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000008,"G small n15,L5 +D",False,False
+stream 3 km/s,9000008,"H small n12,L6 +E",False,False
+stream 6 km/s,9001008,B now,False,False
+stream 6 km/s,9001008,"C +40pc/2.25,n20",False,True
+stream 6 km/s,9001008,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001008,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001008,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001008,"G small n15,L5 +D",False,False
+stream 6 km/s,9001008,"H small n12,L6 +E",False,False
+stream 10 km/s,9002008,B now,False,False
+stream 10 km/s,9002008,"C +40pc/2.25,n20",False,True
+stream 10 km/s,9002008,"D +40pc/2.25,n25",False,True
+stream 10 km/s,9002008,"E +40pc/2.25,n25,L6",False,True
+stream 10 km/s,9002008,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002008,"G small n15,L5 +D",False,True
+stream 10 km/s,9002008,"H small n12,L6 +E",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9003008,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003008,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003008,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003008,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003008,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003008,"G small n15,L5 +D",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003008,"H small n12,L6 +E",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004008,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004008,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004008,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004008,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004008,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004008,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004008,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005008,B now,False,False
+20 at 0.3 kpc,9005008,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005008,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005008,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005008,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005008,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005008,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006008,B now,False,False
+25 at 1.5 kpc,9006008,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006008,"D +40pc/2.25,n25",False,False
+25 at 1.5 kpc,9006008,"E +40pc/2.25,n25,L6",False,False
+25 at 1.5 kpc,9006008,"F +40pc/3,n30,L6",False,False
+25 at 1.5 kpc,9006008,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006008,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007008,B now,True,False
+40 at 1.5 kpc,9007008,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007008,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007008,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007008,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007008,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007008,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008008,B now,False,False
+40 at 2.5 kpc,9008008,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008008,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008008,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008008,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008008,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008008,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009008,B now,True,False
+60 at 2.5 kpc,9009008,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009008,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009008,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009008,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009008,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009008,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010008,B now,True,False
+Orion-like 80 at 0.4 kpc,9010008,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010008,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010008,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010008,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010008,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010008,"H small n12,L6 +E",True,False
+stream 3 km/s,9000009,B now,False,False
+stream 3 km/s,9000009,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000009,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000009,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000009,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000009,"G small n15,L5 +D",False,False
+stream 3 km/s,9000009,"H small n12,L6 +E",False,False
+stream 6 km/s,9001009,B now,False,False
+stream 6 km/s,9001009,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001009,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001009,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001009,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001009,"G small n15,L5 +D",False,False
+stream 6 km/s,9001009,"H small n12,L6 +E",False,False
+stream 10 km/s,9002009,B now,False,False
+stream 10 km/s,9002009,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002009,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002009,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002009,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002009,"G small n15,L5 +D",False,False
+stream 10 km/s,9002009,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003009,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003009,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003009,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003009,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003009,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003009,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003009,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004009,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004009,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004009,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004009,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004009,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004009,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004009,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005009,B now,False,False
+20 at 0.3 kpc,9005009,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005009,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005009,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005009,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005009,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005009,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006009,B now,False,False
+25 at 1.5 kpc,9006009,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006009,"D +40pc/2.25,n25",False,False
+25 at 1.5 kpc,9006009,"E +40pc/2.25,n25,L6",False,False
+25 at 1.5 kpc,9006009,"F +40pc/3,n30,L6",False,False
+25 at 1.5 kpc,9006009,"G small n15,L5 +D",False,False
+25 at 1.5 kpc,9006009,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007009,B now,True,False
+40 at 1.5 kpc,9007009,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007009,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007009,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007009,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007009,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007009,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008009,B now,False,False
+40 at 2.5 kpc,9008009,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008009,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008009,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008009,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008009,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008009,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009009,B now,False,False
+60 at 2.5 kpc,9009009,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009009,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009009,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009009,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009009,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009009,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010009,B now,True,False
+Orion-like 80 at 0.4 kpc,9010009,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010009,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010009,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010009,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010009,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010009,"H small n12,L6 +E",True,False
+stream 3 km/s,9000010,B now,False,False
+stream 3 km/s,9000010,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000010,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000010,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000010,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000010,"G small n15,L5 +D",False,False
+stream 3 km/s,9000010,"H small n12,L6 +E",False,False
+stream 6 km/s,9001010,B now,False,False
+stream 6 km/s,9001010,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001010,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001010,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001010,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001010,"G small n15,L5 +D",False,False
+stream 6 km/s,9001010,"H small n12,L6 +E",False,False
+stream 10 km/s,9002010,B now,False,False
+stream 10 km/s,9002010,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002010,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002010,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002010,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002010,"G small n15,L5 +D",False,False
+stream 10 km/s,9002010,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003010,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003010,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003010,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003010,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003010,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003010,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003010,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004010,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004010,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004010,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004010,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004010,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004010,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004010,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005010,B now,False,False
+20 at 0.3 kpc,9005010,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005010,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005010,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005010,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005010,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005010,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006010,B now,True,False
+25 at 1.5 kpc,9006010,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006010,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006010,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006010,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006010,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006010,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007010,B now,True,False
+40 at 1.5 kpc,9007010,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007010,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007010,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007010,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007010,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007010,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008010,B now,True,False
+40 at 2.5 kpc,9008010,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008010,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008010,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008010,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008010,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008010,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009010,B now,True,False
+60 at 2.5 kpc,9009010,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009010,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009010,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009010,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009010,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009010,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010010,B now,True,False
+Orion-like 80 at 0.4 kpc,9010010,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010010,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010010,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010010,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010010,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010010,"H small n12,L6 +E",True,False
+stream 3 km/s,9000011,B now,False,False
+stream 3 km/s,9000011,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000011,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000011,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000011,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000011,"G small n15,L5 +D",False,False
+stream 3 km/s,9000011,"H small n12,L6 +E",False,False
+stream 6 km/s,9001011,B now,False,False
+stream 6 km/s,9001011,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001011,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001011,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001011,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001011,"G small n15,L5 +D",False,False
+stream 6 km/s,9001011,"H small n12,L6 +E",False,False
+stream 10 km/s,9002011,B now,False,False
+stream 10 km/s,9002011,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002011,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002011,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002011,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002011,"G small n15,L5 +D",False,False
+stream 10 km/s,9002011,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003011,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003011,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003011,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003011,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003011,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003011,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003011,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004011,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004011,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004011,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004011,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004011,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004011,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004011,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005011,B now,False,False
+20 at 0.3 kpc,9005011,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005011,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005011,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005011,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005011,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005011,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006011,B now,True,False
+25 at 1.5 kpc,9006011,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006011,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006011,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006011,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006011,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006011,"H small n12,L6 +E",True,False
+40 at 1.5 kpc,9007011,B now,True,False
+40 at 1.5 kpc,9007011,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007011,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007011,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007011,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007011,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007011,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008011,B now,False,False
+40 at 2.5 kpc,9008011,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008011,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008011,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008011,"F +40pc/3,n30,L6",False,False
+40 at 2.5 kpc,9008011,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008011,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009011,B now,True,False
+60 at 2.5 kpc,9009011,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009011,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009011,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009011,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009011,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009011,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010011,B now,False,False
+Orion-like 80 at 0.4 kpc,9010011,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010011,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010011,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010011,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010011,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010011,"H small n12,L6 +E",True,False
+stream 3 km/s,9000012,B now,False,False
+stream 3 km/s,9000012,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000012,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000012,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000012,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000012,"G small n15,L5 +D",False,False
+stream 3 km/s,9000012,"H small n12,L6 +E",False,False
+stream 6 km/s,9001012,B now,False,False
+stream 6 km/s,9001012,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001012,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001012,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001012,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001012,"G small n15,L5 +D",False,False
+stream 6 km/s,9001012,"H small n12,L6 +E",False,False
+stream 10 km/s,9002012,B now,False,False
+stream 10 km/s,9002012,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002012,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002012,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002012,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002012,"G small n15,L5 +D",False,False
+stream 10 km/s,9002012,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003012,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003012,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003012,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003012,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003012,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003012,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003012,"H small n12,L6 +E",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004012,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004012,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004012,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004012,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004012,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004012,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004012,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005012,B now,False,False
+20 at 0.3 kpc,9005012,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005012,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005012,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005012,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005012,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005012,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006012,B now,False,False
+25 at 1.5 kpc,9006012,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006012,"D +40pc/2.25,n25",False,False
+25 at 1.5 kpc,9006012,"E +40pc/2.25,n25,L6",False,False
+25 at 1.5 kpc,9006012,"F +40pc/3,n30,L6",False,False
+25 at 1.5 kpc,9006012,"G small n15,L5 +D",False,False
+25 at 1.5 kpc,9006012,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007012,B now,True,False
+40 at 1.5 kpc,9007012,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007012,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007012,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007012,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007012,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007012,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008012,B now,False,False
+40 at 2.5 kpc,9008012,"C +40pc/2.25,n20",False,False
+40 at 2.5 kpc,9008012,"D +40pc/2.25,n25",False,False
+40 at 2.5 kpc,9008012,"E +40pc/2.25,n25,L6",False,False
+40 at 2.5 kpc,9008012,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008012,"G small n15,L5 +D",False,False
+40 at 2.5 kpc,9008012,"H small n12,L6 +E",False,False
+60 at 2.5 kpc,9009012,B now,True,False
+60 at 2.5 kpc,9009012,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009012,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009012,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009012,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009012,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009012,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010012,B now,True,False
+Orion-like 80 at 0.4 kpc,9010012,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010012,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010012,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010012,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010012,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010012,"H small n12,L6 +E",False,False
+stream 3 km/s,9000013,B now,False,False
+stream 3 km/s,9000013,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000013,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000013,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000013,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000013,"G small n15,L5 +D",False,False
+stream 3 km/s,9000013,"H small n12,L6 +E",False,False
+stream 6 km/s,9001013,B now,False,False
+stream 6 km/s,9001013,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001013,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001013,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001013,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001013,"G small n15,L5 +D",False,False
+stream 6 km/s,9001013,"H small n12,L6 +E",False,False
+stream 10 km/s,9002013,B now,False,False
+stream 10 km/s,9002013,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002013,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002013,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002013,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002013,"G small n15,L5 +D",False,False
+stream 10 km/s,9002013,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003013,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003013,"C +40pc/2.25,n20",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003013,"D +40pc/2.25,n25",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003013,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003013,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003013,"G small n15,L5 +D",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003013,"H small n12,L6 +E",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004013,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004013,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004013,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004013,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004013,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004013,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004013,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005013,B now,False,False
+20 at 0.3 kpc,9005013,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005013,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005013,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005013,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005013,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005013,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006013,B now,True,False
+25 at 1.5 kpc,9006013,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006013,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006013,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006013,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006013,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006013,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007013,B now,False,False
+40 at 1.5 kpc,9007013,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007013,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007013,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007013,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007013,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007013,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008013,B now,True,False
+40 at 2.5 kpc,9008013,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008013,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008013,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008013,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008013,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008013,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009013,B now,False,False
+60 at 2.5 kpc,9009013,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009013,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009013,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009013,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009013,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009013,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010013,B now,True,False
+Orion-like 80 at 0.4 kpc,9010013,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010013,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010013,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010013,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010013,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010013,"H small n12,L6 +E",True,False
+stream 3 km/s,9000014,B now,False,False
+stream 3 km/s,9000014,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000014,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000014,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000014,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000014,"G small n15,L5 +D",False,False
+stream 3 km/s,9000014,"H small n12,L6 +E",False,False
+stream 6 km/s,9001014,B now,False,False
+stream 6 km/s,9001014,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001014,"D +40pc/2.25,n25",False,True
+stream 6 km/s,9001014,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001014,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001014,"G small n15,L5 +D",False,True
+stream 6 km/s,9001014,"H small n12,L6 +E",False,False
+stream 10 km/s,9002014,B now,False,False
+stream 10 km/s,9002014,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002014,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002014,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002014,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002014,"G small n15,L5 +D",False,False
+stream 10 km/s,9002014,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003014,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003014,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003014,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003014,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003014,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003014,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003014,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004014,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004014,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004014,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004014,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004014,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004014,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004014,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005014,B now,False,False
+20 at 0.3 kpc,9005014,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005014,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005014,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005014,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005014,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005014,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006014,B now,True,False
+25 at 1.5 kpc,9006014,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006014,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006014,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006014,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006014,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006014,"H small n12,L6 +E",True,False
+40 at 1.5 kpc,9007014,B now,True,False
+40 at 1.5 kpc,9007014,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007014,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007014,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007014,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007014,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007014,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008014,B now,True,False
+40 at 2.5 kpc,9008014,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008014,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008014,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008014,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008014,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008014,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009014,B now,True,False
+60 at 2.5 kpc,9009014,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009014,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009014,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009014,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009014,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009014,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010014,B now,True,False
+Orion-like 80 at 0.4 kpc,9010014,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010014,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010014,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010014,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010014,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010014,"H small n12,L6 +E",True,False
+stream 3 km/s,9000015,B now,False,False
+stream 3 km/s,9000015,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000015,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000015,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000015,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000015,"G small n15,L5 +D",False,False
+stream 3 km/s,9000015,"H small n12,L6 +E",False,False
+stream 6 km/s,9001015,B now,False,False
+stream 6 km/s,9001015,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001015,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001015,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001015,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001015,"G small n15,L5 +D",False,False
+stream 6 km/s,9001015,"H small n12,L6 +E",False,False
+stream 10 km/s,9002015,B now,False,False
+stream 10 km/s,9002015,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002015,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002015,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002015,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002015,"G small n15,L5 +D",False,False
+stream 10 km/s,9002015,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003015,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003015,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003015,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003015,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003015,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003015,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003015,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004015,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004015,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004015,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004015,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004015,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004015,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004015,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005015,B now,False,False
+20 at 0.3 kpc,9005015,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005015,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005015,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005015,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005015,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005015,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006015,B now,True,False
+25 at 1.5 kpc,9006015,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006015,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006015,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006015,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006015,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006015,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007015,B now,True,False
+40 at 1.5 kpc,9007015,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007015,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007015,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007015,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007015,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007015,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008015,B now,False,False
+40 at 2.5 kpc,9008015,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008015,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008015,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008015,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008015,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008015,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009015,B now,True,False
+60 at 2.5 kpc,9009015,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009015,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009015,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009015,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009015,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009015,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010015,B now,True,False
+Orion-like 80 at 0.4 kpc,9010015,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010015,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010015,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010015,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010015,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010015,"H small n12,L6 +E",True,False
+stream 3 km/s,9000016,B now,False,False
+stream 3 km/s,9000016,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000016,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000016,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000016,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000016,"G small n15,L5 +D",False,False
+stream 3 km/s,9000016,"H small n12,L6 +E",False,False
+stream 6 km/s,9001016,B now,False,False
+stream 6 km/s,9001016,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001016,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001016,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001016,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001016,"G small n15,L5 +D",False,False
+stream 6 km/s,9001016,"H small n12,L6 +E",False,False
+stream 10 km/s,9002016,B now,False,False
+stream 10 km/s,9002016,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002016,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002016,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002016,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002016,"G small n15,L5 +D",False,False
+stream 10 km/s,9002016,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003016,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003016,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003016,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003016,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003016,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003016,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003016,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004016,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004016,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004016,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004016,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004016,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004016,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004016,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005016,B now,False,False
+20 at 0.3 kpc,9005016,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005016,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005016,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005016,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005016,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005016,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006016,B now,True,False
+25 at 1.5 kpc,9006016,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006016,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006016,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006016,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006016,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006016,"H small n12,L6 +E",True,False
+40 at 1.5 kpc,9007016,B now,True,False
+40 at 1.5 kpc,9007016,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007016,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007016,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007016,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007016,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007016,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008016,B now,False,False
+40 at 2.5 kpc,9008016,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008016,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008016,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008016,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008016,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008016,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009016,B now,True,False
+60 at 2.5 kpc,9009016,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009016,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009016,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009016,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009016,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009016,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010016,B now,True,False
+Orion-like 80 at 0.4 kpc,9010016,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010016,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010016,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010016,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010016,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010016,"H small n12,L6 +E",True,False
+stream 3 km/s,9000017,B now,False,False
+stream 3 km/s,9000017,"C +40pc/2.25,n20",False,True
+stream 3 km/s,9000017,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000017,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000017,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000017,"G small n15,L5 +D",False,False
+stream 3 km/s,9000017,"H small n12,L6 +E",False,False
+stream 6 km/s,9001017,B now,False,False
+stream 6 km/s,9001017,"C +40pc/2.25,n20",False,True
+stream 6 km/s,9001017,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001017,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001017,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001017,"G small n15,L5 +D",False,False
+stream 6 km/s,9001017,"H small n12,L6 +E",False,False
+stream 10 km/s,9002017,B now,False,False
+stream 10 km/s,9002017,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002017,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002017,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002017,"F +40pc/3,n30,L6",False,True
+stream 10 km/s,9002017,"G small n15,L5 +D",False,False
+stream 10 km/s,9002017,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003017,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003017,"C +40pc/2.25,n20",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003017,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003017,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003017,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003017,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003017,"H small n12,L6 +E",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004017,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004017,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004017,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004017,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004017,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004017,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004017,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005017,B now,False,False
+20 at 0.3 kpc,9005017,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005017,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005017,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005017,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005017,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005017,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006017,B now,True,False
+25 at 1.5 kpc,9006017,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006017,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006017,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006017,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006017,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006017,"H small n12,L6 +E",True,False
+40 at 1.5 kpc,9007017,B now,True,False
+40 at 1.5 kpc,9007017,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007017,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007017,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007017,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007017,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007017,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008017,B now,True,False
+40 at 2.5 kpc,9008017,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008017,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008017,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008017,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008017,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008017,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009017,B now,True,False
+60 at 2.5 kpc,9009017,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009017,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009017,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009017,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009017,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009017,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010017,B now,True,False
+Orion-like 80 at 0.4 kpc,9010017,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010017,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010017,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010017,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010017,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010017,"H small n12,L6 +E",True,False
+stream 3 km/s,9000018,B now,False,False
+stream 3 km/s,9000018,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000018,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000018,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000018,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000018,"G small n15,L5 +D",False,False
+stream 3 km/s,9000018,"H small n12,L6 +E",False,False
+stream 6 km/s,9001018,B now,False,False
+stream 6 km/s,9001018,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001018,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001018,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001018,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001018,"G small n15,L5 +D",False,False
+stream 6 km/s,9001018,"H small n12,L6 +E",False,False
+stream 10 km/s,9002018,B now,False,False
+stream 10 km/s,9002018,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002018,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002018,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002018,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002018,"G small n15,L5 +D",False,True
+stream 10 km/s,9002018,"H small n12,L6 +E",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9003018,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003018,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003018,"D +40pc/2.25,n25",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003018,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003018,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003018,"G small n15,L5 +D",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003018,"H small n12,L6 +E",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004018,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004018,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004018,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004018,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004018,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004018,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004018,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005018,B now,False,False
+20 at 0.3 kpc,9005018,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005018,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005018,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005018,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005018,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005018,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006018,B now,False,False
+25 at 1.5 kpc,9006018,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006018,"D +40pc/2.25,n25",False,False
+25 at 1.5 kpc,9006018,"E +40pc/2.25,n25,L6",False,False
+25 at 1.5 kpc,9006018,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006018,"G small n15,L5 +D",False,False
+25 at 1.5 kpc,9006018,"H small n12,L6 +E",True,False
+40 at 1.5 kpc,9007018,B now,True,False
+40 at 1.5 kpc,9007018,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007018,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007018,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007018,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007018,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007018,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008018,B now,True,False
+40 at 2.5 kpc,9008018,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008018,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008018,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008018,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008018,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008018,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009018,B now,True,False
+60 at 2.5 kpc,9009018,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009018,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009018,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009018,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009018,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009018,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010018,B now,True,False
+Orion-like 80 at 0.4 kpc,9010018,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010018,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010018,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010018,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010018,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010018,"H small n12,L6 +E",True,False
+stream 3 km/s,9000019,B now,False,False
+stream 3 km/s,9000019,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000019,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000019,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000019,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000019,"G small n15,L5 +D",False,False
+stream 3 km/s,9000019,"H small n12,L6 +E",False,False
+stream 6 km/s,9001019,B now,False,False
+stream 6 km/s,9001019,"C +40pc/2.25,n20",False,True
+stream 6 km/s,9001019,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001019,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001019,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001019,"G small n15,L5 +D",False,False
+stream 6 km/s,9001019,"H small n12,L6 +E",False,False
+stream 10 km/s,9002019,B now,False,False
+stream 10 km/s,9002019,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002019,"D +40pc/2.25,n25",False,True
+stream 10 km/s,9002019,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002019,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002019,"G small n15,L5 +D",False,False
+stream 10 km/s,9002019,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003019,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003019,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003019,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003019,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003019,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003019,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003019,"H small n12,L6 +E",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004019,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004019,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004019,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004019,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004019,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004019,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004019,"H small n12,L6 +E",False,False
+20 at 0.3 kpc,9005019,B now,False,False
+20 at 0.3 kpc,9005019,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005019,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005019,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005019,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005019,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005019,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006019,B now,True,False
+25 at 1.5 kpc,9006019,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006019,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006019,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006019,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006019,"G small n15,L5 +D",False,False
+25 at 1.5 kpc,9006019,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007019,B now,True,False
+40 at 1.5 kpc,9007019,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007019,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007019,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007019,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007019,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007019,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008019,B now,False,False
+40 at 2.5 kpc,9008019,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008019,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008019,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008019,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008019,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008019,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009019,B now,True,False
+60 at 2.5 kpc,9009019,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009019,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009019,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009019,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009019,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009019,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010019,B now,True,False
+Orion-like 80 at 0.4 kpc,9010019,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010019,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010019,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010019,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010019,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010019,"H small n12,L6 +E",False,False
+stream 3 km/s,9000020,B now,False,False
+stream 3 km/s,9000020,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000020,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000020,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000020,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000020,"G small n15,L5 +D",False,False
+stream 3 km/s,9000020,"H small n12,L6 +E",False,False
+stream 6 km/s,9001020,B now,False,False
+stream 6 km/s,9001020,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001020,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001020,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001020,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001020,"G small n15,L5 +D",False,False
+stream 6 km/s,9001020,"H small n12,L6 +E",False,False
+stream 10 km/s,9002020,B now,False,False
+stream 10 km/s,9002020,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002020,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002020,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002020,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002020,"G small n15,L5 +D",False,False
+stream 10 km/s,9002020,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003020,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003020,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003020,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003020,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003020,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003020,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003020,"H small n12,L6 +E",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004020,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004020,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004020,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004020,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004020,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004020,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004020,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005020,B now,False,False
+20 at 0.3 kpc,9005020,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005020,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005020,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005020,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005020,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005020,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006020,B now,True,False
+25 at 1.5 kpc,9006020,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006020,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006020,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006020,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006020,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006020,"H small n12,L6 +E",True,False
+40 at 1.5 kpc,9007020,B now,True,False
+40 at 1.5 kpc,9007020,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007020,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007020,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007020,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007020,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007020,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008020,B now,True,False
+40 at 2.5 kpc,9008020,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008020,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008020,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008020,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008020,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008020,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009020,B now,True,False
+60 at 2.5 kpc,9009020,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009020,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009020,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009020,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009020,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009020,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010020,B now,True,False
+Orion-like 80 at 0.4 kpc,9010020,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010020,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010020,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010020,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010020,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010020,"H small n12,L6 +E",True,False
+stream 3 km/s,9000021,B now,False,False
+stream 3 km/s,9000021,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000021,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000021,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000021,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000021,"G small n15,L5 +D",False,False
+stream 3 km/s,9000021,"H small n12,L6 +E",False,False
+stream 6 km/s,9001021,B now,False,False
+stream 6 km/s,9001021,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001021,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001021,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001021,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001021,"G small n15,L5 +D",False,False
+stream 6 km/s,9001021,"H small n12,L6 +E",False,False
+stream 10 km/s,9002021,B now,False,False
+stream 10 km/s,9002021,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002021,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002021,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002021,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002021,"G small n15,L5 +D",False,False
+stream 10 km/s,9002021,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003021,B now,False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9003021,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003021,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003021,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003021,"F +40pc/3,n30,L6",True,True
+"loose 60 stars, 50 pc, 1.5 kpc",9003021,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003021,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004021,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004021,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004021,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004021,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004021,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004021,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004021,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005021,B now,False,False
+20 at 0.3 kpc,9005021,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005021,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005021,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005021,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005021,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005021,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006021,B now,True,False
+25 at 1.5 kpc,9006021,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006021,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006021,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006021,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006021,"G small n15,L5 +D",False,False
+25 at 1.5 kpc,9006021,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007021,B now,True,False
+40 at 1.5 kpc,9007021,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007021,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007021,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007021,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007021,"G small n15,L5 +D",False,False
+40 at 1.5 kpc,9007021,"H small n12,L6 +E",False,False
+40 at 2.5 kpc,9008021,B now,False,False
+40 at 2.5 kpc,9008021,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008021,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008021,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008021,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008021,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008021,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009021,B now,True,False
+60 at 2.5 kpc,9009021,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009021,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009021,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009021,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009021,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009021,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010021,B now,False,False
+Orion-like 80 at 0.4 kpc,9010021,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010021,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010021,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010021,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010021,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010021,"H small n12,L6 +E",True,False
+stream 3 km/s,9000022,B now,False,False
+stream 3 km/s,9000022,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000022,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000022,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000022,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000022,"G small n15,L5 +D",False,False
+stream 3 km/s,9000022,"H small n12,L6 +E",False,False
+stream 6 km/s,9001022,B now,False,False
+stream 6 km/s,9001022,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001022,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001022,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001022,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001022,"G small n15,L5 +D",False,False
+stream 6 km/s,9001022,"H small n12,L6 +E",False,False
+stream 10 km/s,9002022,B now,False,False
+stream 10 km/s,9002022,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002022,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002022,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002022,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002022,"G small n15,L5 +D",False,False
+stream 10 km/s,9002022,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003022,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003022,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003022,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003022,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003022,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003022,"G small n15,L5 +D",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003022,"H small n12,L6 +E",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004022,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004022,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004022,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004022,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004022,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004022,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004022,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005022,B now,False,False
+20 at 0.3 kpc,9005022,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005022,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005022,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005022,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005022,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005022,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006022,B now,False,False
+25 at 1.5 kpc,9006022,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006022,"D +40pc/2.25,n25",False,False
+25 at 1.5 kpc,9006022,"E +40pc/2.25,n25,L6",False,False
+25 at 1.5 kpc,9006022,"F +40pc/3,n30,L6",False,False
+25 at 1.5 kpc,9006022,"G small n15,L5 +D",False,False
+25 at 1.5 kpc,9006022,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007022,B now,True,False
+40 at 1.5 kpc,9007022,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007022,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007022,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007022,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007022,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007022,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008022,B now,True,False
+40 at 2.5 kpc,9008022,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008022,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008022,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008022,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008022,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008022,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009022,B now,False,False
+60 at 2.5 kpc,9009022,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009022,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009022,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009022,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009022,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009022,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010022,B now,True,False
+Orion-like 80 at 0.4 kpc,9010022,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010022,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010022,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010022,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010022,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010022,"H small n12,L6 +E",True,False
+stream 3 km/s,9000023,B now,False,False
+stream 3 km/s,9000023,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000023,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000023,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000023,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000023,"G small n15,L5 +D",False,False
+stream 3 km/s,9000023,"H small n12,L6 +E",False,False
+stream 6 km/s,9001023,B now,False,False
+stream 6 km/s,9001023,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001023,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001023,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001023,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001023,"G small n15,L5 +D",False,False
+stream 6 km/s,9001023,"H small n12,L6 +E",False,False
+stream 10 km/s,9002023,B now,False,False
+stream 10 km/s,9002023,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002023,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002023,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002023,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002023,"G small n15,L5 +D",False,False
+stream 10 km/s,9002023,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003023,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003023,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003023,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003023,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003023,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003023,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003023,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004023,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004023,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004023,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004023,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004023,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004023,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004023,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005023,B now,False,False
+20 at 0.3 kpc,9005023,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005023,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005023,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005023,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005023,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005023,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006023,B now,True,False
+25 at 1.5 kpc,9006023,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006023,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006023,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006023,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006023,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006023,"H small n12,L6 +E",True,False
+40 at 1.5 kpc,9007023,B now,True,False
+40 at 1.5 kpc,9007023,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007023,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007023,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007023,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007023,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007023,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008023,B now,True,False
+40 at 2.5 kpc,9008023,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008023,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008023,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008023,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008023,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008023,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009023,B now,True,False
+60 at 2.5 kpc,9009023,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009023,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009023,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009023,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009023,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009023,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010023,B now,True,False
+Orion-like 80 at 0.4 kpc,9010023,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010023,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010023,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010023,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010023,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010023,"H small n12,L6 +E",True,False
+stream 3 km/s,9000024,B now,False,False
+stream 3 km/s,9000024,"C +40pc/2.25,n20",False,True
+stream 3 km/s,9000024,"D +40pc/2.25,n25",False,True
+stream 3 km/s,9000024,"E +40pc/2.25,n25,L6",False,True
+stream 3 km/s,9000024,"F +40pc/3,n30,L6",False,True
+stream 3 km/s,9000024,"G small n15,L5 +D",False,True
+stream 3 km/s,9000024,"H small n12,L6 +E",False,True
+stream 6 km/s,9001024,B now,False,False
+stream 6 km/s,9001024,"C +40pc/2.25,n20",False,True
+stream 6 km/s,9001024,"D +40pc/2.25,n25",False,True
+stream 6 km/s,9001024,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001024,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001024,"G small n15,L5 +D",False,False
+stream 6 km/s,9001024,"H small n12,L6 +E",False,False
+stream 10 km/s,9002024,B now,False,True
+stream 10 km/s,9002024,"C +40pc/2.25,n20",False,True
+stream 10 km/s,9002024,"D +40pc/2.25,n25",False,True
+stream 10 km/s,9002024,"E +40pc/2.25,n25,L6",False,True
+stream 10 km/s,9002024,"F +40pc/3,n30,L6",False,True
+stream 10 km/s,9002024,"G small n15,L5 +D",False,True
+stream 10 km/s,9002024,"H small n12,L6 +E",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9003024,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003024,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003024,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003024,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003024,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003024,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003024,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004024,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004024,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004024,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004024,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004024,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004024,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004024,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005024,B now,True,False
+20 at 0.3 kpc,9005024,"C +40pc/2.25,n20",True,False
+20 at 0.3 kpc,9005024,"D +40pc/2.25,n25",True,False
+20 at 0.3 kpc,9005024,"E +40pc/2.25,n25,L6",True,False
+20 at 0.3 kpc,9005024,"F +40pc/3,n30,L6",True,False
+20 at 0.3 kpc,9005024,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005024,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006024,B now,False,False
+25 at 1.5 kpc,9006024,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006024,"D +40pc/2.25,n25",False,False
+25 at 1.5 kpc,9006024,"E +40pc/2.25,n25,L6",False,False
+25 at 1.5 kpc,9006024,"F +40pc/3,n30,L6",False,False
+25 at 1.5 kpc,9006024,"G small n15,L5 +D",False,False
+25 at 1.5 kpc,9006024,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007024,B now,True,False
+40 at 1.5 kpc,9007024,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007024,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007024,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007024,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007024,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007024,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008024,B now,True,False
+40 at 2.5 kpc,9008024,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008024,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008024,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008024,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008024,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008024,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009024,B now,True,False
+60 at 2.5 kpc,9009024,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009024,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009024,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009024,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009024,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009024,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010024,B now,True,False
+Orion-like 80 at 0.4 kpc,9010024,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010024,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010024,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010024,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010024,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010024,"H small n12,L6 +E",True,False
+stream 3 km/s,9000025,B now,False,False
+stream 3 km/s,9000025,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000025,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000025,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000025,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000025,"G small n15,L5 +D",False,False
+stream 3 km/s,9000025,"H small n12,L6 +E",False,False
+stream 6 km/s,9001025,B now,False,False
+stream 6 km/s,9001025,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001025,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001025,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001025,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001025,"G small n15,L5 +D",False,False
+stream 6 km/s,9001025,"H small n12,L6 +E",False,False
+stream 10 km/s,9002025,B now,False,False
+stream 10 km/s,9002025,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002025,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002025,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002025,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002025,"G small n15,L5 +D",False,False
+stream 10 km/s,9002025,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003025,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003025,"C +40pc/2.25,n20",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003025,"D +40pc/2.25,n25",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003025,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003025,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003025,"G small n15,L5 +D",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003025,"H small n12,L6 +E",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004025,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004025,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004025,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004025,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004025,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004025,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004025,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005025,B now,False,False
+20 at 0.3 kpc,9005025,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005025,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005025,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005025,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005025,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005025,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006025,B now,True,False
+25 at 1.5 kpc,9006025,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006025,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006025,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006025,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006025,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006025,"H small n12,L6 +E",True,False
+40 at 1.5 kpc,9007025,B now,True,False
+40 at 1.5 kpc,9007025,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007025,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007025,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007025,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007025,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007025,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008025,B now,False,False
+40 at 2.5 kpc,9008025,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008025,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008025,"E +40pc/2.25,n25,L6",False,False
+40 at 2.5 kpc,9008025,"F +40pc/3,n30,L6",False,False
+40 at 2.5 kpc,9008025,"G small n15,L5 +D",False,False
+40 at 2.5 kpc,9008025,"H small n12,L6 +E",False,False
+60 at 2.5 kpc,9009025,B now,True,False
+60 at 2.5 kpc,9009025,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009025,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009025,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009025,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009025,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009025,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010025,B now,True,False
+Orion-like 80 at 0.4 kpc,9010025,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010025,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010025,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010025,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010025,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010025,"H small n12,L6 +E",True,False
+stream 3 km/s,9000026,B now,False,False
+stream 3 km/s,9000026,"C +40pc/2.25,n20",False,True
+stream 3 km/s,9000026,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000026,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000026,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000026,"G small n15,L5 +D",False,False
+stream 3 km/s,9000026,"H small n12,L6 +E",False,False
+stream 6 km/s,9001026,B now,False,False
+stream 6 km/s,9001026,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001026,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001026,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001026,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001026,"G small n15,L5 +D",False,False
+stream 6 km/s,9001026,"H small n12,L6 +E",False,False
+stream 10 km/s,9002026,B now,False,False
+stream 10 km/s,9002026,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002026,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002026,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002026,"F +40pc/3,n30,L6",False,True
+stream 10 km/s,9002026,"G small n15,L5 +D",False,False
+stream 10 km/s,9002026,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003026,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003026,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003026,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003026,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003026,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003026,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003026,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004026,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004026,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004026,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004026,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004026,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004026,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004026,"H small n12,L6 +E",False,False
+20 at 0.3 kpc,9005026,B now,False,False
+20 at 0.3 kpc,9005026,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005026,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005026,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005026,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005026,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005026,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006026,B now,True,False
+25 at 1.5 kpc,9006026,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006026,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006026,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006026,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006026,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006026,"H small n12,L6 +E",True,False
+40 at 1.5 kpc,9007026,B now,True,False
+40 at 1.5 kpc,9007026,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007026,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007026,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007026,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007026,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007026,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008026,B now,False,False
+40 at 2.5 kpc,9008026,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008026,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008026,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008026,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008026,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008026,"H small n12,L6 +E",False,False
+60 at 2.5 kpc,9009026,B now,True,False
+60 at 2.5 kpc,9009026,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009026,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009026,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009026,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009026,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009026,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010026,B now,True,False
+Orion-like 80 at 0.4 kpc,9010026,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010026,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010026,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010026,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010026,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010026,"H small n12,L6 +E",False,False
+stream 3 km/s,9000027,B now,False,False
+stream 3 km/s,9000027,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000027,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000027,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000027,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000027,"G small n15,L5 +D",False,False
+stream 3 km/s,9000027,"H small n12,L6 +E",False,False
+stream 6 km/s,9001027,B now,False,False
+stream 6 km/s,9001027,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001027,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001027,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001027,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001027,"G small n15,L5 +D",False,False
+stream 6 km/s,9001027,"H small n12,L6 +E",False,False
+stream 10 km/s,9002027,B now,False,False
+stream 10 km/s,9002027,"C +40pc/2.25,n20",False,True
+stream 10 km/s,9002027,"D +40pc/2.25,n25",False,True
+stream 10 km/s,9002027,"E +40pc/2.25,n25,L6",False,True
+stream 10 km/s,9002027,"F +40pc/3,n30,L6",False,True
+stream 10 km/s,9002027,"G small n15,L5 +D",False,True
+stream 10 km/s,9002027,"H small n12,L6 +E",False,True
+"loose 60 stars, 50 pc, 1.5 kpc",9003027,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003027,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003027,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003027,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003027,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003027,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003027,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004027,B now,False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004027,"C +40pc/2.25,n20",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004027,"D +40pc/2.25,n25",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004027,"E +40pc/2.25,n25,L6",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004027,"F +40pc/3,n30,L6",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004027,"G small n15,L5 +D",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004027,"H small n12,L6 +E",False,False
+20 at 0.3 kpc,9005027,B now,False,False
+20 at 0.3 kpc,9005027,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005027,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005027,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005027,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005027,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005027,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006027,B now,True,False
+25 at 1.5 kpc,9006027,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006027,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006027,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006027,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006027,"G small n15,L5 +D",False,False
+25 at 1.5 kpc,9006027,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007027,B now,True,False
+40 at 1.5 kpc,9007027,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007027,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007027,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007027,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007027,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007027,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008027,B now,False,False
+40 at 2.5 kpc,9008027,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008027,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008027,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008027,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008027,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008027,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009027,B now,True,False
+60 at 2.5 kpc,9009027,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009027,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009027,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009027,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009027,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009027,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010027,B now,True,False
+Orion-like 80 at 0.4 kpc,9010027,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010027,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010027,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010027,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010027,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010027,"H small n12,L6 +E",True,False
+stream 3 km/s,9000028,B now,False,False
+stream 3 km/s,9000028,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000028,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000028,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000028,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000028,"G small n15,L5 +D",False,False
+stream 3 km/s,9000028,"H small n12,L6 +E",False,False
+stream 6 km/s,9001028,B now,False,False
+stream 6 km/s,9001028,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001028,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001028,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001028,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001028,"G small n15,L5 +D",False,False
+stream 6 km/s,9001028,"H small n12,L6 +E",False,False
+stream 10 km/s,9002028,B now,False,False
+stream 10 km/s,9002028,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002028,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002028,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002028,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002028,"G small n15,L5 +D",False,False
+stream 10 km/s,9002028,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003028,B now,True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003028,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003028,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003028,"E +40pc/2.25,n25,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003028,"F +40pc/3,n30,L6",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003028,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003028,"H small n12,L6 +E",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004028,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004028,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004028,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004028,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004028,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004028,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004028,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005028,B now,False,False
+20 at 0.3 kpc,9005028,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005028,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005028,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005028,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005028,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005028,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006028,B now,True,False
+25 at 1.5 kpc,9006028,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006028,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006028,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006028,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006028,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006028,"H small n12,L6 +E",True,False
+40 at 1.5 kpc,9007028,B now,True,False
+40 at 1.5 kpc,9007028,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007028,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007028,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007028,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007028,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007028,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008028,B now,True,False
+40 at 2.5 kpc,9008028,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008028,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008028,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008028,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008028,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008028,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009028,B now,True,False
+60 at 2.5 kpc,9009028,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009028,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009028,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009028,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009028,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009028,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010028,B now,True,False
+Orion-like 80 at 0.4 kpc,9010028,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010028,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010028,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010028,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010028,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010028,"H small n12,L6 +E",True,False
+stream 3 km/s,9000029,B now,False,False
+stream 3 km/s,9000029,"C +40pc/2.25,n20",False,False
+stream 3 km/s,9000029,"D +40pc/2.25,n25",False,False
+stream 3 km/s,9000029,"E +40pc/2.25,n25,L6",False,False
+stream 3 km/s,9000029,"F +40pc/3,n30,L6",False,False
+stream 3 km/s,9000029,"G small n15,L5 +D",False,False
+stream 3 km/s,9000029,"H small n12,L6 +E",False,False
+stream 6 km/s,9001029,B now,False,False
+stream 6 km/s,9001029,"C +40pc/2.25,n20",False,False
+stream 6 km/s,9001029,"D +40pc/2.25,n25",False,False
+stream 6 km/s,9001029,"E +40pc/2.25,n25,L6",False,False
+stream 6 km/s,9001029,"F +40pc/3,n30,L6",False,False
+stream 6 km/s,9001029,"G small n15,L5 +D",False,False
+stream 6 km/s,9001029,"H small n12,L6 +E",False,False
+stream 10 km/s,9002029,B now,False,False
+stream 10 km/s,9002029,"C +40pc/2.25,n20",False,False
+stream 10 km/s,9002029,"D +40pc/2.25,n25",False,False
+stream 10 km/s,9002029,"E +40pc/2.25,n25,L6",False,False
+stream 10 km/s,9002029,"F +40pc/3,n30,L6",False,False
+stream 10 km/s,9002029,"G small n15,L5 +D",False,False
+stream 10 km/s,9002029,"H small n12,L6 +E",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003029,B now,False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003029,"C +40pc/2.25,n20",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003029,"D +40pc/2.25,n25",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003029,"E +40pc/2.25,n25,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003029,"F +40pc/3,n30,L6",False,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003029,"G small n15,L5 +D",True,False
+"loose 60 stars, 50 pc, 1.5 kpc",9003029,"H small n12,L6 +E",False,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004029,B now,True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004029,"C +40pc/2.25,n20",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004029,"D +40pc/2.25,n25",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004029,"E +40pc/2.25,n25,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004029,"F +40pc/3,n30,L6",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004029,"G small n15,L5 +D",True,False
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9004029,"H small n12,L6 +E",True,False
+20 at 0.3 kpc,9005029,B now,False,False
+20 at 0.3 kpc,9005029,"C +40pc/2.25,n20",False,False
+20 at 0.3 kpc,9005029,"D +40pc/2.25,n25",False,False
+20 at 0.3 kpc,9005029,"E +40pc/2.25,n25,L6",False,False
+20 at 0.3 kpc,9005029,"F +40pc/3,n30,L6",False,False
+20 at 0.3 kpc,9005029,"G small n15,L5 +D",False,False
+20 at 0.3 kpc,9005029,"H small n12,L6 +E",False,False
+25 at 1.5 kpc,9006029,B now,True,False
+25 at 1.5 kpc,9006029,"C +40pc/2.25,n20",True,False
+25 at 1.5 kpc,9006029,"D +40pc/2.25,n25",True,False
+25 at 1.5 kpc,9006029,"E +40pc/2.25,n25,L6",True,False
+25 at 1.5 kpc,9006029,"F +40pc/3,n30,L6",True,False
+25 at 1.5 kpc,9006029,"G small n15,L5 +D",True,False
+25 at 1.5 kpc,9006029,"H small n12,L6 +E",False,False
+40 at 1.5 kpc,9007029,B now,True,False
+40 at 1.5 kpc,9007029,"C +40pc/2.25,n20",True,False
+40 at 1.5 kpc,9007029,"D +40pc/2.25,n25",True,False
+40 at 1.5 kpc,9007029,"E +40pc/2.25,n25,L6",True,False
+40 at 1.5 kpc,9007029,"F +40pc/3,n30,L6",True,False
+40 at 1.5 kpc,9007029,"G small n15,L5 +D",True,False
+40 at 1.5 kpc,9007029,"H small n12,L6 +E",True,False
+40 at 2.5 kpc,9008029,B now,True,False
+40 at 2.5 kpc,9008029,"C +40pc/2.25,n20",True,False
+40 at 2.5 kpc,9008029,"D +40pc/2.25,n25",True,False
+40 at 2.5 kpc,9008029,"E +40pc/2.25,n25,L6",True,False
+40 at 2.5 kpc,9008029,"F +40pc/3,n30,L6",True,False
+40 at 2.5 kpc,9008029,"G small n15,L5 +D",True,False
+40 at 2.5 kpc,9008029,"H small n12,L6 +E",True,False
+60 at 2.5 kpc,9009029,B now,True,False
+60 at 2.5 kpc,9009029,"C +40pc/2.25,n20",True,False
+60 at 2.5 kpc,9009029,"D +40pc/2.25,n25",True,False
+60 at 2.5 kpc,9009029,"E +40pc/2.25,n25,L6",True,False
+60 at 2.5 kpc,9009029,"F +40pc/3,n30,L6",True,False
+60 at 2.5 kpc,9009029,"G small n15,L5 +D",True,False
+60 at 2.5 kpc,9009029,"H small n12,L6 +E",True,False
+Orion-like 80 at 0.4 kpc,9010029,B now,True,False
+Orion-like 80 at 0.4 kpc,9010029,"C +40pc/2.25,n20",True,False
+Orion-like 80 at 0.4 kpc,9010029,"D +40pc/2.25,n25",True,False
+Orion-like 80 at 0.4 kpc,9010029,"E +40pc/2.25,n25,L6",True,False
+Orion-like 80 at 0.4 kpc,9010029,"F +40pc/3,n30,L6",True,False
+Orion-like 80 at 0.4 kpc,9010029,"G small n15,L5 +D",True,False
+Orion-like 80 at 0.4 kpc,9010029,"H small n12,L6 +E",True,False

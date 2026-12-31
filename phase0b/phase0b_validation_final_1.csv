@@ -1,0 +1,726 @@
+case,seed,target,n_found,n_planted,false,mixed
+null patchy sparse,20000001,False,0,0,0,0
+null patchy sparse,20000005,False,0,0,0,0
+null patchy sparse,20000009,False,0,0,0,0
+null patchy sparse,20000013,False,0,0,0,0
+null patchy sparse,20000017,False,0,0,0,0
+null patchy sparse,20000021,False,0,0,0,0
+null patchy sparse,20000025,False,0,0,0,0
+null patchy sparse,20000029,False,0,0,0,0
+null patchy sparse,20000033,False,0,0,0,0
+null patchy sparse,20000037,False,0,0,0,0
+null patchy sparse,20000041,False,0,0,0,0
+null patchy sparse,20000045,False,0,0,0,0
+null patchy sparse,20000049,False,0,0,0,0
+null patchy sparse,20000053,False,0,0,0,0
+null patchy sparse,20000057,False,0,0,0,0
+null patchy sparse,20000061,False,0,0,0,0
+null patchy sparse,20000065,False,0,0,0,0
+null patchy sparse,20000069,False,0,0,0,0
+null patchy sparse,20000073,False,0,0,0,0
+null patchy sparse,20000077,False,0,0,0,0
+null patchy sparse,20000081,False,0,0,0,0
+null patchy sparse,20000085,False,0,0,0,0
+null patchy sparse,20000089,False,0,0,0,0
+null patchy sparse,20000093,False,0,0,0,0
+null patchy sparse,20000097,False,0,0,0,0
+null patchy sparse,20000101,False,0,0,0,0
+null patchy sparse,20000105,False,0,0,0,0
+null patchy sparse,20000109,False,0,0,0,0
+null patchy sparse,20000113,False,0,0,0,0
+null patchy sparse,20000117,False,0,0,0,0
+null patchy sparse,20000121,False,0,0,0,0
+null patchy sparse,20000125,False,0,0,0,0
+null patchy sparse,20000129,False,0,0,0,0
+null patchy sparse,20000133,False,0,0,0,0
+null patchy sparse,20000137,False,0,0,0,0
+null patchy sparse,20000141,False,0,0,0,0
+null patchy sparse,20000145,False,0,0,0,0
+null patchy sparse,20000149,False,0,0,0,0
+null patchy sparse,20000153,False,0,0,0,0
+null patchy sparse,20000157,False,0,0,0,0
+null patchy sparse,20000161,False,0,0,0,0
+null patchy sparse,20000165,False,0,0,0,0
+null patchy sparse,20000169,False,0,0,0,0
+null patchy sparse,20000173,False,0,0,0,0
+null patchy sparse,20000177,False,0,0,0,0
+null patchy sparse,20000181,False,0,0,0,0
+null patchy sparse,20000185,False,0,0,0,0
+null patchy sparse,20000189,False,0,0,0,0
+null patchy sparse,20000193,False,0,0,0,0
+null patchy sparse,20000197,False,0,0,0,0
+null patchy sparse,20000201,False,0,0,0,0
+null patchy sparse,20000205,False,0,0,0,0
+null patchy sparse,20000209,False,0,0,0,0
+null patchy sparse,20000213,False,0,0,0,0
+null patchy sparse,20000217,False,0,0,0,0
+null patchy sparse,20000221,False,0,0,0,0
+null patchy sparse,20000225,False,0,0,0,0
+null patchy sparse,20000229,False,0,0,0,0
+null patchy sparse,20000233,False,0,0,0,0
+null patchy sparse,20000237,False,0,0,0,0
+null patchy sparse,20000241,False,0,0,0,0
+null patchy sparse,20000245,False,0,0,0,0
+null patchy sparse,20000249,False,0,0,0,0
+null patchy sparse,20000253,False,0,0,0,0
+null patchy sparse,20000257,False,0,0,0,0
+null patchy sparse,20000261,False,0,0,0,0
+null patchy sparse,20000265,False,0,0,0,0
+null patchy sparse,20000269,False,0,0,0,0
+null patchy sparse,20000273,False,0,0,0,0
+null patchy sparse,20000277,False,0,0,0,0
+null patchy sparse,20000281,False,0,0,0,0
+null patchy sparse,20000285,False,0,0,0,0
+null patchy sparse,20000289,False,0,0,0,0
+null patchy sparse,20000293,False,0,0,0,0
+null patchy sparse,20000297,False,0,0,0,0
+null patchy,20001001,False,0,0,0,0
+null patchy,20001005,False,0,0,0,0
+null patchy,20001009,False,0,0,0,0
+null patchy,20001013,False,0,0,0,0
+null patchy,20001017,False,0,0,0,0
+null patchy,20001021,False,0,0,0,0
+null patchy,20001025,False,0,0,0,0
+null patchy,20001029,False,0,0,0,0
+null patchy,20001033,False,0,0,0,0
+null patchy,20001037,False,0,0,0,0
+null patchy,20001041,False,0,0,0,0
+null patchy,20001045,False,0,0,0,0
+null patchy,20001049,False,0,0,0,0
+null patchy,20001053,False,0,0,0,0
+null patchy,20001057,False,0,0,0,0
+null patchy,20001061,False,0,0,0,0
+null patchy,20001065,False,0,0,0,0
+null patchy,20001069,False,0,0,0,0
+null patchy,20001073,False,0,0,0,0
+null patchy,20001077,False,0,0,0,0
+null patchy,20001081,False,0,0,0,0
+null patchy,20001085,False,0,0,0,0
+null patchy,20001089,False,0,0,0,0
+null patchy,20001093,False,0,0,0,0
+null patchy,20001097,False,0,0,0,0
+null patchy,20001101,False,0,0,0,0
+null patchy,20001105,False,0,0,0,0
+null patchy,20001109,False,0,0,0,0
+null patchy,20001113,False,0,0,0,0
+null patchy,20001117,False,0,0,0,0
+null patchy,20001121,False,0,0,0,0
+null patchy,20001125,False,0,0,0,0
+null patchy,20001129,False,0,0,0,0
+null patchy,20001133,False,0,0,0,0
+null patchy,20001137,False,0,0,0,0
+null patchy,20001141,False,0,0,0,0
+null patchy,20001145,False,0,0,0,0
+null patchy,20001149,False,0,0,0,0
+null patchy,20001153,False,0,0,0,0
+null patchy,20001157,False,0,0,0,0
+null patchy,20001161,False,0,0,0,0
+null patchy,20001165,False,0,0,0,0
+null patchy,20001169,False,0,0,0,0
+null patchy,20001173,False,0,0,0,0
+null patchy,20001177,False,0,0,0,0
+null patchy,20001181,False,0,0,0,0
+null patchy,20001185,False,0,0,0,0
+null patchy,20001189,False,0,0,0,0
+null patchy,20001193,False,0,0,0,0
+null patchy,20001197,False,0,0,0,0
+null patchy,20001201,False,0,0,0,0
+null patchy,20001205,False,0,0,0,0
+null patchy,20001209,False,0,0,0,0
+null patchy,20001213,False,0,0,0,0
+null patchy,20001217,False,0,0,0,0
+null patchy,20001221,False,0,0,0,0
+null patchy,20001225,False,0,0,0,0
+null patchy,20001229,False,0,0,0,0
+null patchy,20001233,False,0,0,0,0
+null patchy,20001237,False,0,0,0,0
+null patchy,20001241,False,0,0,0,0
+null patchy,20001245,False,0,0,0,0
+null patchy,20001249,False,0,0,0,0
+null patchy,20001253,False,0,0,0,0
+null patchy,20001257,False,0,0,0,0
+null patchy,20001261,False,0,0,0,0
+null patchy,20001265,False,0,0,0,0
+null patchy,20001269,False,0,0,0,0
+null patchy,20001273,False,0,0,0,0
+null patchy,20001277,False,0,0,0,0
+null patchy,20001281,False,0,0,0,0
+null patchy,20001285,False,0,0,0,0
+null patchy,20001289,False,0,0,0,0
+null patchy,20001293,False,0,0,0,0
+null patchy,20001297,False,0,0,0,0
+null patchy dense,20002001,False,0,0,0,0
+null patchy dense,20002005,False,0,0,0,0
+null patchy dense,20002009,False,0,0,0,0
+null patchy dense,20002013,False,0,0,0,0
+null patchy dense,20002017,False,0,0,0,0
+null patchy dense,20002021,False,0,0,0,0
+null patchy dense,20002025,False,0,0,0,0
+null patchy dense,20002029,False,0,0,0,0
+null patchy dense,20002033,False,0,0,0,0
+null patchy dense,20002037,False,0,0,0,0
+null patchy dense,20002041,False,0,0,0,0
+null patchy dense,20002045,False,0,0,0,0
+null patchy dense,20002049,False,0,0,0,0
+null patchy dense,20002053,False,0,0,0,0
+null patchy dense,20002057,False,0,0,0,0
+null patchy dense,20002061,False,0,0,0,0
+null patchy dense,20002065,False,0,0,0,0
+null patchy dense,20002069,False,0,0,0,0
+null patchy dense,20002073,False,0,0,0,0
+null patchy dense,20002077,False,0,0,0,0
+null patchy dense,20002081,False,0,0,0,0
+null patchy dense,20002085,False,0,0,0,0
+null patchy dense,20002089,False,0,0,0,0
+null patchy dense,20002093,False,0,0,0,0
+null patchy dense,20002097,False,0,0,0,0
+null patchy dense,20002101,False,0,0,0,0
+null patchy dense,20002105,False,0,0,0,0
+null patchy dense,20002109,False,0,0,0,0
+null patchy dense,20002113,False,0,0,0,0
+null patchy dense,20002117,False,0,0,0,0
+null patchy dense,20002121,False,0,0,0,0
+null patchy dense,20002125,False,0,0,0,0
+null patchy dense,20002129,False,0,0,0,0
+null patchy dense,20002133,False,0,0,0,0
+null patchy dense,20002137,False,0,0,0,0
+null patchy dense,20002141,False,0,0,0,0
+null patchy dense,20002145,False,0,0,0,0
+null patchy dense,20002149,False,0,0,0,0
+null patchy dense,20002153,False,0,0,0,0
+null patchy dense,20002157,False,0,0,0,0
+null patchy dense,20002161,False,0,0,0,0
+null patchy dense,20002165,False,0,0,0,0
+null patchy dense,20002169,False,0,0,0,0
+null patchy dense,20002173,False,0,0,0,0
+null patchy dense,20002177,False,0,0,0,0
+null patchy dense,20002181,False,0,0,0,0
+null patchy dense,20002185,False,0,0,0,0
+null patchy dense,20002189,False,0,0,0,0
+null patchy dense,20002193,False,0,0,0,0
+null patchy dense,20002197,False,0,0,0,0
+null patchy dense,20002201,False,0,0,0,0
+null patchy dense,20002205,False,0,0,0,0
+null patchy dense,20002209,False,0,0,0,0
+null patchy dense,20002213,False,0,0,0,0
+null patchy dense,20002217,False,0,0,0,0
+null patchy dense,20002221,False,0,0,0,0
+null patchy dense,20002225,False,0,0,0,0
+null patchy dense,20002229,False,0,0,0,0
+null patchy dense,20002233,False,0,0,0,0
+null patchy dense,20002237,False,0,0,0,0
+null patchy dense,20002241,False,0,0,0,0
+null patchy dense,20002245,False,0,0,0,0
+null patchy dense,20002249,False,0,0,0,0
+null patchy dense,20002253,False,0,0,0,0
+null patchy dense,20002257,False,0,0,0,0
+null patchy dense,20002261,False,0,0,0,0
+null patchy dense,20002265,False,0,0,0,0
+null patchy dense,20002269,False,0,0,0,0
+null patchy dense,20002273,False,0,0,0,0
+null patchy dense,20002277,False,0,0,0,0
+null patchy dense,20002281,False,0,0,0,0
+null patchy dense,20002285,False,0,0,0,0
+null patchy dense,20002289,False,0,0,0,0
+null patchy dense,20002293,False,0,0,0,0
+null patchy dense,20002297,False,0,0,0,0
+stream 3 km/s,20003001,False,0,0,0,0
+stream 3 km/s,20003005,False,0,0,0,0
+stream 3 km/s,20003009,False,0,0,0,0
+stream 3 km/s,20003013,False,0,0,0,0
+stream 3 km/s,20003017,False,0,0,0,0
+stream 3 km/s,20003021,False,0,0,0,0
+stream 3 km/s,20003025,False,0,0,0,0
+stream 3 km/s,20003029,False,0,0,0,0
+stream 3 km/s,20003033,False,0,0,0,0
+stream 3 km/s,20003037,False,0,0,0,0
+stream 3 km/s,20003041,False,0,0,0,0
+stream 3 km/s,20003045,False,0,0,0,0
+stream 3 km/s,20003049,False,0,0,0,0
+stream 3 km/s,20003053,False,0,0,0,0
+stream 3 km/s,20003057,False,0,0,0,0
+stream 3 km/s,20003061,False,0,0,0,0
+stream 3 km/s,20003065,False,0,0,0,0
+stream 3 km/s,20003069,False,0,0,0,0
+stream 3 km/s,20003073,False,0,0,0,0
+stream 3 km/s,20003077,False,0,0,0,0
+stream 3 km/s,20003081,False,0,0,0,0
+stream 3 km/s,20003085,False,0,0,0,0
+stream 3 km/s,20003089,False,0,0,0,0
+stream 3 km/s,20003093,False,0,0,0,0
+stream 3 km/s,20003097,False,0,0,0,0
+stream 3 km/s,20003101,False,0,0,0,0
+stream 3 km/s,20003105,False,0,0,0,0
+stream 3 km/s,20003109,False,0,0,0,0
+stream 3 km/s,20003113,False,0,0,0,0
+stream 3 km/s,20003117,False,0,0,0,0
+stream 3 km/s,20003121,False,0,0,0,0
+stream 3 km/s,20003125,False,0,0,0,0
+stream 3 km/s,20003129,False,0,0,0,0
+stream 3 km/s,20003133,False,0,0,0,0
+stream 3 km/s,20003137,False,0,0,0,0
+stream 3 km/s,20003141,False,0,0,1,0
+stream 3 km/s,20003145,False,0,0,0,0
+stream 3 km/s,20003149,False,0,0,0,0
+stream 3 km/s,20003153,False,0,0,0,0
+stream 3 km/s,20003157,False,0,0,0,0
+stream 3 km/s,20003161,False,0,0,0,0
+stream 3 km/s,20003165,False,0,0,0,0
+stream 3 km/s,20003169,False,0,0,0,0
+stream 3 km/s,20003173,False,0,0,0,0
+stream 3 km/s,20003177,False,0,0,0,0
+stream 3 km/s,20003181,False,0,0,0,0
+stream 3 km/s,20003185,False,0,0,0,0
+stream 3 km/s,20003189,False,0,0,0,0
+stream 3 km/s,20003193,False,0,0,0,0
+stream 3 km/s,20003197,False,0,0,0,0
+stream 3 km/s,20003201,False,0,0,0,0
+stream 3 km/s,20003205,False,0,0,0,0
+stream 3 km/s,20003209,False,0,0,0,0
+stream 3 km/s,20003213,False,0,0,0,0
+stream 3 km/s,20003217,False,0,0,0,0
+stream 3 km/s,20003221,False,0,0,0,0
+stream 3 km/s,20003225,False,0,0,0,0
+stream 3 km/s,20003229,False,0,0,0,0
+stream 3 km/s,20003233,False,0,0,0,0
+stream 3 km/s,20003237,False,0,0,0,0
+stream 3 km/s,20003241,False,0,0,0,0
+stream 3 km/s,20003245,False,0,0,0,0
+stream 3 km/s,20003249,False,0,0,0,0
+stream 3 km/s,20003253,False,0,0,0,0
+stream 3 km/s,20003257,False,0,0,0,0
+stream 3 km/s,20003261,False,0,0,0,0
+stream 3 km/s,20003265,False,0,0,0,0
+stream 3 km/s,20003269,False,0,0,0,0
+stream 3 km/s,20003273,False,0,0,0,0
+stream 3 km/s,20003277,False,0,0,0,0
+stream 3 km/s,20003281,False,0,0,0,0
+stream 3 km/s,20003285,False,0,0,0,0
+stream 3 km/s,20003289,False,0,0,0,0
+stream 3 km/s,20003293,False,0,0,0,0
+stream 3 km/s,20003297,False,0,0,0,0
+stream 6 km/s,20004001,False,0,0,0,0
+stream 6 km/s,20004005,False,0,0,0,0
+stream 6 km/s,20004009,False,0,0,0,0
+stream 6 km/s,20004013,False,0,0,0,0
+stream 6 km/s,20004017,False,0,0,0,0
+stream 6 km/s,20004021,False,0,0,0,0
+stream 6 km/s,20004025,False,0,0,0,0
+stream 6 km/s,20004029,False,0,0,0,0
+stream 6 km/s,20004033,False,0,0,0,0
+stream 6 km/s,20004037,False,0,0,0,0
+stream 6 km/s,20004041,False,0,0,0,0
+stream 6 km/s,20004045,False,0,0,0,0
+stream 6 km/s,20004049,False,0,0,0,0
+stream 6 km/s,20004053,False,0,0,0,0
+stream 6 km/s,20004057,False,0,0,0,0
+stream 6 km/s,20004061,False,0,0,0,0
+stream 6 km/s,20004065,False,0,0,0,0
+stream 6 km/s,20004069,False,0,0,0,0
+stream 6 km/s,20004073,False,0,0,0,0
+stream 6 km/s,20004077,False,0,0,0,0
+stream 6 km/s,20004081,False,0,0,0,0
+stream 6 km/s,20004085,False,0,0,0,0
+stream 6 km/s,20004089,False,0,0,0,0
+stream 6 km/s,20004093,False,0,0,0,0
+stream 6 km/s,20004097,False,0,0,0,0
+stream 6 km/s,20004101,False,0,0,0,0
+stream 6 km/s,20004105,False,0,0,0,0
+stream 6 km/s,20004109,False,0,0,0,0
+stream 6 km/s,20004113,False,0,0,0,0
+stream 6 km/s,20004117,False,0,0,0,0
+stream 6 km/s,20004121,False,0,0,0,0
+stream 6 km/s,20004125,False,0,0,0,0
+stream 6 km/s,20004129,False,0,0,0,0
+stream 6 km/s,20004133,False,0,0,0,0
+stream 6 km/s,20004137,False,0,0,0,0
+stream 6 km/s,20004141,False,0,0,0,0
+stream 6 km/s,20004145,False,0,0,0,0
+stream 6 km/s,20004149,False,0,0,0,0
+stream 6 km/s,20004153,False,0,0,0,0
+stream 6 km/s,20004157,False,0,0,0,0
+stream 6 km/s,20004161,False,0,0,0,0
+stream 6 km/s,20004165,False,0,0,0,0
+stream 6 km/s,20004169,False,0,0,0,0
+stream 6 km/s,20004173,False,0,0,0,0
+stream 6 km/s,20004177,False,0,0,0,0
+stream 6 km/s,20004181,False,0,0,0,0
+stream 6 km/s,20004185,False,0,0,0,0
+stream 6 km/s,20004189,False,0,0,0,0
+stream 6 km/s,20004193,False,0,0,0,0
+stream 6 km/s,20004197,False,0,0,0,0
+stream 6 km/s,20004201,False,0,0,0,0
+stream 6 km/s,20004205,False,0,0,0,0
+stream 6 km/s,20004209,False,0,0,0,0
+stream 6 km/s,20004213,False,0,0,0,0
+stream 6 km/s,20004217,False,0,0,0,0
+stream 6 km/s,20004221,False,0,0,0,0
+stream 6 km/s,20004225,False,0,0,0,0
+stream 6 km/s,20004229,False,0,0,0,0
+stream 6 km/s,20004233,False,0,0,0,0
+stream 6 km/s,20004237,False,0,0,0,0
+stream 6 km/s,20004241,False,0,0,0,0
+stream 6 km/s,20004245,False,0,0,0,0
+stream 6 km/s,20004249,False,0,0,0,0
+stream 6 km/s,20004253,False,0,0,0,0
+stream 6 km/s,20004257,False,0,0,0,0
+stream 6 km/s,20004261,False,0,0,0,0
+stream 6 km/s,20004265,False,0,0,0,0
+stream 6 km/s,20004269,False,0,0,0,0
+stream 6 km/s,20004273,False,0,0,0,0
+stream 6 km/s,20004277,False,0,0,0,0
+stream 6 km/s,20004281,False,0,0,0,0
+stream 6 km/s,20004285,False,0,0,0,0
+stream 6 km/s,20004289,False,0,0,0,0
+stream 6 km/s,20004293,False,0,0,0,0
+stream 6 km/s,20004297,False,0,0,0,0
+stream 10 km/s,20005001,False,0,0,0,0
+stream 10 km/s,20005005,False,0,0,0,0
+stream 10 km/s,20005009,False,0,0,0,0
+stream 10 km/s,20005013,False,0,0,0,0
+stream 10 km/s,20005017,False,0,0,0,0
+stream 10 km/s,20005021,False,0,0,0,0
+stream 10 km/s,20005025,False,0,0,1,0
+stream 10 km/s,20005029,False,0,0,0,0
+stream 10 km/s,20005033,False,0,0,0,0
+stream 10 km/s,20005037,False,0,0,0,0
+stream 10 km/s,20005041,False,0,0,0,0
+stream 10 km/s,20005045,False,0,0,0,0
+stream 10 km/s,20005049,False,0,0,0,0
+stream 10 km/s,20005053,False,0,0,0,0
+stream 10 km/s,20005057,False,0,0,0,0
+stream 10 km/s,20005061,False,0,0,0,0
+stream 10 km/s,20005065,False,0,0,0,0
+stream 10 km/s,20005069,False,0,0,0,0
+stream 10 km/s,20005073,False,0,0,0,0
+stream 10 km/s,20005077,False,0,0,0,0
+stream 10 km/s,20005081,False,0,0,0,0
+stream 10 km/s,20005085,False,0,0,1,0
+stream 10 km/s,20005089,False,0,0,0,0
+stream 10 km/s,20005093,False,0,0,0,0
+stream 10 km/s,20005097,False,0,0,0,0
+stream 10 km/s,20005101,False,0,0,0,0
+stream 10 km/s,20005105,False,0,0,0,0
+stream 10 km/s,20005109,False,0,0,0,0
+stream 10 km/s,20005113,False,0,0,0,0
+stream 10 km/s,20005117,False,0,0,0,0
+stream 10 km/s,20005121,False,0,0,0,0
+stream 10 km/s,20005125,False,0,0,0,0
+stream 10 km/s,20005129,False,0,0,0,0
+stream 10 km/s,20005133,False,0,0,0,0
+stream 10 km/s,20005137,False,0,0,0,0
+stream 10 km/s,20005141,False,0,0,0,0
+stream 10 km/s,20005145,False,0,0,0,0
+stream 10 km/s,20005149,False,0,0,0,0
+stream 10 km/s,20005153,False,0,0,0,0
+stream 10 km/s,20005157,False,0,0,0,0
+stream 10 km/s,20005161,False,0,0,0,0
+stream 10 km/s,20005165,False,0,0,0,0
+stream 10 km/s,20005169,False,0,0,0,0
+stream 10 km/s,20005173,False,0,0,0,0
+stream 10 km/s,20005177,False,0,0,0,0
+stream 10 km/s,20005181,False,0,0,0,0
+stream 10 km/s,20005185,False,0,0,1,0
+stream 10 km/s,20005189,False,0,0,0,0
+stream 10 km/s,20005193,False,0,0,0,0
+stream 10 km/s,20005197,False,0,0,0,0
+stream 10 km/s,20005201,False,0,0,0,0
+stream 10 km/s,20005205,False,0,0,0,0
+stream 10 km/s,20005209,False,0,0,0,0
+stream 10 km/s,20005213,False,0,0,0,0
+stream 10 km/s,20005217,False,0,0,0,0
+stream 10 km/s,20005221,False,0,0,0,0
+stream 10 km/s,20005225,False,0,0,0,0
+stream 10 km/s,20005229,False,0,0,0,0
+stream 10 km/s,20005233,False,0,0,0,0
+stream 10 km/s,20005237,False,0,0,0,0
+stream 10 km/s,20005241,False,0,0,0,0
+stream 10 km/s,20005245,False,0,0,0,0
+stream 10 km/s,20005249,False,0,0,1,0
+stream 10 km/s,20005253,False,0,0,0,0
+stream 10 km/s,20005257,False,0,0,0,0
+stream 10 km/s,20005261,False,0,0,0,0
+stream 10 km/s,20005265,False,0,0,0,0
+stream 10 km/s,20005269,False,0,0,0,0
+stream 10 km/s,20005273,False,0,0,0,0
+stream 10 km/s,20005277,False,0,0,0,0
+stream 10 km/s,20005281,False,0,0,0,0
+stream 10 km/s,20005285,False,0,0,0,0
+stream 10 km/s,20005289,False,0,0,0,0
+stream 10 km/s,20005293,False,0,0,0,0
+stream 10 km/s,20005297,False,0,0,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006001,True,1,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006005,False,0,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006009,True,1,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006013,True,1,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006017,True,1,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006021,True,1,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006025,False,0,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006029,True,1,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006033,True,1,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006037,False,0,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006041,False,0,1,1,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006045,True,1,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006049,False,0,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006053,False,0,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006057,True,1,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006061,True,1,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006065,True,1,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006069,True,1,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006073,False,0,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006077,False,0,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006081,False,0,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006085,True,1,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006089,True,1,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006093,False,0,1,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",20006097,False,0,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007001,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007005,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007009,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007013,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007017,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007021,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007025,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007029,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007033,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007037,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007041,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007045,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007049,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007053,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007057,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007061,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007065,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007069,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007073,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007077,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007081,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007085,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007089,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007093,True,1,1,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",20007097,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008001,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008005,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008009,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008013,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008017,False,0,1,0,0
+Orion-like 80 at 0.4 kpc,20008021,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008025,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008029,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008033,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008037,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008041,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008045,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008049,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008053,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008057,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008061,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008065,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008069,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008073,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008077,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008081,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008085,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008089,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008093,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,20008097,True,1,1,0,0
+40 at 0.4 kpc,20009001,True,1,1,0,0
+40 at 0.4 kpc,20009005,True,1,1,0,0
+40 at 0.4 kpc,20009009,True,1,1,0,0
+40 at 0.4 kpc,20009013,True,1,1,0,0
+40 at 0.4 kpc,20009017,True,1,1,0,0
+40 at 0.4 kpc,20009021,True,1,1,0,0
+40 at 0.4 kpc,20009025,True,1,1,0,0
+40 at 0.4 kpc,20009029,True,1,1,0,0
+40 at 0.4 kpc,20009033,True,1,1,0,0
+40 at 0.4 kpc,20009037,True,1,1,0,0
+40 at 0.4 kpc,20009041,False,0,1,0,0
+40 at 0.4 kpc,20009045,True,1,1,0,0
+40 at 0.4 kpc,20009049,True,1,1,0,0
+40 at 0.4 kpc,20009053,True,1,1,0,0
+40 at 0.4 kpc,20009057,True,1,1,0,0
+40 at 0.4 kpc,20009061,True,1,1,0,0
+40 at 0.4 kpc,20009065,True,1,1,0,0
+40 at 0.4 kpc,20009069,True,1,1,0,0
+40 at 0.4 kpc,20009073,True,1,1,0,0
+40 at 0.4 kpc,20009077,True,1,1,0,0
+40 at 0.4 kpc,20009081,True,1,1,0,0
+40 at 0.4 kpc,20009085,True,1,1,0,0
+40 at 0.4 kpc,20009089,True,1,1,0,0
+40 at 0.4 kpc,20009093,True,1,1,0,0
+40 at 0.4 kpc,20009097,True,1,1,0,0
+20 at 0.3 kpc,20010001,False,0,1,0,0
+20 at 0.3 kpc,20010005,False,0,1,0,0
+20 at 0.3 kpc,20010009,False,0,1,0,0
+20 at 0.3 kpc,20010013,False,0,1,0,0
+20 at 0.3 kpc,20010017,False,0,1,0,0
+20 at 0.3 kpc,20010021,False,0,1,0,0
+20 at 0.3 kpc,20010025,False,0,1,0,0
+20 at 0.3 kpc,20010029,False,0,1,0,0
+20 at 0.3 kpc,20010033,False,0,1,0,0
+20 at 0.3 kpc,20010037,False,0,1,0,0
+20 at 0.3 kpc,20010041,False,0,1,0,0
+20 at 0.3 kpc,20010045,False,0,1,0,0
+20 at 0.3 kpc,20010049,False,0,1,0,0
+20 at 0.3 kpc,20010053,False,0,1,0,0
+20 at 0.3 kpc,20010057,False,0,1,0,0
+20 at 0.3 kpc,20010061,False,0,1,0,0
+20 at 0.3 kpc,20010065,False,0,1,0,0
+20 at 0.3 kpc,20010069,False,0,1,0,0
+20 at 0.3 kpc,20010073,False,0,1,0,0
+20 at 0.3 kpc,20010077,False,0,1,0,0
+20 at 0.3 kpc,20010081,False,0,1,0,0
+20 at 0.3 kpc,20010085,False,0,1,0,0
+20 at 0.3 kpc,20010089,False,0,1,0,0
+20 at 0.3 kpc,20010093,False,0,1,0,0
+20 at 0.3 kpc,20010097,False,0,1,0,0
+40 at 0.7 kpc,20011001,True,1,1,0,0
+40 at 0.7 kpc,20011005,True,1,1,0,0
+40 at 0.7 kpc,20011009,True,1,1,0,0
+40 at 0.7 kpc,20011013,True,1,1,0,0
+40 at 0.7 kpc,20011017,True,1,1,0,0
+40 at 0.7 kpc,20011021,True,1,1,0,0
+40 at 0.7 kpc,20011025,True,1,1,0,0
+40 at 0.7 kpc,20011029,True,1,1,0,0
+40 at 0.7 kpc,20011033,True,1,1,0,0
+40 at 0.7 kpc,20011037,True,1,1,0,0
+40 at 0.7 kpc,20011041,True,1,1,0,0
+40 at 0.7 kpc,20011045,True,1,1,0,0
+40 at 0.7 kpc,20011049,False,0,1,0,0
+40 at 0.7 kpc,20011053,True,1,1,0,0
+40 at 0.7 kpc,20011057,True,1,1,0,0
+40 at 0.7 kpc,20011061,True,1,1,0,0
+40 at 0.7 kpc,20011065,True,1,1,0,0
+40 at 0.7 kpc,20011069,True,1,1,0,0
+40 at 0.7 kpc,20011073,True,1,1,0,0
+40 at 0.7 kpc,20011077,True,1,1,0,0
+40 at 0.7 kpc,20011081,True,1,1,0,0
+40 at 0.7 kpc,20011085,True,1,1,0,0
+40 at 0.7 kpc,20011089,True,1,1,0,0
+40 at 0.7 kpc,20011093,True,1,1,0,0
+40 at 0.7 kpc,20011097,True,1,1,0,0
+25 at 1.5 kpc,20012001,True,1,1,0,0
+25 at 1.5 kpc,20012005,False,0,1,0,0
+25 at 1.5 kpc,20012009,True,1,1,0,0
+25 at 1.5 kpc,20012013,False,0,1,0,0
+25 at 1.5 kpc,20012017,False,0,1,0,0
+25 at 1.5 kpc,20012021,True,1,1,0,0
+25 at 1.5 kpc,20012025,True,1,1,0,0
+25 at 1.5 kpc,20012029,False,0,1,0,0
+25 at 1.5 kpc,20012033,True,1,1,0,0
+25 at 1.5 kpc,20012037,True,1,1,0,0
+25 at 1.5 kpc,20012041,True,1,1,0,0
+25 at 1.5 kpc,20012045,True,1,1,0,0
+25 at 1.5 kpc,20012049,True,1,1,0,0
+25 at 1.5 kpc,20012053,True,1,1,0,0
+25 at 1.5 kpc,20012057,False,0,1,0,0
+25 at 1.5 kpc,20012061,True,1,1,0,0
+25 at 1.5 kpc,20012065,True,1,1,0,0
+25 at 1.5 kpc,20012069,False,0,1,0,0
+25 at 1.5 kpc,20012073,False,0,1,0,0
+25 at 1.5 kpc,20012077,True,1,1,0,0
+25 at 1.5 kpc,20012081,True,1,1,0,0
+25 at 1.5 kpc,20012085,True,1,1,0,0
+25 at 1.5 kpc,20012089,True,1,1,0,0
+25 at 1.5 kpc,20012093,False,0,1,0,0
+25 at 1.5 kpc,20012097,True,1,1,0,0
+40 at 1.5 kpc,20013001,True,1,1,0,0
+40 at 1.5 kpc,20013005,True,1,1,0,0
+40 at 1.5 kpc,20013009,True,1,1,0,0
+40 at 1.5 kpc,20013013,True,1,1,0,0
+40 at 1.5 kpc,20013017,True,1,1,0,0
+40 at 1.5 kpc,20013021,True,1,1,0,0
+40 at 1.5 kpc,20013025,True,1,1,0,0
+40 at 1.5 kpc,20013029,True,1,1,0,0
+40 at 1.5 kpc,20013033,True,1,1,0,0
+40 at 1.5 kpc,20013037,True,1,1,0,0
+40 at 1.5 kpc,20013041,True,1,1,0,0
+40 at 1.5 kpc,20013045,True,1,1,0,0
+40 at 1.5 kpc,20013049,True,1,1,0,0
+40 at 1.5 kpc,20013053,True,1,1,0,0
+40 at 1.5 kpc,20013057,True,1,1,0,0
+40 at 1.5 kpc,20013061,True,1,1,0,0
+40 at 1.5 kpc,20013065,True,1,1,0,0
+40 at 1.5 kpc,20013069,True,1,1,0,0
+40 at 1.5 kpc,20013073,True,1,1,0,0
+40 at 1.5 kpc,20013077,True,1,1,0,0
+40 at 1.5 kpc,20013081,True,1,1,0,0
+40 at 1.5 kpc,20013085,True,1,1,0,0
+40 at 1.5 kpc,20013089,True,1,1,0,0
+40 at 1.5 kpc,20013093,True,1,1,0,0
+40 at 1.5 kpc,20013097,True,1,1,0,0
+40 at 2.5 kpc,20014001,True,1,1,0,0
+40 at 2.5 kpc,20014005,True,1,1,0,0
+40 at 2.5 kpc,20014009,True,1,1,0,0
+40 at 2.5 kpc,20014013,False,0,1,0,0
+40 at 2.5 kpc,20014017,True,1,1,0,0
+40 at 2.5 kpc,20014021,True,1,1,0,0
+40 at 2.5 kpc,20014025,True,1,1,0,0
+40 at 2.5 kpc,20014029,True,1,1,0,0
+40 at 2.5 kpc,20014033,True,1,1,0,0
+40 at 2.5 kpc,20014037,True,1,1,0,0
+40 at 2.5 kpc,20014041,True,1,1,0,0
+40 at 2.5 kpc,20014045,True,1,1,0,0
+40 at 2.5 kpc,20014049,True,1,1,0,0
+40 at 2.5 kpc,20014053,True,1,1,0,0
+40 at 2.5 kpc,20014057,True,1,1,0,0
+40 at 2.5 kpc,20014061,True,1,1,0,0
+40 at 2.5 kpc,20014065,True,1,1,0,0
+40 at 2.5 kpc,20014069,True,1,1,0,0
+40 at 2.5 kpc,20014073,True,1,1,0,0
+40 at 2.5 kpc,20014077,True,1,1,0,0
+40 at 2.5 kpc,20014081,True,1,1,0,0
+40 at 2.5 kpc,20014085,True,1,1,0,0
+40 at 2.5 kpc,20014089,True,1,1,0,0
+40 at 2.5 kpc,20014093,True,1,1,0,0
+40 at 2.5 kpc,20014097,True,1,1,0,0
+60 at 2.5 kpc,20015001,True,1,1,0,0
+60 at 2.5 kpc,20015005,True,1,1,0,0
+60 at 2.5 kpc,20015009,True,1,1,0,0
+60 at 2.5 kpc,20015013,True,1,1,0,0
+60 at 2.5 kpc,20015017,True,1,1,0,0
+60 at 2.5 kpc,20015021,True,1,1,0,0
+60 at 2.5 kpc,20015025,True,1,1,0,0
+60 at 2.5 kpc,20015029,True,1,1,0,0
+60 at 2.5 kpc,20015033,True,1,1,0,0
+60 at 2.5 kpc,20015037,True,1,1,0,0
+60 at 2.5 kpc,20015041,True,1,1,0,0
+60 at 2.5 kpc,20015045,True,1,1,0,0
+60 at 2.5 kpc,20015049,True,1,1,0,0
+60 at 2.5 kpc,20015053,True,1,1,0,0
+60 at 2.5 kpc,20015057,False,0,1,0,0
+60 at 2.5 kpc,20015061,True,1,1,0,0
+60 at 2.5 kpc,20015065,True,1,1,0,0
+60 at 2.5 kpc,20015069,True,1,1,0,0
+60 at 2.5 kpc,20015073,True,1,1,0,0
+60 at 2.5 kpc,20015077,True,1,1,0,0
+60 at 2.5 kpc,20015081,True,1,1,0,0
+60 at 2.5 kpc,20015085,True,1,1,0,0
+60 at 2.5 kpc,20015089,True,1,1,0,0
+60 at 2.5 kpc,20015093,True,1,1,0,0
+60 at 2.5 kpc,20015097,True,1,1,0,0
+crowded: 5 groups,20016001,True,5,5,0,0
+crowded: 5 groups,20016005,True,5,5,0,0
+crowded: 5 groups,20016009,True,5,5,0,0
+crowded: 5 groups,20016013,True,5,5,0,0
+crowded: 5 groups,20016017,True,5,5,0,0
+crowded: 5 groups,20016021,True,4,5,0,0
+crowded: 5 groups,20016025,True,4,5,0,0
+crowded: 5 groups,20016029,True,5,5,0,0
+crowded: 5 groups,20016033,True,5,5,0,0
+crowded: 5 groups,20016037,True,5,5,0,0
+crowded: 5 groups,20016041,True,3,5,0,0
+crowded: 5 groups,20016045,True,5,5,0,0
+crowded: 5 groups,20016049,True,5,5,0,0
+crowded: 5 groups,20016053,True,5,5,0,0
+crowded: 5 groups,20016057,True,5,5,0,0
+crowded: 5 groups,20016061,True,5,5,0,0
+crowded: 5 groups,20016065,True,5,5,0,0
+crowded: 5 groups,20016069,True,5,5,0,0
+crowded: 5 groups,20016073,True,5,5,0,0
+crowded: 5 groups,20016077,True,5,5,0,0
+crowded: 5 groups,20016081,True,5,5,0,0
+crowded: 5 groups,20016085,True,4,5,0,0
+crowded: 5 groups,20016089,True,5,5,0,0
+crowded: 5 groups,20016093,True,5,5,0,0
+crowded: 5 groups,20016097,True,5,5,0,0

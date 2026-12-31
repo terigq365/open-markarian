@@ -1,0 +1,181 @@
+sc,seed,n,thr,new_target,new_n,new_false,old_target,old_n,old_false
+null patchy,7201000,1200,2.1769500175351566,False,0,0,False,0,0
+null patchy,7201001,1200,0.0,False,0,0,False,0,0
+null patchy,7201002,1199,0.0,False,0,0,False,0,0
+null patchy,7201003,1199,0.0,False,0,0,False,0,0
+null patchy,7201004,1199,1.0458906336673237,False,0,0,False,0,0
+null patchy,7201005,1198,0.0,False,0,0,False,0,0
+null patchy,7201006,1197,2.516246080113424,False,0,0,False,0,0
+null patchy,7201007,1199,1.782205869066414,False,0,0,False,0,0
+null patchy,7201008,1199,0.0,False,0,0,False,0,0
+null patchy,7201009,1200,0.0,False,0,0,False,0,0
+null patchy,7201010,1199,0.8417890692040536,False,0,0,False,0,0
+null patchy,7201011,1200,1.6542689476986725,False,0,0,False,0,0
+null patchy,7201012,1200,0.0,False,0,0,False,0,0
+null patchy,7201013,1198,2.427117539959198,False,0,0,False,0,0
+null patchy,7201014,1200,2.96662903292796,False,0,0,False,0,0
+null patchy,7201015,1200,0.0,False,0,0,False,0,0
+null patchy,7201016,1196,2.5412395869004554,False,0,0,False,0,0
+null patchy,7201017,1200,0.0,False,0,0,False,0,0
+null patchy,7201018,1197,0.0,False,0,0,False,0,0
+null patchy,7201019,1200,1.218296302105691,False,0,0,False,0,0
+null patchy,7201020,1200,2.7702765205007274,False,0,0,False,0,0
+null patchy,7201021,1198,2.341983415609644,False,0,0,False,0,0
+null patchy,7201022,1200,0.0,False,0,0,False,0,0
+null patchy,7201023,1200,2.6572040429807604,False,0,0,False,0,0
+null patchy,7201024,1199,1.9430171445782192,False,0,0,False,0,0
+null patchy,7201025,1199,0.0,False,0,0,False,0,0
+null patchy,7201026,1199,0.0,False,0,0,False,0,0
+null patchy,7201027,1198,0.0,False,0,0,False,0,0
+null patchy,7201028,1200,1.4556811388120225,False,0,0,False,0,0
+null patchy,7201029,1199,1.1284547532728977,False,0,0,False,0,0
+null patchy,7201030,1199,2.135687781148487,False,0,0,False,0,0
+null patchy,7201031,1199,1.4771680757976395,False,0,0,False,0,0
+null patchy,7201032,1200,3.2549627018691347,False,0,0,False,0,0
+null patchy,7201033,1199,0.0,False,0,0,False,0,0
+null patchy,7201034,1199,1.4333634264437305,False,0,0,False,0,0
+null patchy,7201035,1199,0.0,False,0,0,False,0,0
+null patchy,7201036,1199,0.0,False,0,0,False,0,0
+null patchy,7201037,1200,0.0,False,0,0,False,0,0
+null patchy,7201038,1200,1.5363876711537996,False,0,0,False,0,0
+null patchy,7201039,1199,0.0,False,0,0,False,0,0
+null patchy,7201040,1200,2.2695252347435937,False,0,0,False,0,0
+null patchy,7201041,1199,0.0,False,0,0,False,0,0
+null patchy,7201042,1198,0.0,False,0,0,False,0,0
+null patchy,7201043,1200,0.0,False,0,0,False,0,0
+null patchy,7201044,1199,0.0,False,0,0,False,0,0
+null patchy,7201045,1200,0.0,False,0,0,False,0,0
+null patchy,7201046,1200,1.1333272385825675,False,0,0,False,0,0
+null patchy,7201047,1199,1.3305024689568763,False,0,0,False,0,0
+null patchy,7201048,1200,0.0,False,0,0,False,0,0
+null patchy,7201049,1199,0.0,False,0,0,False,0,0
+null patchy,7201050,1198,0.0,False,0,0,False,0,0
+null patchy,7201051,1200,0.0,False,0,0,False,0,0
+null patchy,7201052,1199,0.0,False,0,0,False,0,0
+null patchy,7201053,1200,1.6213779450544379,False,0,0,False,0,0
+null patchy,7201054,1200,0.0,False,0,0,False,0,0
+null patchy,7201055,1200,0.0,False,0,0,False,0,0
+null patchy,7201056,1198,1.1191880736151094,False,0,0,False,0,0
+null patchy,7201057,1200,0.578677673819994,False,0,0,False,0,0
+null patchy,7201058,1200,0.0,False,0,0,False,0,0
+null patchy,7201059,1200,0.0,False,0,0,False,0,0
+null patchy sparse,7202000,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202001,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202002,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202003,399,0.0,False,0,0,False,0,0
+null patchy sparse,7202004,399,0.0,False,0,0,False,0,0
+null patchy sparse,7202005,399,0.0,False,0,0,False,0,0
+null patchy sparse,7202006,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202007,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202008,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202009,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202010,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202011,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202012,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202013,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202014,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202015,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202016,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202017,399,0.0,False,0,0,False,0,0
+null patchy sparse,7202018,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202019,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202020,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202021,399,0.0,False,0,0,False,0,0
+null patchy sparse,7202022,399,0.0,False,0,0,False,0,0
+null patchy sparse,7202023,399,0.0,False,0,0,False,0,0
+null patchy sparse,7202024,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202025,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202026,397,0.0,False,0,0,False,0,0
+null patchy sparse,7202027,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202028,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202029,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202030,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202031,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202032,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202033,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202034,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202035,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202036,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202037,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202038,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202039,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202040,399,0.0,False,0,0,False,0,0
+null patchy sparse,7202041,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202042,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202043,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202044,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202045,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202046,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202047,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202048,399,0.0,False,0,0,False,0,0
+null patchy sparse,7202049,399,0.0,False,0,0,False,0,0
+null patchy sparse,7202050,399,0.0,False,0,0,False,0,0
+null patchy sparse,7202051,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202052,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202053,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202054,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202055,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202056,400,0.0,False,0,0,False,0,0
+null patchy sparse,7202057,399,0.0,False,0,0,False,0,0
+null patchy sparse,7202058,399,0.0,False,0,0,False,0,0
+null patchy sparse,7202059,400,0.0,False,0,0,False,0,0
+null patchy dense,7203000,2399,3.5106469549663557,False,0,0,False,0,0
+null patchy dense,7203001,2399,3.3315442899017396,False,0,0,False,0,0
+null patchy dense,7203002,2398,3.2949212292747987,False,0,0,False,0,0
+null patchy dense,7203003,2398,3.1193685012731907,False,0,0,False,0,0
+null patchy dense,7203004,2399,3.1854904414251277,False,0,0,False,0,0
+null patchy dense,7203005,2398,3.387986116507467,False,0,0,False,0,0
+null patchy dense,7203006,2400,4.618951075650628,False,0,0,False,0,0
+null patchy dense,7203007,2400,3.0625698733878672,False,0,0,False,0,0
+null patchy dense,7203008,2400,3.9903110796924537,False,0,0,False,0,0
+null patchy dense,7203009,2399,3.2455481209750294,False,0,0,False,0,0
+null patchy dense,7203010,2398,4.711988790604054,False,0,0,False,0,0
+null patchy dense,7203011,2399,3.8821136193281776,False,0,0,False,0,0
+null patchy dense,7203012,2399,4.026225794879767,False,0,0,False,0,0
+null patchy dense,7203013,2395,3.700979087535278,False,0,0,False,0,0
+null patchy dense,7203014,2400,3.5858357816607023,False,0,0,False,0,0
+null patchy dense,7203015,2398,3.60094707566809,False,0,0,False,0,0
+null patchy dense,7203016,2399,3.1386637477032986,False,0,0,False,0,0
+null patchy dense,7203017,2398,4.589608433936687,False,0,0,False,0,0
+null patchy dense,7203018,2400,3.990641530357333,False,0,0,False,0,0
+null patchy dense,7203019,2400,2.9137436117774445,False,0,0,False,0,0
+null patchy dense,7203020,2396,3.2784376255374825,False,0,0,False,0,0
+null patchy dense,7203021,2399,3.6836208282200382,False,0,0,False,0,0
+null patchy dense,7203022,2399,2.7997586189245918,False,0,0,False,0,0
+null patchy dense,7203023,2399,4.057952144575744,False,0,0,False,0,0
+null patchy dense,7203024,2400,3.1892559244272602,False,0,0,False,0,0
+null patchy dense,7203025,2400,2.928883768296393,False,0,0,False,0,0
+null patchy dense,7203026,2400,3.4239486797597554,False,0,0,False,0,0
+null patchy dense,7203027,2399,3.100075521985196,False,0,0,False,0,0
+null patchy dense,7203028,2399,3.2002381951354137,False,0,0,False,0,0
+null patchy dense,7203029,2399,3.5676102408375385,False,0,0,False,0,0
+null patchy dense,7203030,2398,3.50289924294741,False,0,0,False,0,0
+null patchy dense,7203031,2399,2.950051873475864,False,0,0,False,0,0
+null patchy dense,7203032,2396,3.4199060444473783,False,0,0,False,0,0
+null patchy dense,7203033,2397,3.7832185233685234,False,0,0,False,0,0
+null patchy dense,7203034,2399,4.173198929850264,False,0,0,False,0,0
+null patchy dense,7203035,2400,2.849662596209172,False,0,0,False,0,0
+null patchy dense,7203036,2399,3.4637687783619677,False,0,0,False,0,0
+null patchy dense,7203037,2400,2.968456300811659,False,0,0,False,0,0
+null patchy dense,7203038,2396,2.723025052906517,False,0,0,False,0,0
+null patchy dense,7203039,2396,3.045321816646014,False,0,0,False,0,0
+null patchy dense,7203040,2398,4.553754169799188,False,0,0,False,0,0
+null patchy dense,7203041,2400,2.3114113398741556,False,0,0,False,0,0
+null patchy dense,7203042,2396,3.685695888343785,False,0,0,False,0,0
+null patchy dense,7203043,2399,3.304038332511103,False,0,0,False,0,0
+null patchy dense,7203044,2399,3.2318016735015607,False,0,0,False,0,0
+null patchy dense,7203045,2397,3.9389261796225035,False,0,0,False,0,0
+null patchy dense,7203046,2399,3.0506295167728377,False,0,0,False,0,0
+null patchy dense,7203047,2399,3.689728112820539,False,0,0,False,0,0
+null patchy dense,7203048,2398,3.7786653825604755,False,0,0,False,0,0
+null patchy dense,7203049,2399,2.9261632809117337,False,0,0,False,0,0
+null patchy dense,7203050,2400,3.2432283162105264,False,0,0,False,0,0
+null patchy dense,7203051,2400,4.527927547341539,False,0,0,False,0,0
+null patchy dense,7203052,2398,3.6443457963982837,False,0,0,False,0,0
+null patchy dense,7203053,2399,3.335619002051146,False,0,0,False,0,0
+null patchy dense,7203054,2399,3.9455585879363664,False,0,0,False,0,0
+null patchy dense,7203055,2397,2.7174207637764938,False,0,0,False,0,0
+null patchy dense,7203056,2399,3.280968751786466,False,0,0,False,0,0
+null patchy dense,7203057,2400,4.252366729486214,False,0,0,False,0,0
+null patchy dense,7203058,2399,3.832656060795867,False,0,0,False,0,0
+null patchy dense,7203059,2398,3.310266461361221,False,0,0,False,0,0

@@ -1,0 +1,25 @@
+sc,seed,n,thr,new_target,new_n,new_false,old_target,old_n,old_false
+null patchy,1001000,1200,5.068022615063048,False,0,0,False,0,0
+null patchy,1001001,1200,3.9091090426829274,False,0,0,False,0,0
+null patchy,1001002,1199,4.074549641939419,False,0,0,False,0,0
+null patchy,1001003,1200,3.5137742190465704,False,0,0,False,0,0
+null patchy,1001004,1200,3.599799171595888,False,0,0,False,0,0
+null patchy,1001005,1200,4.220993677917921,False,0,0,False,0,0
+null patchy,1001006,1200,3.8379953233299555,False,0,0,False,0,0
+null patchy,1001007,1199,4.772271380851427,False,0,0,False,0,0
+null patchy sparse,1002000,399,2.209614010327348,False,0,0,False,0,0
+null patchy sparse,1002001,400,2.454879643562841,False,0,0,False,0,0
+null patchy sparse,1002002,400,2.6920651454732143,False,0,0,False,0,0
+null patchy sparse,1002003,400,2.3273708614907447,False,0,0,False,0,0
+null patchy sparse,1002004,400,2.661639275579285,False,0,0,False,0,0
+null patchy sparse,1002005,400,3.010299956639812,False,0,0,False,0,0
+null patchy sparse,1002006,399,2.7672619079535177,False,0,0,False,0,0
+null patchy sparse,1002007,400,2.9894206906817837,False,0,0,False,0,0
+null patchy dense,1003000,2400,4.573236766648199,False,0,0,False,0,0
+null patchy dense,1003001,2400,5.531682901903243,False,0,0,False,0,0
+null patchy dense,1003002,2398,4.4911154878722295,False,0,0,False,0,0
+null patchy dense,1003003,2400,4.32583343516083,False,0,0,False,0,0
+null patchy dense,1003004,2399,5.256446822856831,False,0,0,False,0,0
+null patchy dense,1003005,2399,4.758953266114473,False,0,0,False,0,0
+null patchy dense,1003006,2400,4.3167773617534015,False,0,0,False,0,0
+null patchy dense,1003007,2399,4.855618937585234,False,0,0,False,0,0

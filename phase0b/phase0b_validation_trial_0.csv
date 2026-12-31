@@ -1,0 +1,14 @@
+case,seed,target,n_found,n_planted,false,mixed
+null patchy sparse,9900000,False,0,0,0,0
+null patchy,9901001,False,0,0,0,0
+null patchy dense,9902002,False,0,0,0,0
+stream 6 km/s,9904000,False,0,0,0,0
+stream 10 km/s,9905001,False,0,0,0,0
+"loose 60 stars, 50 pc, 1.5 kpc",9906002,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,9908000,True,1,1,0,0
+40 at 0.4 kpc,9909001,True,1,1,0,0
+20 at 0.3 kpc,9910002,False,0,1,0,0
+25 at 1.5 kpc,9912000,False,0,1,0,0
+40 at 1.5 kpc,9913001,True,1,1,0,0
+40 at 2.5 kpc,9914002,True,1,1,0,0
+crowded: 5 groups,9916000,True,5,5,0,0

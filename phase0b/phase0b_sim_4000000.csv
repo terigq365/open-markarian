@@ -1,0 +1,21 @@
+sc,seed,n,thr,new_target,new_n,new_false,old_target,old_n,old_false
+crowded: 5 groups,4012000,1450,7.554138618196242,True,5,0,True,4,0
+crowded: 5 groups,4012001,1449,9.810040276704425,True,4,0,True,4,0
+crowded: 5 groups,4012002,1449,8.923288367140042,True,5,0,True,4,0
+crowded: 5 groups,4012003,1449,10.027126076444487,True,3,0,True,3,0
+crowded: 5 groups,4012004,1450,8.067912404920602,True,5,0,False,3,0
+crowded: 5 groups,4012005,1447,9.252582278870065,True,5,0,True,3,0
+crowded: 5 groups,4012006,1449,10.78381183502631,True,5,0,False,3,0
+crowded: 5 groups,4012007,1450,8.70500646625059,True,5,0,False,3,0
+crowded: 5 groups,4012008,1450,8.166565017092287,True,5,0,True,3,0
+crowded: 5 groups,4012009,1450,10.785321414656563,True,3,0,False,3,0
+crowded: 5 groups,4012010,1449,10.18383782548229,True,5,0,True,4,0
+crowded: 5 groups,4012011,1450,8.992492096665297,True,5,0,True,4,0
+crowded: 5 groups,4012012,1449,12.140536041989277,True,5,0,False,4,0
+crowded: 5 groups,4012013,1450,9.191919394154148,True,5,0,True,3,0
+crowded: 5 groups,4012014,1449,9.030527007761215,True,5,0,False,4,0
+crowded: 5 groups,4012015,1450,9.941171027504152,True,5,0,False,4,0
+crowded: 5 groups,4012016,1450,10.799792059870843,True,5,0,True,5,0
+crowded: 5 groups,4012017,1448,8.84841073591073,True,4,0,True,4,0
+crowded: 5 groups,4012018,1448,8.22073321347602,True,4,0,True,4,0
+crowded: 5 groups,4012019,1450,9.169389420760561,True,5,0,True,4,0

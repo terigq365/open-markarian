@@ -1,0 +1,14 @@
+case,seed,target,n_found,n_planted,false,mixed
+null patchy sparse,9900001,False,0,0,0,0
+null patchy,9901002,False,0,0,0,0
+stream 3 km/s,9903000,False,0,0,0,0
+stream 6 km/s,9904001,False,0,0,0,0
+stream 10 km/s,9905002,False,0,0,0,0
+"clumpy 60 stars, 3 clumps, 1.5 kpc",9907000,True,1,1,0,0
+Orion-like 80 at 0.4 kpc,9908001,True,1,1,0,0
+40 at 0.4 kpc,9909002,True,1,1,0,0
+40 at 0.7 kpc,9911000,True,1,1,0,0
+25 at 1.5 kpc,9912001,True,1,1,0,0
+40 at 1.5 kpc,9913002,True,1,1,0,0
+60 at 2.5 kpc,9915000,True,1,1,0,0
+crowded: 5 groups,9916001,True,5,5,0,0
