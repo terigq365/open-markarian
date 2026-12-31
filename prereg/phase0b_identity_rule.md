@@ -29,3 +29,8 @@ The table has been searched by name only (phase0b_named_clusters.py). Changes:
 12. Known doubts, noted now and not acted on: the catalogue puts NGC 6618 at 606 pc with an old age, which doesn't look like the young M17 cluster; NGC 2467 also has an old age.
 13. Not found by name, so not used: B1 to B5, H 21, NGC 3772, NGC 4155, NGC 6169, NGC 3601, NGC 6514, NGC 1981, Trapezium, Orion Belt, lambda Ori. The last
     is widely called Collinder 69, which is in the catalogue. It is used only if a published source for that identity is cited first.
+
+## Amendment, 31 December 2026: after the first real-sky exam
+
+Section 3 proved too loose (`results/phase0b_realsky.md`). From here on it is replaced by the stricter rule in `phase0b_exam2_plan.md`, section 1. The new finder
+had not been run on any Markarian association when this was written.

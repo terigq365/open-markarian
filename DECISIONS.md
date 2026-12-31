@@ -386,3 +386,8 @@ Every analysis choice, dated, with the reason. Newest at the bottom.
   - Vela OB2 counts under the rule but is very probably a wrong match (the group is Alessi 34). Strictly that is 2 of 5. By luck, 3 or more of 5 would come up in about 8% of draws. Second set (no pass mark): 4 of 8.
   - **Flaw found in the identity rule:** it credits a cluster even when another fits the group far better. The rule isn't changed for this test.
   - Markarian's 25 have **not** been run, although the rules would allow it. Any tighter matching rule or further test is to be written and pushed before new results are seen.
+- **2026-12-31: second real-sky exam and stricter matching rule published, before any star in its fresh fields is opened** (`prereg/phase0b_exam2_plan.md`, `phase0b/exam2/`). Designed after the first exam was seen. The finder is unchanged.
+  - A group and a cluster must now be each other's best fit, within 10% in distance and 3 km/s. On 220 made-up skies false credits fall from 120 to 0 with all 984 true matches kept. If the true cluster isn't in the list, about 3% of groups still get a wrong name.
+  - Under the new rule the first exam's main set is 2 of 5. Its published formal verdict stands as recorded, with that remark.
+  - 67 fields: 17 fresh, 50 old control boxes. Targets are counted and published before the finder runs. Pass marks: 80% of targets, two thirds of fresh ones, at most 10% of credits to nearly empty clusters.
+  - The lead approved publishing this and reading 299 files, about 18 GB, from ESA. Markarian's 25 follow only if the exam passes.

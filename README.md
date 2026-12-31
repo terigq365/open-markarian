@@ -26,7 +26,7 @@ Byurakan's unscanned photographic plates.
 
 ## Progress
 
-*Last updated 30 December 2026. Details and dates are in [`DECISIONS.md`](DECISIONS.md).*
+*Last updated 31 December 2026. Details and dates are in [`DECISIONS.md`](DECISIONS.md).*
 
 | Step | Status |
 |---|---|
@@ -35,7 +35,7 @@ Byurakan's unscanned photographic plates.
 | Grading method tested on simulated skies | Done. It can miss small groups, so the rules set detection limits ([groups](results/phase0_method_validation.md), [expansion](results/phase0_expansion_validation_v2.md)) |
 | Test of a 1991 claim that Perseus OB1 is two associations | **Not confirmed**, on official Gaia DR4 data. The formal test can miss a real group, so the main evidence is the distances: 1 of 22 "near" stars is actually near ([test](results/mirzoyan1991_two_associations.md), [check of the test, on provisional data](results/mirzoyan_injection_provisional_gavo.md)) |
 | Grade the 25 Byurakan associations | **First grading done.** 6 are real groups, 12 are ambiguous, 3 show no group above our detection limit, and 4 are too close for our method. None passes our test for expansion; 4 are mixed. Most of the undecided ones reflect limits of our method: it even misses Orion, a well-known association. This does not show the associations are unreal ([results](results/phase0_grades.md), [Per I in detail](results/phase0_per_i_grade.md)) |
-| Second, separate group test (Phase 0B), designed after those grades | Rules public ([rules](prereg/phase0b_rules.md)). It passed its check on made-up skies, one mark exactly at the limit ([check](prereg/phase0b_validation.md)). On 13 published associations it **passed at the bare minimum, 3 of 5**, and one of the three is probably a wrong match, so we call it weak ([result](results/phase0b_realsky.md)). Not yet used on Markarian's list |
+| Second, separate group test (Phase 0B), designed after those grades | Rules public ([rules](prereg/phase0b_rules.md)). It passed its check on made-up skies, one mark exactly at the limit ([check](prereg/phase0b_validation.md)). On 13 published associations it **passed at the bare minimum, 3 of 5**, and one of the three is probably a wrong match, so we call it weak ([result](results/phase0b_realsky.md)). A stricter second exam is published and under way ([plan](prereg/phase0b_exam2_plan.md)). Not yet used on Markarian's list |
 | Phase 1 (switching black holes) | Planning only. Rules are being drafted and aren't public yet; no old and new galaxy types have been compared |
 
 "Provisional" means the numbers come from a mirror of the Gaia data and will be redone with the official archive.
